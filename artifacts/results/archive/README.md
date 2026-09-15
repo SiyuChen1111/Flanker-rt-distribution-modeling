@@ -1,10 +1,10 @@
-# 历史归档
+# Archive
 
-这里保存被替代基线、旧版本、smoke、失败搜索和早期整理材料。归档表示“不作为当前入口”，不等于结果没有研究价值。
+This directory preserves superseded baselines, old versions, smoke runs, unsuccessful searches, and early organization material. Archiving means that an item is not a current entry point; it does not mean that the result lacks research value.
 
-- `baselines/`：旧 C0、C0v2 早期版本和失效身份检查；
-- `human/`：被新分析替代的人类结果；
-- `legacy/`：早期年龄组、RT 和复现材料；
-- `legacy_organized/`：旧整理目录中没有重复来源的独有内容。
+- `baselines/`: old C0 results, early C0v2 versions, and invalid identity checks.
+- `human/`: human results superseded by newer analyses.
+- `legacy/`: early age-group, RT, and reproduction material.
+- `legacy_organized/`: unique content from the previous organized directory that had no duplicate source.
 
-查找迁移前路径时使用 [catalog/paths.csv](../catalog/paths.csv)。
+Use [catalog/paths.csv](../catalog/paths.csv) to find pre-migration paths.

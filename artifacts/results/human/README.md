@@ -1,12 +1,12 @@
-# 人类行为结果
+# Human Behavioral Results
 
-这里保存模型需要解释的人类行为目标。
+This directory contains the human behavioral targets that the model must explain.
 
-| 目录 | 内容 |
+| Directory | Contents |
 |---|---|
-| [overview](overview/README.md) | 面向研究问题的总体行为总结 |
-| [signatures](signatures/README.md) | RT、准确率、CAF 和错误 RT 特征 |
-| [errors](errors/README.md) | 一致错误、参与者差异和错误方向 |
-| [history](history/README.md) | 选择、条件和结果历史效应 |
+| [overview](overview/README.md) | Overall behavioral summary organized by research question |
+| [signatures](signatures/README.md) | RT, accuracy, CAF, and error-RT signatures |
+| [errors](errors/README.md) | Congruent errors, participant differences, and error directions |
+| [history](history/README.md) | Choice, condition, and outcome history effects |
 
-人类结果和模型结果应分别计算，再在参与者层面比较；不能因为模型试次未越界而同步删除人类记录。
+Human and model results must be calculated separately and then compared at the participant level. A human record must not be removed because the corresponding model trial failed to cross the threshold.

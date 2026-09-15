@@ -1,7 +1,7 @@
-# C0v2 固定父模型
+# C0v2 Fixed Parent Model
 
-- [baseline](baseline/README.md)：固定选择、commitment、RT 和逐试次数据。
-- [audits/h1_h6](audits/h1_h6/)：最新 H1-H6 行为与轨迹检查。
-- [audits/temporal](audits/temporal/)：时间扰动敏感性检查。
+- [baseline](baseline/README.md): fixed choice, commitment, RT, and trial-level data.
+- [audits/h1_h6](audits/h1_h6/): latest H1-H6 behavioral and trajectory checks.
+- [audits/temporal](audits/temporal/): temporal-perturbation sensitivity checks.
 
-C0v2 解决的是读出时刻的因果一致性，不代表它在所有人类行为指标上表现完善。后续候选都必须从这里分支。
+C0v2 establishes causal consistency at the readout time. It does not reproduce every human behavioral measure, and all subsequent candidates must branch from this model.

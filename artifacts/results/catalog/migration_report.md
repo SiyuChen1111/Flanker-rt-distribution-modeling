@@ -1,11 +1,11 @@
-# 结果目录迁移检查
+# Results Migration Check
 
-- 迁移前文件：10,003
-- 保留的唯一文件：9,727
-- 删除的系统文件：39
-- 删除的完全重复副本：237
-- 因新路径或导航而更新的文本文件：225
-- 迁移后的清单文件：9,740
-- 顶层目录：`archive`、`catalog`、`current`、`human`、`model`、`serial`
+- Pre-migration files: 10,003
+- Preserved unique files: 9,727
+- Removed system files: 39
+- Removed exact duplicates: 237
+- Text files updated for paths or navigation: 225
+- Files in the post-migration manifest: 9,740
+- Top-level directories: `archive`, `catalog`, `current`, `human`, `model`, `serial`
 
-旧路径与新路径的逐项对应见 `paths.csv`，迁移后文件哈希见 `files.csv`，内容更新见 `content_changes.csv`。
+See `paths.csv` for the old-to-new path mapping, `files.csv` for post-migration hashes, and `content_changes.csv` for text updates.

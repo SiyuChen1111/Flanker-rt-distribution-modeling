@@ -616,7 +616,7 @@ def write_catalog(
         writer.writerows(rows)
 
     preserved = sum(row.status in {"moved", "unchanged"} for row in files.values())
-    report = f"""# 结果目录迁移检查\n\n- 迁移前文件：{len(files):,}\n- 保留的唯一文件：{preserved:,}\n- 删除的系统文件：{junk_count:,}\n- 删除的完全重复副本：{duplicate_count:,}\n- 因新路径或导航而更新的文本文件：{len(content_changes):,}\n- 迁移后的清单文件：{len(rows):,}\n- 顶层目录：`archive`、`catalog`、`current`、`human`、`model`、`serial`\n\n旧路径与新路径的逐项对应见 `paths.csv`，迁移后文件哈希见 `files.csv`，内容更新见 `content_changes.csv`。\n"""
+    report = f"""# Results Migration Check\n\n- Pre-migration files: {len(files):,}\n- Preserved unique files: {preserved:,}\n- Removed system files: {junk_count:,}\n- Removed exact duplicates: {duplicate_count:,}\n- Text files updated for paths or navigation: {len(content_changes):,}\n- Files in the post-migration manifest: {len(rows):,}\n- Top-level directories: `archive`, `catalog`, `current`, `human`, `model`, `serial`\n\nSee `paths.csv` for the old-to-new path mapping, `files.csv` for post-migration hashes, and `content_changes.csv` for text updates.\n"""
     (catalog / "migration_report.md").write_text(report, encoding="utf-8")
 
 

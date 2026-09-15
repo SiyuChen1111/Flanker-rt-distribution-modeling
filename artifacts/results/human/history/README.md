@@ -1,5 +1,5 @@
-# 人类历史效应
+# Human History Effects
 
-这里保存真实相邻 trial 中的选择历史、条件历史和结果历史分析。
+This directory contains analyses of choice, condition, and outcome history across genuinely adjacent trials.
 
-目前最稳定的现象是：上一题错误后，下一题正确 RT 更慢，错误风险也更高；错误风险关联可延续数个 trial。任务是否提供逐 trial 正误反馈仍未确认，因此不能直接把这种关联解释为明确的错误觉察。
+The most stable finding is that after an error, the next correct RT is slower and the risk of another error is higher; the error-risk association can persist across several trials. It remains unknown whether the task provided trial-level accuracy feedback, so this association cannot be interpreted directly as explicit error awareness.

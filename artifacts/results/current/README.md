@@ -1,11 +1,11 @@
-# 当前参照
+# Current Reference
 
-这里保存后续模型必须共同使用的参照，不代表模型已经完成最终验证。
+This directory contains the common reference for all subsequent models. It does not mean that the model has completed final validation.
 
 ## C0v2
 
-[c0v2](c0v2/README.md) 保存因果 commitment 规则下的固定父模型、必要逐试次记录和最新审计。C0v2 的作用是统一选择和 RT 的读取时刻。
+[c0v2](c0v2/README.md) contains the fixed parent model under the causal commitment rule, the required trial-level records, and the latest audits. C0v2 aligns the readout time used for choice and RT.
 
-## 七年龄组
+## Seven Age Groups
 
-[all_age](all_age/README.md) 保存七个年龄组的代表性样本、时间校准、CAF 和 RT 分布。它适合模型诊断和机制比较，不应表述为完整人群的独立验证。
+[all_age](all_age/README.md) contains representative samples, timing calibration, CAF, and RT distributions for seven age groups. It supports model diagnostics and mechanism comparisons, but it is not independent validation in the full population.

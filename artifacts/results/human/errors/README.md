@@ -1,7 +1,7 @@
-# 人类错误模式
+# Human Error Patterns
 
-- `congruent/`：一致条件为什么仍会出错；
-- `participants/`：参与者之间的错误差异；
-- `participant_figures/`：对应图形。
+- `congruent/`: why errors still occur in congruent trials.
+- `participants/`: error differences between participants.
+- `participant_figures/`: corresponding figures.
 
-这些结果用于约束模型的一致错误、不一致快速错误和错误方向，不能只用总体错误率代替。
+These results constrain congruent errors, fast incongruent errors, and error directions in the model. Overall error rate alone is not an adequate substitute.

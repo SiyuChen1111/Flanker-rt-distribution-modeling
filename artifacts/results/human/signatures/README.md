@@ -1,3 +1,3 @@
-# 人类行为特征
+# Human Behavioral Signatures
 
-这里汇总七年龄组的人类 RT、准确率、CAF、正确与错误 RT 差异。分析使用冻结清洗规则；参与者等权汇总，避免试次较多的人主导结果。
+This directory summarizes human RT, accuracy, CAF, and correct-versus-error RT differences across seven age groups. Analyses use the frozen cleaning rules and weight participants equally so that participants with more trials do not dominate the results.

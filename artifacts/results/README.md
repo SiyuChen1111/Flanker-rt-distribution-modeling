@@ -1,26 +1,26 @@
-# 结果目录
+# Results
 
-这里按研究问题保存结果，而不是按脚本名称或运行日期堆放。第一次查看时按下面顺序阅读。
+Results are organized by research question rather than by script name or run date. For a first review, use the following reading order.
 
-| 入口 | 内容 | 建议用途 |
+| Entry | Contents | Recommended use |
 |---|---|---|
-| [current](current/README.md) | C0v2 固定父模型与七年龄组参照 | 确认当前比较基准 |
-| [human](human/README.md) | 人类 RT、错误模式、年龄和历史效应 | 确认模型需要解释的行为 |
-| [serial](serial/README.md) | serial dependence 的完整实验线 | 查看近期机制尝试与结论 |
-| [model](model/README.md) | R5、证据、注意、RT 和读出诊断 | 追踪其他模型开发 |
-| [archive](archive/README.md) | 被替代版本、smoke 和历史材料 | 只用于追溯 |
-| [catalog](catalog/README.md) | 完整目录和旧新路径对照 | 查找文件或修复旧引用 |
+| [current](current/README.md) | Fixed C0v2 parent model and seven-age-group reference | Identify the current comparison baseline |
+| [human](human/README.md) | Human RT, error patterns, age effects, and history effects | Identify the behavior the model must explain |
+| [serial](serial/README.md) | Complete serial-dependence experiment line | Review recent mechanism tests and conclusions |
+| [model](model/README.md) | R5, evidence, attention, RT, and readout diagnostics | Trace other model development |
+| [archive](archive/README.md) | Superseded versions, smoke runs, and historical material | Use only for provenance |
+| [catalog](catalog/README.md) | Full catalog and old-to-new path mapping | Locate files or repair old references |
 
-## 当前科学状态
+## Current Scientific Status
 
-- C0v2 是后续比较使用的固定父模型，但不是最终完成的人群模型。
-- 七年龄组结果是代表性样本上的诊断更新，不能表述为独立留出验证。
-- serial dependence 已确认存在于人类行为中，但目前没有一个新增历史机制可以替换 C0v2。
-- 未完成决定的 trial 仍按删失处理，不能把截止时间当作实际 RT。
+- C0v2 is the fixed parent model for subsequent comparisons, but it is not a final population-level model.
+- The seven-age-group results are diagnostic updates on representative samples, not independent held-out validation.
+- Serial dependence is present in the human behavior, but none of the added history mechanisms currently replaces C0v2.
+- Trials without a completed decision remain censored; the deadline must not be treated as an observed RT.
 
-## 新结果如何保存
+## Saving New Results
 
-新实验应进入相应主题目录，并使用以下内部结构：
+New experiments should be stored under the relevant topic and use this internal structure:
 
 ```text
 experiment/
@@ -33,4 +33,4 @@ experiment/
 └── logs/
 ```
 
-参数搜索和日期版本放在 `runs/`，不要再向 `artifacts/results/` 顶层创建长名称目录。
+Store parameter searches and dated versions under `runs/`. Do not create new long-named directories at the top level of `artifacts/results/`.

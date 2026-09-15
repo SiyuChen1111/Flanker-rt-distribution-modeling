@@ -1,10 +1,10 @@
-# R5 模型开发线
+# R5 Model Development Line
 
-- `pipeline/`：冻结 VGG、层到时间证据和原始 R5 包；
-- `schedule/`：选择耦合时间安排；
-- `evidence/`：真实目标与 flanker 证据动态；
-- `readout/`：选择规则检查与重拟合；
-- `evaluation/`：RT 分布、CAF 和 delta 曲线；
-- `audits/`：导师问题、Wong-Wang 核心和第二轮检查。
+- `pipeline/`: frozen VGG, layer-to-time evidence, and the original R5 package.
+- `schedule/`: choice-coupled timing schedules.
+- `evidence/`: real target and flanker evidence dynamics.
+- `readout/`: choice-rule checks and refitting.
+- `evaluation/`: RT distributions, CAF, and delta curves.
+- `audits/`: supervisor questions, Wong-Wang core checks, and second-round audits.
 
-R5 是模型开发与机制诊断主线，不应与 [C0v2 固定父模型](../../current/c0v2/README.md) 混称为最终模型。
+R5 is the main line for model development and mechanism diagnostics. It must not be conflated with the [C0v2 fixed parent model](../../current/c0v2/README.md) or described as a final model.

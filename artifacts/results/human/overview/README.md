@@ -1,3 +1,3 @@
-# 人类行为总览
+# Human Behavior Overview
 
-这里保留与研究计划对应的人类 RT、年龄、条件和错误模式总结。它适合快速了解模型需要匹配的现象，不用于判断某个模型是否已经通过验证。
+This directory contains summaries of human RT, age, condition, and error patterns that correspond to the research plan. Use it to identify the phenomena the model must match, not to decide whether a model has passed validation.
