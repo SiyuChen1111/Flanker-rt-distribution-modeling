@@ -1,17 +1,36 @@
-# Results Directory Guide
+# 结果目录
 
-This directory contains generated result bundles, exploratory diagnostics, historical memos, and current supervisor-facing outputs.
+这里按研究问题保存结果，而不是按脚本名称或运行日期堆放。第一次查看时按下面顺序阅读。
 
-Start here:
+| 入口 | 内容 | 建议用途 |
+|---|---|---|
+| [current](current/README.md) | C0v2 固定父模型与七年龄组参照 | 确认当前比较基准 |
+| [human](human/README.md) | 人类 RT、错误模式、年龄和历史效应 | 确认模型需要解释的行为 |
+| [serial](serial/README.md) | serial dependence 的完整实验线 | 查看近期机制尝试与结论 |
+| [model](model/README.md) | R5、证据、注意、RT 和读出诊断 | 追踪其他模型开发 |
+| [archive](archive/README.md) | 被替代版本、smoke 和历史材料 | 只用于追溯 |
+| [catalog](catalog/README.md) | 完整目录和旧新路径对照 | 查找文件或修复旧引用 |
 
-1. `ARTIFACT_DOCS_INDEX.md` for the classified Markdown documentation index.
-2. `artifact_docs_inventory.csv` for the complete machine-readable Markdown inventory.
-3. `all_age_groups_20260806/all_age_model_update_20260807/` for the audited seven-group representative-subset update and integrated CAF/RT figures.
-4. `r5_choice_coupled_schedule_optimization_20260803/` for the earlier two-group exploratory choice-coupled result.
-5. `r5_choice_rule_alignment_audit_20260803/` and `r5_choice_coupled_refit_20260803/` for the readout correction and its diagnostic refit.
-6. `r5_rt_distribution_kde_20260803/` and `r5_caf_delta_curves_20260803/` for the earlier RT-shape and congruency checks.
-7. `r5_real_vgg_target_flanker_audit_20260803/` for the real VGG evidence-to-WW recovery audit.
-8. `r5_supervisor_followup/`, `r5_supervisor_round2_20260802/`, and `ww_diffdecision_core_audit_20260802/` for the supporting audit sequence.
-9. `natural_layer_to_time_var_ww/representative_extreme_age_subset_5000/best_model_R5_combined_best/` for the retained legacy R5 baseline.
+## 当前科学状态
 
-Older experiment folders are retained for provenance. The retained R5 baseline, the earlier choice-coupled extension, and the all-age update are diagnostic model-development results, not final held-out or hierarchical full-cohort fits.
+- C0v2 是后续比较使用的固定父模型，但不是最终完成的人群模型。
+- 七年龄组结果是代表性样本上的诊断更新，不能表述为独立留出验证。
+- serial dependence 已确认存在于人类行为中，但目前没有一个新增历史机制可以替换 C0v2。
+- 未完成决定的 trial 仍按删失处理，不能把截止时间当作实际 RT。
+
+## 新结果如何保存
+
+新实验应进入相应主题目录，并使用以下内部结构：
+
+```text
+experiment/
+├── README.md
+├── config/
+├── data/
+├── figures/
+├── tables/
+├── runs/
+└── logs/
+```
+
+参数搜索和日期版本放在 `runs/`，不要再向 `artifacts/results/` 顶层创建长名称目录。

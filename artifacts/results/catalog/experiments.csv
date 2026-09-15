@@ -1,0 +1,23 @@
+area,slug,中文名称,status,entry
+current,c0v2,C0v2 固定父模型,当前参照,../current/c0v2/README.md
+current,all_age,七年龄组诊断模型,当前参照,../current/all_age/README.md
+human,overview,人类行为总览,当前资料,../human/overview/README.md
+human,signatures,人类 RT 与 CAF 特征,当前资料,../human/signatures/README.md
+human,errors,人类错误模式,当前资料,../human/errors/README.md
+human,history,人类历史效应,当前资料,../human/history/README.md
+serial,recovery,持续恢复脆弱性,未保留,../serial/recovery/README.md
+serial,spatial_attention,持续空间注意,未保留,../serial/spatial_attention/README.md
+serial,low_rank,低秩历史状态,未保留,../serial/low_rank/README.md
+serial,history_analysis,三类历史与旧候选重评,支持人类结果历史,../serial/history_analysis/README.md
+serial,choice_condition,选择与条件历史比较,部分 RT 改善,../serial/choice_condition/README.md
+serial,choice_trace,持续方向选择状态,未保留,../serial/choice_trace/README.md
+serial,gain_inhibition,方向增益与干扰抑制,未保留,../serial/gain_inhibition/README.md
+serial,relative_evidence,两通道相对证据诊断,诊断用途,../serial/relative_evidence/README.md
+serial,outcome_history,双时间尺度结果历史,未完成,../serial/outcome_history/README.md
+model,r5,R5 模型与审计,历史主线,../model/r5/README.md
+model,evidence,证据机制实验,探索与诊断,../model/README.md
+model,attention,注意机制实验,探索与诊断,../model/README.md
+model,rt,反应时间模块,探索与诊断,../model/README.md
+model,readout,读出规则审计,支持性审计,../model/README.md
+model,alternatives,替代模型,探索,../model/README.md
+model,diagnostics,其他诊断,支持性材料,../model/README.md

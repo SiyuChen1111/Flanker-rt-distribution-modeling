@@ -15,7 +15,7 @@ This is a research repository for LIM / Flanker reaction-time modeling. The curr
 - Real VGG target/flanker dynamics audit: `artifacts/results/r5_real_vgg_target_flanker_audit_20260803/`
 - Audited all-age representative-subset update: `artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/`
 - Current RT-distribution and CAF/delta figures: `artifacts/results/r5_rt_distribution_kde_20260803/`, `artifacts/results/r5_caf_delta_curves_20260803/`
-- Artifact documentation index: `artifacts/results/ARTIFACT_DOCS_INDEX.md`
+- Artifact documentation index: `artifacts/results/catalog/README.md`
 - Reproducible follow-up script: `code/scripts/run_r5_supervisor_followup.py`
 - Core and second-round scripts: `code/scripts/run_ww_diffdecision_core_audit.py`, `code/scripts/run_r5_supervisor_round2.py`
 - Real-evidence dynamics script: `code/scripts/run_real_vgg_target_flanker_dynamics_audit.py`
@@ -47,7 +47,7 @@ pytest tests/test_all_age_group_extension.py tests/test_all_age_time_scale_refin
 - Distinguish the retained legacy baseline from the exploratory choice-coupled schedule result; neither is a final validated model.
 - Treat `all_age_model_update_20260807` as an in-sample diagnostic representative-subset update, not a held-out or hierarchical full-cohort fit.
 - Do not overwrite existing result bundles. Put new supervisor or mechanism follow-ups in a new directory under `artifacts/results/`.
-- Before using old generated Markdown under `artifacts/results/`, check `artifacts/results/ARTIFACT_DOCS_INDEX.md` for its category and trust level.
+- Before using old generated Markdown under `artifacts/results/`, check `artifacts/results/catalog/README.md` and its catalogs for the current location and trust level.
 - Validate derived CAF/CRF tables against raw trial-level rows before plotting or interpreting them.
 - Use actual RT coordinates for CAF/CRF figures; do not relabel quantile indices as RT.
 - Keep random seeds fixed and recorded for simulations.
@@ -74,4 +74,4 @@ pytest tests/test_all_age_group_extension.py tests/test_all_age_time_scale_refin
 - `docs/current_results_and_limitations.md` summarizes the current interpretation and limitations.
 - `docs/r5-supervisor-followup.md` records the latest supervisor-question diagnostic and where to find each output.
 - `docs/r5-supervisor-systematic-report-20260803.md` organizes the recent checks into a discussion-ready narrative.
-- `artifacts/results/ARTIFACT_DOCS_INDEX.md` classifies generated result Markdown into current, supporting, exploratory, and legacy tiers.
+- `artifacts/results/catalog/README.md` links the current result catalog, migration table, and archived legacy classification.

@@ -392,4 +392,4 @@ P1 and P2 follow after the core framework is sufficiently stable. This workflow 
 
 - Jaffe et al. (2025), *An image-computable model of speeded decision-making*. VAM's reported qualitative failure concerns the **incongruent** CAF / fast-error pattern.
 - Rafiei et al. (2024), *The neural network RTNet exhibits the signatures of human perceptual decision-making*. This framework adopts its human-signature-first reasoning, not its task-specific signature list.
-- Current evidence boundaries are summarized in [Current Results and Limitations](current_results_and_limitations.md), [R5 Supervisor Follow-Up](r5-supervisor-followup.md), and the [Artifact Results Documentation Index](../artifacts/results/archive/legacy/artifact_docs_index.md).
+- Current evidence boundaries are summarized in [Current Results and Limitations](current_results_and_limitations.md), [R5 Supervisor Follow-Up](r5-supervisor-followup.md), and the [Artifact Results Documentation Index](../artifacts/results/catalog/README.md).

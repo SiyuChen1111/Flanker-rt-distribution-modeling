@@ -10,17 +10,17 @@
 
 | 顺序 | 实验 | 目的 | 结果与状态 | 主要入口 |
 |---:|---|---|---|---|
-| 1 | SD1 持续恢复脆弱性 | 在 VGG 与 Wong-Wang 之间减弱目标、增强干扰，并让状态跨 trial 延续 | 单个 trial 内可使恢复和 RT 变慢，但真实连续记录中没有改变选择；未形成错误序列依赖。探索性，未升级 | [报告](overview/candidate_SD1_persistent_target_recovery/final_report.md) |
-| 2 | SA1 持续空间注意 | 在 VGG 中间层让注意范围随时间收拢，并让收拢状态跨 trial 延续 | 确实改变了空间表征，但没有按预期同时产生更多快速错误和更差恢复；未进入正式序列检验。探索性，未升级 | [报告](overview/candidate_SA1_spatial_persistent_attention_20260909/final_report.md) |
-| 3 | 低秩 rank-1/rank-2 | 用一个恢复状态和一个方向状态调节 WW 前证据，同时保留右偏 RT 对照 | 只改变少量选择，lag 1-5 未稳定复现人类衰减。探索性，未升级 | [报告](overview/low_rank_history_rt_model_20260911_v2/README.md) |
-| 4 | 连续 rank-1 留出检查 | 在 75 人、33,661 条连续记录中比较真实顺序与打乱顺序 | 真实与打乱的验证差异接近零，未通过升级条件 | [报告](overview/continuous_rank1_holdout_final2/README.md) |
-| 5 | 证据噪声与可达到性重评 | 检查零均值证据变异和目标-干扰对比度调整能否补足快速错误 | 20 个噪声候选和 3 个可达到性对照均未达到固定改善标准；旧的“整个证据层失败”表述已撤回 | [报告](overview/history_evaluation_reassessment_20260911/reassessment_report.md) |
-| 6 | 人类三类历史分解 | 分开检验选择、条件、结果历史 | 结果历史同时关联 RT 和错误风险，证据最强；选择与条件历史主要支持 RT | [报告](overview/history_evaluation_reassessment_20260911/reassessment_report.md) |
-| 7 | A/B choice-condition 路线 | 比较只调时间与调 WW 前证据 | A_choice 通过 RT 指标；B_choice 也通过但参数触及边界；条件历史和联合模型未通过 | [报告](overview/choice_condition_history_comparison_20260911_v2/README.md) |
-| 8 | 持续方向选择状态 | 检查上一选择的方向残留是否跨多个 trial | 只有无持续性的即时版本通过，且强度触及边界；持续版本未复制人类方向 | [报告](overview/persistent_choice_trace_comparison_20260911_v1/report.md) |
-| 9 | 方向增益与早期干扰抑制 | 让上一选择增强同方向证据，并暂时抑制当前 flanker | 0/6 个历史候选通过；RT 数值略有改善，但选择历史方向不对 | [报告](overview/choice_history_gain_inhibition_comparison_20260912_v1/report.md) |
-| 10 | 两通道相对证据诊断 | 判断四方向竞争能否压缩为目标与 flanker 的相对竞争 | 另外两个方向很少进入竞争，但两通道只有约 50.1% trial 完成决定，不能替代四通道 | [报告](overview/two_channel_relative_evidence_diagnostic_20260913_v1/report.md) |
-| 11 | 双时间尺度结果历史 | 用慢速易错状态解释错误聚集，用短暂觉察状态解释后错误减速 | 按 20 分钟限制中断；已完成候选均因一致条件错误不足而无法评价，后半实验未运行 | [中断说明](overview/dual_state_outcome_history_20260914_v1/interrupted_run_note_zh.md) |
+| 1 | SD1 持续恢复脆弱性 | 在 VGG 与 Wong-Wang 之间减弱目标、增强干扰，并让状态跨 trial 延续 | 单个 trial 内可使恢复和 RT 变慢，但真实连续记录中没有改变选择；未形成错误序列依赖。探索性，未升级 | [报告](recovery/README.md) |
+| 2 | SA1 持续空间注意 | 在 VGG 中间层让注意范围随时间收拢，并让收拢状态跨 trial 延续 | 确实改变了空间表征，但没有按预期同时产生更多快速错误和更差恢复；未进入正式序列检验。探索性，未升级 | [报告](spatial_attention/README.md) |
+| 3 | 低秩 rank-1/rank-2 | 用一个恢复状态和一个方向状态调节 WW 前证据，同时保留右偏 RT 对照 | 只改变少量选择，lag 1-5 未稳定复现人类衰减。探索性，未升级 | [报告](low_rank/README.md) |
+| 4 | 连续 rank-1 留出检查 | 在 75 人、33,661 条连续记录中比较真实顺序与打乱顺序 | 真实与打乱的验证差异接近零，未通过升级条件 | [报告](low_rank/runs/holdout/README.md) |
+| 5 | 证据噪声与可达到性重评 | 检查零均值证据变异和目标-干扰对比度调整能否补足快速错误 | 20 个噪声候选和 3 个可达到性对照均未达到固定改善标准；旧的“整个证据层失败”表述已撤回 | [报告](history_analysis/README.md) |
+| 6 | 人类三类历史分解 | 分开检验选择、条件、结果历史 | 结果历史同时关联 RT 和错误风险，证据最强；选择与条件历史主要支持 RT | [报告](history_analysis/README.md) |
+| 7 | A/B choice-condition 路线 | 比较只调时间与调 WW 前证据 | A_choice 通过 RT 指标；B_choice 也通过但参数触及边界；条件历史和联合模型未通过 | [报告](choice_condition/README.md) |
+| 8 | 持续方向选择状态 | 检查上一选择的方向残留是否跨多个 trial | 只有无持续性的即时版本通过，且强度触及边界；持续版本未复制人类方向 | [报告](choice_trace/README.md) |
+| 9 | 方向增益与早期干扰抑制 | 让上一选择增强同方向证据，并暂时抑制当前 flanker | 0/6 个历史候选通过；RT 数值略有改善，但选择历史方向不对 | [报告](gain_inhibition/README.md) |
+| 10 | 两通道相对证据诊断 | 判断四方向竞争能否压缩为目标与 flanker 的相对竞争 | 另外两个方向很少进入竞争，但两通道只有约 50.1% trial 完成决定，不能替代四通道 | [报告](relative_evidence/README.md) |
+| 11 | 双时间尺度结果历史 | 用慢速易错状态解释错误聚集，用短暂觉察状态解释后错误减速 | 按 20 分钟限制中断；已完成候选均因一致条件错误不足而无法评价，后半实验未运行 | [中断说明](outcome_history/README.md) |
 
 ## 相关旁支实验
 
@@ -52,7 +52,7 @@
 
 ## 文件保留规则
 
-本索引不移动原始结果目录，因为报告、代码和图形之间已有路径引用。Git 只保留以下内容：
+原结果已经按研究问题移动到上述短目录；旧路径可在 [迁移表](../catalog/paths.csv) 中查询。Git 继续只保留以下内容：
 
 - 实验入口、共用评估脚本和回归测试；
 - 每个主要实验的一份结论报告；
@@ -61,10 +61,10 @@
 
 逐 trial 大表、NPZ 缓存、完整图集、PNG 副本和重复试跑目录继续作为本地生成物保存，不纳入本次提交。以下目录仅用于溯源或调试，不作为正式阅读入口：
 
-- `low_rank_history_rt_model_20260911_smoke*`；
-- `continuous_rank1_holdout_20260911_v2` 至 `v13`、`continuous_rank1_holdout_final3` 和 `final4`；
-- `evidence_mechanism_screen_20260911_v3`、`v4`、`final` 和 `final_v2`；
-- `choice_history_gain_inhibition_comparison_20260912_v1_uncapped`；
+- `archive/low_rank/smoke1` 至 `smoke4`；
+- `archive/continuous_rank1/` 中的中间版本；
+- `archive/evidence_screen/` 中的中间版本；
+- `archive/gain_inhibition/uncapped`；
 - 各实验目录中的 `discovery_grid/`、逐 trial 文件和重复格式图片。
 
 ## 复现入口
@@ -90,7 +90,7 @@ python code/scripts/run_two_channel_relative_evidence_diagnostic.py --output-dir
 python code/scripts/run_dual_state_outcome_history_model.py --output-dir <new-dir>
 ```
 
-SA1 的完整运行顺序保留在其 `final_report.md` 中。统一绘图入口为 `code/scripts/plot_model_evaluation_standard.py`。
+SA1 的完整运行顺序保留在 [空间注意报告](spatial_attention/README.md) 中。统一绘图入口为 `code/scripts/plot_model_evaluation_standard.py`。
 
 ## 当前科学判断
 

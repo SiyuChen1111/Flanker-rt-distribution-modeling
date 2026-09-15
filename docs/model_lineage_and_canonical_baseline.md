@@ -134,7 +134,7 @@ Focused tests verify:
 2. `configs/canonical_baseline_manifest.json` for the exact fixed C0 identity.
 3. This document for lineage and restrictions.
 4. `docs/PRESENTATION_MODEL_MANIFEST.md` for detailed evidence and figure provenance.
-5. `artifacts/results/archive/legacy/artifact_docs_index.md` before interpreting older generated reports.
+5. `artifacts/results/catalog/README.md` before interpreting older generated reports.
 
 Historical and exploratory files were indexed rather than moved or deleted. This preserves reproducibility while making the active path explicit.
 
