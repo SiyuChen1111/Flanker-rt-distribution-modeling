@@ -21,9 +21,9 @@ from canonical_choice_rt import apply_canonical_readout
 from optimize_natural_layer_to_time_rt_shape import ReadoutConfig
 from plot_model_evaluation_standard import prepare, make_all_figures, interval, save, BLUE, ORANGE, GRAY
 
-SOURCE=ROOT/'artifacts/results/history_evaluation_reassessment_20260911'
-INPUTS=ROOT/'artifacts/results/evidence_mechanism_screen_20260911_final_v3/frozen_inputs.npz'
-OUT=ROOT/'artifacts/results/persistent_choice_trace_comparison_20260911_v1'
+SOURCE=ROOT/'artifacts/results/serial/history_analysis/main'
+INPUTS=ROOT/'artifacts/results/serial/archive/evidence_screen/final1/frozen_inputs.npz'
+OUT=ROOT/'artifacts/results/serial/choice_trace'
 SEED=20260911
 RHO_GRID=(0.,.60,.75,.90)
 BETA_GRID=(-.08,-.04,0.,.04,.08)

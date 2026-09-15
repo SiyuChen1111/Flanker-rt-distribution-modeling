@@ -32,12 +32,12 @@
     "causal_commitment_audit": "code/scripts/run_c0v2_causal_commitment_audit.py"
   },
   "outputs": {
-    "root": "artifacts/results/c0v2_causal_commitment_baseline_20260813_v2",
-    "trial_predictions": "artifacts/results/c0v2_causal_commitment_baseline_20260813_v2/c0v2_all_age_trial_level_predictions.csv",
-    "qa": "artifacts/results/c0v2_causal_commitment_baseline_20260813_v2/qa.json",
-    "caf_figure": "artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/figures_publication/all_age_caf_updated_model.png",
-    "rt_distribution_figure": "artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/figures_publication/all_age_rt_distribution_updated_model.png",
-    "timing_boundary_figure": "artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/figures_publication/condition_rt_alignment_before_after.png"
+    "root": "artifacts/results/current/c0v2/baseline",
+    "trial_predictions": "artifacts/results/current/c0v2/baseline/data/c0v2_all_age_trial_level_predictions.csv",
+    "qa": "artifacts/results/current/c0v2/baseline/config/qa.json",
+    "caf_figure": "artifacts/results/current/all_age/model/figures/all_age_caf_updated_model.png",
+    "rt_distribution_figure": "artifacts/results/current/all_age/model/figures/all_age_rt_distribution_updated_model.png",
+    "timing_boundary_figure": "artifacts/results/current/all_age/model/figures/condition_rt_alignment_before_after.png"
   },
   "interpretation_boundary": "This extension belongs to the C0 result system but does not redefine C0 or provide held-out evidence for an age mechanism."
 }

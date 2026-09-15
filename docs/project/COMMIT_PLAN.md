@@ -49,8 +49,8 @@ This is the most important commit to make first.
 - `config/`
 
 #### Key curated results / memos
-- `artifacts/results/organized/`
-- `artifacts/results/age_groups_full_matched_compare/`
+- `artifacts/results/archive/legacy_organized/`
+- `artifacts/results/archive/legacy/age_groups/full_matched/`
 
 ### Why this batch first
 
@@ -71,11 +71,11 @@ Only do this if repo size remains acceptable.
 
 ### Include
 
-- `artifacts/results/age_groups/`
-- `artifacts/results/age_groups_response_supervision_interim/`
-- `artifacts/results/age_groups_response_supervision_frozen/`
-- `artifacts/results/proposal_aligned_behavior/`
-- `artifacts/results/age_groups_interim/`
+- `artifacts/results/archive/legacy/age_groups/raw/`
+- `artifacts/results/archive/legacy/response_supervision/interim/`
+- `artifacts/results/archive/legacy/response_supervision/frozen/`
+- `artifacts/results/human/overview/`
+- `artifacts/results/archive/legacy/age_groups/interim/`
 
 ### Why this batch is optional
 
@@ -190,8 +190,8 @@ If you want the safest and cleanest first GitHub push, start with:
 - `docs/`
 - `code/`
 - `config/`
-- `artifacts/results/organized/`
-- `artifacts/results/age_groups_full_matched_compare/`
+- `artifacts/results/archive/legacy_organized/`
+- `artifacts/results/archive/legacy/age_groups/full_matched/`
 
 This gives you:
 - the cleaned repo structure

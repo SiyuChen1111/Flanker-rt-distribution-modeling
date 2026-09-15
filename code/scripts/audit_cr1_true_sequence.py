@@ -17,7 +17,7 @@ from competitive_recovery_ww import apply_competitive_recovery, state_transition
 from run_candidate_SD1_persistence import make_pilot, boundaries, lag_pairs, serial_metric, PILOT, CACHE
 from run_candidate_SD1_persistent_target_recovery import simulate, dynamics, digest
 
-DEFAULT = ROOT/'artifacts/results/cr1_true_sequence_audit_20260910_v1'
+DEFAULT = ROOT/'artifacts/results/model/evidence/cr1/audits/sequence'
 SEEDS = tuple(range(2026091001, 2026091006))
 
 
@@ -44,7 +44,7 @@ def main():
     parser.add_argument('--output-dir', type=Path, default=DEFAULT)
     out = parser.parse_args().output_dir.resolve()
     out.mkdir(parents=True, exist_ok=False)
-    source_onsets = ROOT/'artifacts/results/candidate_SD1_persistent_target_recovery/recovery_onset.json'
+    source_onsets = ROOT/'artifacts/results/serial/recovery/config/recovery_onset.json'
     sources = [PILOT, CACHE, source_onsets, Path(__file__), ROOT/'code/scripts/competitive_recovery_ww.py',
                ROOT/'code/scripts/vgg_wongwang_lim.py', ROOT/'code/scripts/canonical_choice_rt.py']
     hashes = {str(p.relative_to(ROOT)): digest(p) for p in sources}

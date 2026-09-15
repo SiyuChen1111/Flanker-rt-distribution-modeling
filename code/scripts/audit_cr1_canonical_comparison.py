@@ -24,9 +24,9 @@ from run_candidate_SD1_persistent_target_recovery import simulate
 
 AGES = ['30-39', '40-49', '50-59', '60-69']
 SEEDS = tuple(range(2026091001, 2026091006))
-SAVED = ROOT/'artifacts/results/c0v2_causal_commitment_baseline_20260813_v2/c0v2_all_age_trial_level_predictions.csv'
-PARENT = ROOT/'artifacts/results/all_age_groups_20260806'
-DEFAULT = ROOT/'artifacts/results/cr1_canonical_identity_audit_20260910_v1'
+SAVED = ROOT/'artifacts/results/current/c0v2/baseline/data/c0v2_all_age_trial_level_predictions.csv'
+PARENT = ROOT/'artifacts/results/current/all_age'
+DEFAULT = ROOT/'artifacts/results/model/evidence/cr1/audits/identity'
 
 
 def digest(path):

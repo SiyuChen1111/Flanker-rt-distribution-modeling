@@ -9,7 +9,7 @@ from run_candidate_SD1_persistent_target_recovery import simulate
 from competitive_recovery_ww import mixed_evidence
 
 ROOT=Path(__file__).resolve().parents[2]
-OUT=ROOT/'artifacts/results/candidate_CR1_competitive_recovery_20260910'
+OUT=ROOT/'artifacts/results/model/evidence/cr1/runs/pilot'
 STRENGTH=.08; RHO=.75; BAD=.5; SEED=2026091001; ONSETS={'young_20_29':14,'older_80_89':22}; RAMP=5
 
 def main():

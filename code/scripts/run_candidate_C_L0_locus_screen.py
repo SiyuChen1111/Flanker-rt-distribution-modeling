@@ -27,12 +27,12 @@ if str(SCRIPT_DIR) not in sys.path:
 
 from run_candidate_B_directional_initial_state import extract_evidence, make_inputs, verify_b0_identity
 
-OUT = ROOT / "artifacts/results/candidate_C_L0_locus_screen_20260816"
-B_DIR = ROOT / "artifacts/results/candidate_B_directional_initial_state_20260816"
+OUT = ROOT / "artifacts/results/serial/archive/early_candidates/locus_screen"
+B_DIR = ROOT / "artifacts/results/serial/archive/early_candidates/directional_state"
 SUBSET_PATH = B_DIR / "candidate_B_diagnostic_subset.csv"
 EVIDENCE_PATH = B_DIR / "candidate_B_evidence_cache.npz"
-PARAMS_PATH = ROOT / "artifacts/results/all_age_groups_20260806/results/all_age_group_parameters.csv"
-FULL_C0_PATH = ROOT / "artifacts/results/c0v2_causal_commitment_baseline_20260813_v2/c0v2_all_age_trial_level_predictions.csv"
+PARAMS_PATH = ROOT / "artifacts/results/current/all_age/data/all_age_group_parameters.csv"
+FULL_C0_PATH = ROOT / "artifacts/results/current/c0v2/baseline/data/c0v2_all_age_trial_level_predictions.csv"
 MANIFEST_PATH = ROOT / "configs/canonical_baseline_manifest.json"
 PARENT_FILES = (
     MANIFEST_PATH,

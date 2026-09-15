@@ -15,7 +15,7 @@ from train_age_groups_efficient import attach_flanker_labels_from_csv, compute_h
 
 
 AGE_GROUPS = ("20-29", "80-89")
-DEFAULT_ROOT = RESULTS_ROOT / "repro_legacy_interim" / "true_single_subject_feasibility_rt_response_only"
+DEFAULT_ROOT = RESULTS_ROOT / "archive/legacy/reproduction" / "true_single_subject_feasibility_rt_response_only"
 EVIDENCE_ROOT = Path(".sisyphus") / "evidence"
 SUBJECT_SKEW_THRESHOLD = 0.5
 
@@ -851,8 +851,8 @@ def main() -> None:
     reagg_dir = output_root / "reaggregated"
     reagg_dir.mkdir(parents=True, exist_ok=True)
 
-    heterogeneity_path = RESULTS_ROOT / "repro_legacy_interim" / "dynamic_selection_single_subject" / "reaggregated" / "success_bar.json"
-    capture_path = RESULTS_ROOT / "repro_legacy_interim" / "minimal_conflict_capture_probe" / "reaggregated" / "success_bar.json"
+    heterogeneity_path = RESULTS_ROOT / "archive/legacy/reproduction" / "dynamic_selection_single_subject" / "reaggregated" / "success_bar.json"
+    capture_path = RESULTS_ROOT / "archive/legacy/reproduction" / "minimal_conflict_capture_probe" / "reaggregated" / "success_bar.json"
     heterogeneity_verdict = _load_json(heterogeneity_path).get("verdict") if heterogeneity_path.exists() else "UNKNOWN"
     capture_verdict = _load_json(capture_path).get("verdict") if capture_path.exists() else "UNKNOWN"
 

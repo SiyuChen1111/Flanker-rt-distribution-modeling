@@ -17,7 +17,7 @@ from scipy.stats import skew
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_DATA = PROJECT_ROOT / "data/vam_data"
-DEFAULT_OUTPUT = PROJECT_ROOT / "artifacts/results/human_signature_audit_v1_20260812"
+DEFAULT_OUTPUT = PROJECT_ROOT / "artifacts/results/human/signatures"
 DEFAULT_TARGET_DOC = PROJECT_ROOT / "docs/human_signature_targets_v1.md"
 AGE_GROUPS = ["20-29", "30-39", "40-49", "50-59", "60-69", "70-79", "80-89"]
 DIRECTIONS = {"L", "R", "U", "D"}

@@ -29,7 +29,7 @@ from train_age_groups_efficient import (
 AGE_GROUPS = ("20-29", "80-89")
 N_QUANTILES = 5
 SUBJECTS_PER_GROUP = 4
-DEFAULT_OUTPUT_ROOT = RESULTS_ROOT / "repro_legacy_interim" / "dynamic_selection_single_subject"
+DEFAULT_OUTPUT_ROOT = RESULTS_ROOT / "archive/legacy/reproduction" / "dynamic_selection_single_subject"
 
 
 def parse_args() -> argparse.Namespace:
@@ -806,10 +806,10 @@ def load_non_scale_params(npz_path: Path) -> Dict[str, Any]:
 def find_existing_phase1_artifact_dir(age_group: str) -> Optional[Path]:
     # Known repo-local dynamic-selection smoke outputs for 20-29.
     candidates = [
-        RESULTS_ROOT / "repro_legacy_interim" / f"dynamic_selection_{age_group.replace('-', '_')}_smoke" / "dynamic_selection_phase1",
-        RESULTS_ROOT / "repro_legacy_interim" / f"dynamic_selection_{age_group}_smoke" / "dynamic_selection_phase1",
-        RESULTS_ROOT / "repro_legacy_interim" / f"dynamic_selection_dmc_extension_{age_group.replace('-', '_')}_smoke" / "dynamic_selection_phase1",
-        RESULTS_ROOT / "repro_legacy_interim" / f"dynamic_selection_dmc_extension_{age_group}_smoke" / "dynamic_selection_phase1",
+        RESULTS_ROOT / "archive/legacy/reproduction" / f"dynamic_selection_{age_group.replace('-', '_')}_smoke" / "dynamic_selection_phase1",
+        RESULTS_ROOT / "archive/legacy/reproduction" / f"dynamic_selection_{age_group}_smoke" / "dynamic_selection_phase1",
+        RESULTS_ROOT / "archive/legacy/reproduction" / f"dynamic_selection_dmc_extension_{age_group.replace('-', '_')}_smoke" / "dynamic_selection_phase1",
+        RESULTS_ROOT / "archive/legacy/reproduction" / f"dynamic_selection_dmc_extension_{age_group}_smoke" / "dynamic_selection_phase1",
     ]
     for cand in candidates:
         if (cand / "predictions.npz").exists() and (cand / "summary.json").exists():

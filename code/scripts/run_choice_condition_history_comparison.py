@@ -10,9 +10,9 @@ from run_evidence_mechanism_screen import ROOT,parameters,simulate,participant_m
 from plot_model_evaluation_standard import prepare,make_all_figures,interval,save,BLUE,ORANGE,GRAY
 import matplotlib.pyplot as plt
 
-SOURCE=ROOT/'artifacts/results/history_evaluation_reassessment_20260911'
-INPUTS=ROOT/'artifacts/results/evidence_mechanism_screen_20260911_final_v3/frozen_inputs.npz'
-OUT=ROOT/'artifacts/results/choice_condition_history_comparison_20260911_v1'
+SOURCE=ROOT/'artifacts/results/serial/history_analysis/main'
+INPUTS=ROOT/'artifacts/results/serial/archive/evidence_screen/final1/frozen_inputs.npz'
+OUT=ROOT/'artifacts/results/serial/archive/choice_condition/v1'
 SEED=20260911
 FAMILIES={'choice':['choice'],'condition':['condition'],'joint':['choice','condition']}
 GRID=[(a,k) for a,k in itertools.product([-.1,-.05,0,.05,.1],repeat=2) if abs(a)+abs(k)<=.10000001]

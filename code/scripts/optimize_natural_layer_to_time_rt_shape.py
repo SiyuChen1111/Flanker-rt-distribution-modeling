@@ -44,7 +44,7 @@ from run_natural_layer_to_time_var_ww_diagnostic import (  # noqa: E402
 from train_age_groups_efficient import to_jsonable  # noqa: E402
 
 
-OUT_SUBDIR = "artifacts/results/diagnostics/natural_layer_to_time_var_ww/rt_shape_optimization"
+OUT_SUBDIR = "artifacts/results/model/diagnostics/natural_layer_to_time_var_ww/rt_shape_optimization"
 SCHEDULE = "natural_smooth_5stage"
 NORMALIZATION = "per_layer_gap_scale"
 
@@ -660,7 +660,7 @@ Mean RT can be handled by t0. RT shape is the real bottleneck. If a readout rule
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--cache_path", default="artifacts/results/diagnostics/layerwise_evidence_cache/layerwise_evidence.npz")
+    parser.add_argument("--cache_path", default="artifacts/results/model/diagnostics/layerwise_evidence_cache/layerwise_evidence.npz")
     parser.add_argument("--output_dir", default=OUT_SUBDIR)
     parser.add_argument("--max_trials", type=int, default=500)
     parser.add_argument("--time_steps", type=int, default=160)

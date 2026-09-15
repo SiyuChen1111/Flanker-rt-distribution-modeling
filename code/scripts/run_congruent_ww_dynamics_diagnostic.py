@@ -30,7 +30,7 @@ from run_representative_extreme_age_subset_fitting import (  # noqa: E402
 )
 
 
-BASE_DIR = PROJECT_ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+BASE_DIR = PROJECT_ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
 BEST_DIR = BASE_DIR / "best_model_R5_combined_best/results"
 OUT_DIR = BASE_DIR / "congruent_ww_dynamics_diagnostic"
 GROUP_ORDER = ["young_20_29", "older_80_89"]

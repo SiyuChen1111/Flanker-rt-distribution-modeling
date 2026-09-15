@@ -38,11 +38,11 @@ from run_natural_layer_to_time_var_ww_diagnostic import build_mu_schedule
 from run_r5_choice_coupled_schedule_optimization import compressed_schedule
 from train_age_groups_efficient import DIRECTION_MAP
 
-OUT = ROOT / "artifacts/results/candidate_B_directional_initial_state_20260816"
+OUT = ROOT / "artifacts/results/serial/archive/early_candidates/directional_state"
 MANIFEST = ROOT / "configs/canonical_baseline_manifest.json"
-PARAMS = ROOT / "artifacts/results/all_age_groups_20260806/results/all_age_group_parameters.csv"
-TIMING = ROOT / "artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/results/updated_model_parameters_by_age.csv"
-REFERENCE_BASE = ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+PARAMS = ROOT / "artifacts/results/current/all_age/data/all_age_group_parameters.csv"
+TIMING = ROOT / "artifacts/results/current/all_age/model/data/updated_model_parameters_by_age.csv"
+REFERENCE_BASE = ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
 AGE_ORDER = ["20-29", "30-39", "40-49", "50-59", "60-69", "70-79", "80-89"]
 ALLOC = {"20-29": 2, "30-39": 2, "40-49": 2, "50-59": 2, "60-69": 2, "70-79": 1, "80-89": 1}
 N_PER_PERSON = 256

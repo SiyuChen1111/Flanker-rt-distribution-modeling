@@ -8,7 +8,7 @@ from pathlib import Path
 from project_paths import PROJECT_ROOT
 
 
-ROOT = PROJECT_ROOT / "artifacts/results/all_age_groups_20260806"
+ROOT = PROJECT_ROOT / "artifacts/results/current/all_age"
 
 
 def main() -> None:

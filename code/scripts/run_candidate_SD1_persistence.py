@@ -18,10 +18,10 @@ from run_candidate_SD1_persistent_target_recovery import (
 from run_candidate_B_directional_initial_state import make_inputs
 from run_candidate_C_L0_locus_screen import ww_batch, readout_batch
 
-PILOT = ROOT / "artifacts/results/candidate_B_directional_initial_state_20260816/candidate_B_diagnostic_subset.csv"
-CACHE = ROOT / "artifacts/results/candidate_C_L0_locus_screen_20260816/candidate_C_L0_regenerated_evidence_cache.npz"
-PARAMS = ROOT / "artifacts/results/all_age_groups_20260806/results/all_age_group_parameters.csv"
-TIMING = ROOT / "artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/results/updated_model_parameters_by_age.csv"
+PILOT = ROOT / "artifacts/results/serial/archive/early_candidates/directional_state/candidate_B_diagnostic_subset.csv"
+CACHE = ROOT / "artifacts/results/serial/archive/early_candidates/locus_screen/candidate_C_L0_regenerated_evidence_cache.npz"
+PARAMS = ROOT / "artifacts/results/current/all_age/data/all_age_group_parameters.csv"
+TIMING = ROOT / "artifacts/results/current/all_age/model/data/updated_model_parameters_by_age.csv"
 
 
 def boundaries(f):

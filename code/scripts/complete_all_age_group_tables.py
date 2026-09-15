@@ -24,20 +24,20 @@ import matplotlib.pyplot as plt
 from project_paths import PROJECT_ROOT
 
 
-ROOT = PROJECT_ROOT / "artifacts/results/all_age_groups_20260806"
+ROOT = PROJECT_ROOT / "artifacts/results/current/all_age"
 RESULTS = ROOT / "results"
 FIGURES = ROOT / "figures_publication"
 AGE_GROUPS = ["20-29", "30-39", "40-49", "50-59", "60-69", "70-79", "80-89"]
 ANALYSIS_TO_AGE = {"young_20_29": "20-29", "older_80_89": "80-89"}
 EXTREME_METRICS = (
     PROJECT_ROOT
-    / "artifacts/results/r5_choice_coupled_schedule_optimization_20260803/selected_model_metrics.csv"
+    / "artifacts/results/model/r5/schedule/selected_model_metrics.csv"
 )
 MIDDLE_METRICS = RESULTS / "corrected_model_by_age/selected_model_metrics.csv"
 MIDDLE_PARAMETERS = RESULTS / "corrected_model_by_age/selected_parameters.csv"
 MECHANISM_SOURCE = (
     PROJECT_ROOT
-    / "artifacts/results/r5_real_vgg_target_flanker_audit_20260803/05_natural_emergence_evidence_chain"
+    / "artifacts/results/model/r5/evidence/05_natural_emergence_evidence_chain"
 )
 
 
@@ -225,7 +225,7 @@ The all-age run completed without creating a commit or pushing. The worktree alr
 - `code/scripts/write_model_identification.py`
 - `code/scripts/run_r5_choice_coupled_schedule_optimization.py`
 - `tests/test_all_age_group_extension.py`
-- `artifacts/results/all_age_groups_20260806/`
+- `artifacts/results/current/all_age/`
 
 ## Suggested commit message
 

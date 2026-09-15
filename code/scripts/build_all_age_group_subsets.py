@@ -14,7 +14,7 @@ from project_paths import PROJECT_ROOT
 from train_age_groups_efficient import DIRECTION_MAP
 
 META = PROJECT_ROOT / "data/vam_data/metadata.csv"
-OUT_DEFAULT = PROJECT_ROOT / "artifacts/results/all_age_groups_20260806"
+OUT_DEFAULT = PROJECT_ROOT / "artifacts/results/current/all_age"
 
 
 def main() -> None:

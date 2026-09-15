@@ -91,24 +91,24 @@ The mean RT alignment is strong, but the result is still in-sample. Model RT dis
 
 - `configs/presentation_model.json`: selected model fingerprint and fixed parameters.
 - `code/scripts/`: retained evidence, accumulator, readout, evaluation, and plotting pipeline.
-- `artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000/`: canonical two-group inputs and original R5 package.
-- `artifacts/results/r5_choice_coupled_schedule_optimization_20260803/`: corrected-equivalent trial predictions and selected schedule.
-- `artifacts/results/r5_caf_delta_curves_20260803/`: CAF and delta-curve outputs.
-- `artifacts/results/r5_rt_distribution_kde_20260803/`: RT-distribution outputs.
-- `artifacts/results/r5_real_vgg_target_flanker_audit_20260803/`: layer, temporal-evidence, and Wong-Wang mechanism outputs.
-- `artifacts/results/all_age_groups_20260806/`: seven-group audit, manifests, evidence caches, and base predictions.
-- `artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/`: current seven-group timing update, fit tables, CAF, and RT-distribution figures.
+- `artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000/`: canonical two-group inputs and original R5 package.
+- `artifacts/results/model/r5/schedule/`: corrected-equivalent trial predictions and selected schedule.
+- `artifacts/results/model/r5/evaluation/caf/`: CAF and delta-curve outputs.
+- `artifacts/results/model/r5/evaluation/rt/`: RT-distribution outputs.
+- `artifacts/results/model/r5/evidence/`: layer, temporal-evidence, and Wong-Wang mechanism outputs.
+- `artifacts/results/current/all_age/`: seven-group audit, manifests, evidence caches, and base predictions.
+- `artifacts/results/current/all_age/model/`: current seven-group timing update, fit tables, CAF, and RT-distribution figures.
 - `docs/`: model manifest, framework, limitations, reproduction, and cleanup record.
 - `tests/`: focused tests for the retained model and plotting inputs.
 
 ## Key figures
 
-- Presentation mechanism chain: `artifacts/results/r5_real_vgg_target_flanker_audit_20260803/05_natural_emergence_evidence_chain.pdf`
-- Corrected-equivalent CAF: `artifacts/results/r5_caf_delta_curves_20260803/current_model_caf_human_vs_model.pdf`
-- Corrected-equivalent RT distribution: `artifacts/results/r5_rt_distribution_kde_20260803/observed_vs_model_rt_kde.pdf`
-- Seven-group CAF: `artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/figures_publication/all_age_caf_updated_model.pdf`
-- Seven-group RT distributions: `artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/figures_publication/all_age_rt_distribution_updated_model.pdf`
-- Original R5 CAF: `artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000/best_model_R5_combined_best/figures/representative_caf_human_vs_model.pdf`
+- Presentation mechanism chain: `artifacts/results/model/r5/evidence/05_natural_emergence_evidence_chain.pdf`
+- Corrected-equivalent CAF: `artifacts/results/model/r5/evaluation/caf/current_model_caf_human_vs_model.pdf`
+- Corrected-equivalent RT distribution: `artifacts/results/model/r5/evaluation/rt/observed_vs_model_rt_kde.pdf`
+- Seven-group CAF: `artifacts/results/current/all_age/model/figures/all_age_caf_updated_model.pdf`
+- Seven-group RT distributions: `artifacts/results/current/all_age/model/figures/all_age_rt_distribution_updated_model.pdf`
+- Original R5 CAF: `artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000/best_model_R5_combined_best/figures/representative_caf_human_vs_model.pdf`
 
 ## Limitations
 

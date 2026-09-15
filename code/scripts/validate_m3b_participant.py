@@ -2,7 +2,7 @@ from pathlib import Path
 import json,numpy as np,pandas as pd
 from project_paths import PROJECT_ROOT as ROOT
 from nondecision_tail import sample_delay
-P=ROOT/'artifacts/results/c0v2_causal_commitment_baseline_20260813_v2/c0v2_all_age_trial_level_predictions.csv';OUT=ROOT/'artifacts/results/candidate_M3b_participant_validation_20260910';AGES=['20-29','30-39','40-49','50-59','60-69','70-79','80-89']
+P=ROOT/'artifacts/results/current/c0v2/baseline/data/c0v2_all_age_trial_level_predictions.csv';OUT=ROOT/'artifacts/results/model/rt/nondecision/m3b/runs/participant';AGES=['20-29','30-39','40-49','50-59','60-69','70-79','80-89']
 def score(x,col):
  rows=[]
  for uid,g in x.groupby('user_id'):

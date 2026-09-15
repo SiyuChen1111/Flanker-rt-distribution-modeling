@@ -310,10 +310,10 @@ def build_baseline_inputs(
 
 def load_existing_baseline_tables() -> Tuple[pd.DataFrame, pd.DataFrame]:
     same = pd.read_csv(
-        resolve_path("artifacts/results/diagnostics/same_subset_layerwise_vs_dmc/same_subset_model_summary.csv")
+        resolve_path("artifacts/results/model/diagnostics/same_subset_layerwise_vs_dmc/same_subset_model_summary.csv")
     )
     refined = pd.read_csv(
-        resolve_path("artifacts/results/diagnostics/refined_layerwise_vs_dmc_same_subset/refined_vs_dmc_summary.csv")
+        resolve_path("artifacts/results/model/diagnostics/refined_layerwise_vs_dmc_same_subset/refined_vs_dmc_summary.csv")
     )
     return same, refined
 
@@ -776,8 +776,8 @@ Safer wording:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--cache_path", default="artifacts/results/diagnostics/layerwise_evidence_cache/layerwise_evidence.npz")
-    parser.add_argument("--output_dir", default="artifacts/results/diagnostics/natural_layer_to_time_var_ww")
+    parser.add_argument("--cache_path", default="artifacts/results/model/diagnostics/layerwise_evidence_cache/layerwise_evidence.npz")
+    parser.add_argument("--output_dir", default="artifacts/results/model/diagnostics/natural_layer_to_time_var_ww")
     parser.add_argument("--max_trials", type=int, default=500)
     parser.add_argument("--time_steps", type=int, default=160)
     parser.add_argument("--dt_ms", type=int, default=10)

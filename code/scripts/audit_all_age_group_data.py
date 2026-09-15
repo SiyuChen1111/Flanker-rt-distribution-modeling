@@ -13,14 +13,14 @@ import pandas as pd
 
 from project_paths import PROJECT_ROOT
 
-OUT_DEFAULT = PROJECT_ROOT / "artifacts/results/all_age_groups_20260806"
+OUT_DEFAULT = PROJECT_ROOT / "artifacts/results/current/all_age"
 META = PROJECT_ROOT / "data/vam_data/metadata.csv"
 HUMAN_FILES = sorted(PROJECT_ROOT.glob("data/vam_data/user*df.csv"))
 REQUIRED_LABELS = {"L", "R", "U", "D"}
-MODEL_ROOT = PROJECT_ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+MODEL_ROOT = PROJECT_ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
 LEGACY_ROOT = MODEL_ROOT / "best_model_R5_combined_best"
-COUPLED_ROOT = PROJECT_ROOT / "artifacts/results/r5_choice_coupled_schedule_optimization_20260803"
-MECHANISM_ROOT = PROJECT_ROOT / "artifacts/results/r5_real_vgg_target_flanker_audit_20260803"
+COUPLED_ROOT = PROJECT_ROOT / "artifacts/results/model/r5/schedule"
+MECHANISM_ROOT = PROJECT_ROOT / "artifacts/results/model/r5/evidence"
 
 
 def args() -> argparse.Namespace:

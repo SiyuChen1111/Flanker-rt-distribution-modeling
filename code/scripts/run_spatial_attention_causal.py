@@ -83,7 +83,7 @@ def prepared_scope(scope):
             schedule=compressed_schedule(sc['compression'],sc['late_shift_seconds'],sc['width_scale']).to_numpy(np.float32)
             out[group]=dict(rows=selected,base=item['base'],cfg=cfg,schedule=schedule,baseline_input=item['input'])
         return out
-    params=pd.read_csv(ROOT/'artifacts/results/all_age_groups_20260806/results/all_age_group_parameters.csv').set_index('age_group')
+    params=pd.read_csv(ROOT/'artifacts/results/current/all_age/data/all_age_group_parameters.csv').set_index('age_group')
     draws=np.random.default_rng(20260530).standard_normal(len(rows));out={}
     for age,ix in rows.groupby('age_group',sort=False).groups.items():
         p=params.loc[age];base=rows.loc[ix].copy().reset_index(drop=True)

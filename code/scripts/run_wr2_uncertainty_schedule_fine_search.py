@@ -17,7 +17,7 @@ import pandas as pd
 from project_paths import PROJECT_ROOT
 
 
-BASE_DIR = PROJECT_ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+BASE_DIR = PROJECT_ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
 BASE_SCRIPT = BASE_DIR / "mechanism_redesign_conflict_adaptive_schedule/scripts/run_mechanism_redesign_conflict_adaptive_schedule.py"
 OUT_DIR = BASE_DIR / "wr2_uncertainty_schedule_fine_search"
 SEED_PARAMS = {

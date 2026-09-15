@@ -27,10 +27,10 @@ from project_paths import PROJECT_ROOT  # noqa: E402
 from run_representative_extreme_age_subset_fitting import load_trial_cache, subset_cache  # noqa: E402
 
 
-ROOT = PROJECT_ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+ROOT = PROJECT_ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
 R5 = ROOT / "best_model_R5_combined_best"
 R5_RESULTS = R5 / "results"
-OUT = PROJECT_ROOT / "artifacts/results/r5_supervisor_followup"
+OUT = PROJECT_ROOT / "artifacts/results/model/r5/audits/supervisor_followup"
 SEEDS = list(range(20260801, 20260811))
 DT_MS = 10
 TIME_STEPS = 80

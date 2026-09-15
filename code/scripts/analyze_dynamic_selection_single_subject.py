@@ -18,7 +18,7 @@ from train_age_groups_efficient import (
 
 AGE_GROUPS = ("20-29", "80-89")
 N_QUANTILES = 5
-DEFAULT_ROOT = RESULTS_ROOT / "repro_legacy_interim" / "dynamic_selection_single_subject"
+DEFAULT_ROOT = RESULTS_ROOT / "archive/legacy/reproduction" / "dynamic_selection_single_subject"
 
 
 def parse_args() -> argparse.Namespace:

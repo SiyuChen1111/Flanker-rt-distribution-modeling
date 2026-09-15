@@ -1,0 +1,30 @@
+{
+  "seed": 20260911,
+  "n_trials": 33307,
+  "participants": 75,
+  "discovery": 16586,
+  "validation": 16721,
+  "rho": [
+    0.0,
+    0.6,
+    0.75,
+    0.9
+  ],
+  "levels": [
+    0.0,
+    0.02,
+    0.04,
+    0.06,
+    0.08
+  ],
+  "span_denom": 1.8487883806228638,
+  "span_ratio_clipped": true,
+  "early_window_raw_s": 0.1,
+  "flanker_source": "current stimulus flanker_label",
+  "history": "model commitment only",
+  "reset": "participant/session/trial gap/uncrossed",
+  "source_hashes": {
+    "artifacts/results/serial/archive/evidence_screen/final1/frozen_inputs.npz": "170f8a5c3282830e0b6cb02b6ec6bbd1cfcbd805ac4cd0a25246debcad63d072",
+    "artifacts/results/serial/history_analysis/runs/models/C0v2/evaluated_trials.csv.gz": "f183b7b14abf1b956ef17079fc9927632092198e89d0fd41818ba82da961b949"
+  }
+}

@@ -413,7 +413,7 @@ def build_pdf() -> None:
             ),
             Spacer(1, 3 * mm),
             p(
-                "数据来源：artifacts/results/r5_choice_coupled_schedule_optimization_20260803/selected_trial_level_predictions.csv。当前结果为探索性代表性子样本优化。",
+                "数据来源：artifacts/results/model/r5/schedule/selected_trial_level_predictions.csv。当前结果为探索性代表性子样本优化。",
                 styles["note"],
             ),
         ]

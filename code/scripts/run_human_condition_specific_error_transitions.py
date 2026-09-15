@@ -31,7 +31,7 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_DATA = ROOT / "data/vam_data"
-DEFAULT_OUTPUT = ROOT / "artifacts/results/human_condition_specific_error_transitions_20260815"
+DEFAULT_OUTPUT = ROOT / "artifacts/results/human/history/transitions"
 AGE_GROUPS = ["20-29", "30-39", "40-49", "50-59", "60-69", "70-79", "80-89"]
 DIRECTIONS = {"L", "R", "U", "D"}
 MIN_RT_MS = 250.0

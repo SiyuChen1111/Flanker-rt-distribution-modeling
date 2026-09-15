@@ -5,8 +5,8 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 from scipy.stats import gaussian_kde
 
-OUT=Path('artifacts/results/hla1_c0v2_visual_comparison_202609_v1')
-SRC=Path('artifacts/results/hla1_raw_session_validation_20260910_v1/predictions.csv.gz')
+OUT=Path('artifacts/results/model/rt/latency/visual')
+SRC=Path('artifacts/results/model/rt/latency/raw_session/predictions.csv.gz')
 plt.rcParams.update({'font.family':'Arial Unicode MS','axes.unicode_minus':False,'figure.dpi':140,'savefig.dpi':220,'svg.fonttype':'none','pdf.fonttype':42})
 COL={'Human':'#20252b','C0v2':'#8b9198','HLA1':'#138a8a'}
 
@@ -80,7 +80,7 @@ def main():
       s=dd[dd.source==k].groupby('age_group').delta_ms.mean().reindex(ages); ax.plot(ages,s.values,'o-',label=k,color=COL[k],lw=2)
     ax.axhline(0,color='k',lw=1); ax.set_ylabel('不一致 − 一致正确 RT（ms）'); ax.set_xlabel('年龄组'); ax.set_title('正确试次的 congruency RT 差异'); ax.grid(alpha=.2); ax.legend(frameon=False); save(fig,'05_correct_delta'); dd.to_csv(OUT/'delta_participant.csv',index=False)
     # performance
-    ps=pd.read_csv('artifacts/results/hla1_raw_session_validation_20260910_v1/age_summary.csv'); fig,ax=plt.subplots(figsize=(10,4.8)); x=np.arange(len(ps)); ax.bar(x-.18,ps.base_rmse*1000,.36,label='C0v2',color=COL['C0v2']); ax.bar(x+.18,ps.candidate_rmse*1000,.36,label='HLA1',color=COL['HLA1']); ax.set_xticks(x,ps.age_group); ax.set_ylabel('RT RMSE（ms）'); ax.set_title('评估试次 RT 误差：HLA1 的收益具有年龄差异'); ax.legend(frameon=False); ax.grid(axis='y',alpha=.2); save(fig,'06_age_rmse')
+    ps=pd.read_csv('artifacts/results/model/rt/latency/raw_session/age_summary.csv'); fig,ax=plt.subplots(figsize=(10,4.8)); x=np.arange(len(ps)); ax.bar(x-.18,ps.base_rmse*1000,.36,label='C0v2',color=COL['C0v2']); ax.bar(x+.18,ps.candidate_rmse*1000,.36,label='HLA1',color=COL['HLA1']); ax.set_xticks(x,ps.age_group); ax.set_ylabel('RT RMSE（ms）'); ax.set_title('评估试次 RT 误差：HLA1 的收益具有年龄差异'); ax.legend(frameon=False); ax.grid(axis='y',alpha=.2); save(fig,'06_age_rmse')
     report='''# HLA1 与 C0v2 可视化说明\n\n数据为后半段评估试次（17,762 行，75 人）。Human 是真实 RT，C0v2 是先前模型，HLA1 在 C0v2 的最终 RT 上加入训练半段估计的个人校准偏移。选择和竞争轨迹相同，因此 CAF、错误—正确 RT 差异保持不变；主要变化是 RT 分布的位置。40–49 岁组误差上升，说明收益不是普遍的。\n'''
     (OUT/'README.md').write_text(report)
     print('generated',len(list(OUT.glob('*.png'))),'figures')

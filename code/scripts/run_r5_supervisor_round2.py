@@ -28,9 +28,9 @@ from project_paths import PROJECT_ROOT  # noqa: E402
 from vgg_wongwang_lim import WongWangMultiClassDecision  # noqa: E402
 
 
-FOLLOWUP = PROJECT_ROOT / "artifacts/results/r5_supervisor_followup"
-CORE = PROJECT_ROOT / "artifacts/results/ww_diffdecision_core_audit_20260802"
-OUT = PROJECT_ROOT / "artifacts/results/r5_supervisor_round2_20260802"
+FOLLOWUP = PROJECT_ROOT / "artifacts/results/model/r5/audits/supervisor_followup"
+CORE = PROJECT_ROOT / "artifacts/results/model/r5/audits/ww_core"
+OUT = PROJECT_ROOT / "artifacts/results/model/r5/audits/supervisor_round2"
 SEEDS = [20260820, 20260821, 20260822, 20260823, 20260824]
 DT_MS = 10
 HORIZON_MS = 2000

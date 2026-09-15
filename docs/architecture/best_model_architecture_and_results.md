@@ -367,13 +367,13 @@ A recent synthesis smoke experiment (`2026-05-05`) demonstrated a breakthrough f
 | Path | Content |
 |---|---|
 | `artifacts/checkpoints/age_groups_matched/20-29/eval_next_steps/` | Phase A–D evaluation results |
-| `artifacts/results/rt_model_variational_ww_synthesis/` | Var→WW synthesis results |
+| `artifacts/results/model/alternatives/variational_ww/` | Var→WW synthesis results |
 | `docs/history/logs.md` | Complete research timeline (Phases 0–15) |
 
 ### Key Memos
 | Path | Content |
 |---|---|
-| `artifacts/results/organized/handoff/error_regime_experiment_chain_memo.md` | WW error-regime chain findings |
+| `artifacts/results/archive/legacy_organized/handoff/error_regime_experiment_chain_memo.md` | WW error-regime chain findings |
 | `artifacts/results/rt_model_next_step/06_synthesis/final_successor_branch_memo.md` | Successor screening verdict: `NO_SUCCESSOR_BRANCH_CLEARED_GATES` |
 | `artifacts/results/rt_model_hsfa_v3_1/06_synthesis/hsfa_v3_1_final_memo.md` | HSFA repair verdict: `HSFA_V3_1_KILL_AND_START_STAGE1_UNCERTAINTY_PLAN` |
 

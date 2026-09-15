@@ -7,7 +7,7 @@
     "model_id": "M0_fast_error_baseline",
     "status": "frozen_audit_only",
     "choice_rule": "trajectory_max_choice",
-    "result_dir": "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000/best_model_R5_combined_best"
+    "result_dir": "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000/best_model_R5_combined_best"
   },
   "superseded_canonical_candidate": {
     "model_id": "C0_canonical_choice_rt_baseline",
@@ -16,16 +16,16 @@
     "provenance_preserved": true
   },
   "canonical_result": {
-    "result_dir": "artifacts/results/r5_choice_coupled_schedule_optimization_20260803",
-    "trial_predictions": "artifacts/results/r5_choice_coupled_schedule_optimization_20260803/selected_trial_level_predictions.csv",
-    "qa": "artifacts/results/r5_choice_coupled_schedule_optimization_20260803/qa.json",
+    "result_dir": "artifacts/results/model/r5/schedule",
+    "trial_predictions": "artifacts/results/model/r5/schedule/selected_trial_level_predictions.csv",
+    "qa": "artifacts/results/model/r5/schedule/qa.json",
     "scope": "two representative age groups, 5000 selected trials per group, in-sample diagnostic"
   },
   "canonical_extensions": {
     "C0_all_age_diagnostic_extension": {
       "status": "CANONICAL C0 RESULT EXTENSION; NOT A SEPARATE PARENT MODEL",
       "manifest": "configs/c0_all_age_diagnostic_extension.json",
-      "result_dir": "artifacts/results/all_age_groups_20260806/all_age_model_update_20260807",
+      "result_dir": "artifacts/results/current/all_age/model",
       "scope": "seven age groups, 5000 representative trials per group, same-data diagnostic timing calibration",
       "inherits_decision_semantics_from": "C0_canonical_choice_rt_baseline",
       "future_model_branch_point": false
@@ -44,7 +44,7 @@
     "frontend": "VGG16",
     "vgg_layers": ["conv3", "conv4", "conv5", "pooled", "final"],
     "normalization": "per_layer_gap_scale",
-    "evidence_cache": "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000/evidence_cache/representative_subset_layerwise_evidence.npz"
+    "evidence_cache": "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000/evidence_cache/representative_subset_layerwise_evidence.npz"
   },
   "time_grid": {
     "steps": 80,

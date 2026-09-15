@@ -12,7 +12,7 @@ import pandas as pd
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-BASE = PROJECT_ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+BASE = PROJECT_ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
 BEST_FIG_DIR = BASE / "best_model_R5_combined_best/figures_publication"
 COMPLETE_DIR = BASE / "faithful_ww_hvenet_core_fit_stage2_stage3_completion"
 HUMAN_METRICS = BASE / "readout_choice_uncertainty_mechanism_comparison/metrics/human_reference_rt_error_metrics.csv"

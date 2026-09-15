@@ -37,8 +37,8 @@ from run_r5_supervisor_followup import group_params  # noqa: E402
 from run_representative_extreme_age_subset_fitting import load_trial_cache, subset_cache  # noqa: E402
 
 
-BASE = PROJECT_ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
-DEFAULT_OUT = PROJECT_ROOT / "artifacts/results/r5_choice_coupled_schedule_optimization_20260803"
+BASE = PROJECT_ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
+DEFAULT_OUT = PROJECT_ROOT / "artifacts/results/model/r5/schedule"
 GROUPS = ["young_20_29", "older_80_89"]
 GROUP_LABEL = {"young_20_29": "Young 20–29", "older_80_89": "Older 80–89"}
 LAYER_ORDER = ["conv3", "conv4", "conv5", "pooled", "final"]

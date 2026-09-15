@@ -22,7 +22,7 @@ if str(SCRIPT_DIR) not in sys.path:
 from project_paths import PROJECT_ROOT
 from run_flanker_dual_route_ww_comparison import subject_profiles, temporal_envelopes
 
-BASE = PROJECT_ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000/dual_source_conflict_test/20260719_ww_full_v1"
+BASE = PROJECT_ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000/dual_source_conflict_test/20260719_ww_full_v1"
 OUT = BASE / "figures"
 MODELS = ["M0_full_WR2", "M1_simultaneous", "M2_flanker_early_target_late", "M3_target_early_flanker_late"]
 LABELS = {"M0_full_WR2": "M0 Full WR2", "M1_simultaneous": "M1 Simultaneous", "M2_flanker_early_target_late": "M2 Flanker→Target", "M3_target_early_flanker_late": "M3 Reversed"}

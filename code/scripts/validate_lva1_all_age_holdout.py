@@ -13,9 +13,9 @@ from analyze_layerwise_evidence_ww import make_ww
 from run_natural_layer_to_time_var_ww_diagnostic import build_mu_schedule
 from run_representative_extreme_age_subset_fitting import load_trial_cache
 
-HOLDOUT=ROOT/'artifacts/results/candidate_LVA1_all_age_holdout_20260910'
-PARAMS=ROOT/'artifacts/results/all_age_groups_20260806/results/all_age_group_parameters.csv'
-CACHE_ROOT=ROOT/'artifacts/results/all_age_groups_20260806/evidence_cache'
+HOLDOUT=ROOT/'artifacts/results/model/evidence/lva/runs/all_age'
+PARAMS=ROOT/'artifacts/results/current/all_age/data/all_age_group_parameters.csv'
+CACHE_ROOT=ROOT/'artifacts/results/current/all_age/evidence_cache'
 AGES=['30-39','40-49','50-59','60-69']
 
 def score(frame):

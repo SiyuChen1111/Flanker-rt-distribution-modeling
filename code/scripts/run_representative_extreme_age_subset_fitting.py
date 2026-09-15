@@ -29,7 +29,7 @@ from optimize_natural_layer_to_time_rt_shape import (  # noqa: E402
 from project_paths import PROJECT_ROOT  # noqa: E402
 
 ANALYSIS_NAME = "representative_extreme_age_subset_5000"
-OUT_DIR = PROJECT_ROOT / "artifacts/results/diagnostics/natural_layer_to_time_var_ww" / ANALYSIS_NAME
+OUT_DIR = PROJECT_ROOT / "artifacts/results/model/diagnostics/natural_layer_to_time_var_ww" / ANALYSIS_NAME
 EVIDENCE_KEYS = ["evidence_conv3", "evidence_conv4", "evidence_conv5", "evidence_pooled", "evidence_final"]
 GROUPS = ["young_20_29", "older_80_89", "older_70_89"]
 T0_GRID = np.round(np.arange(0.10, 0.801, 0.05), 2).tolist()

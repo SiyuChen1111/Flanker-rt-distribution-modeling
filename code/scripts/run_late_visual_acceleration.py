@@ -14,8 +14,8 @@ from run_representative_extreme_age_subset_fitting import load_trial_cache
 from run_natural_layer_to_time_var_ww_diagnostic import normalize_layers,raw_layer_arrays,build_mu_schedule
 from run_r5_choice_coupled_schedule_optimization import compressed_schedule
 
-OUT=ROOT/'artifacts/results/candidate_LVA1_late_visual_acceleration_20260910'
-CORE=ROOT/'artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000'
+OUT=ROOT/'artifacts/results/model/evidence/lva/main'
+CORE=ROOT/'artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000'
 FACTORS=[1.,1.5,2.,3.]
 ONSETS={'young_20_29':14,'older_80_89':22}
 

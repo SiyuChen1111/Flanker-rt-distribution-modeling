@@ -41,10 +41,10 @@ from run_representative_extreme_age_subset_fitting import load_trial_cache, subs
 
 
 MANIFEST_PATH = PROJECT_ROOT / "configs/canonical_baseline_manifest.json"
-BASE = PROJECT_ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
-SAVED_PATH = PROJECT_ROOT / "artifacts/results/r5_choice_coupled_schedule_optimization_20260803/selected_trial_level_predictions.csv"
-FULL_TARGETS_PATH = PROJECT_ROOT / "artifacts/results/human_signature_audit_v1_20260812/human_signature_summary.csv"
-DEFAULT_OUTPUT = PROJECT_ROOT / "artifacts/results/c0_canonical_h1_h6_audit_20260813"
+BASE = PROJECT_ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
+SAVED_PATH = PROJECT_ROOT / "artifacts/results/model/r5/schedule/selected_trial_level_predictions.csv"
+FULL_TARGETS_PATH = PROJECT_ROOT / "artifacts/results/human/signatures/human_signature_summary.csv"
+DEFAULT_OUTPUT = PROJECT_ROOT / "artifacts/results/archive/baselines/c0_h1_h6"
 
 
 def parse_args() -> argparse.Namespace:

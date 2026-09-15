@@ -2,7 +2,7 @@ from pathlib import Path
 import json,hashlib,numpy as np,pandas as pd
 from project_paths import PROJECT_ROOT as ROOT
 from run_participant_latency_calibration import calibrate,predict,scores,P
-OUT=ROOT/'artifacts/results/hla1_temporal_validation_20260910_v1'
+OUT=ROOT/'artifacts/results/model/rt/latency/temporal'
 def main():
  OUT.mkdir(exist_ok=False);f=pd.read_csv(P,low_memory=False);f=f.sort_values(['user_id','age_group','row_index']).reset_index(drop=True); train=np.zeros(len(f),bool)
  for _,ix in f.groupby('user_id',sort=False).groups.items():

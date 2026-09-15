@@ -25,9 +25,9 @@ from project_paths import PROJECT_ROOT
 from run_r5_choice_coupled_schedule_optimization import SEED, accuracy_curve, safe_gap
 
 
-BASE = PROJECT_ROOT / "artifacts/results/all_age_groups_20260806"
+BASE = PROJECT_ROOT / "artifacts/results/current/all_age"
 INPUT = BASE / "results/all_age_group_trial_level_predictions.csv"
-OUTPUT = BASE / "all_age_model_update_20260807"
+OUTPUT = BASE / "model"
 AGE_GROUPS = ["20-29", "30-39", "40-49", "50-59", "60-69", "70-79", "80-89"]
 SCALE_GRID = np.round(np.arange(0.15, 0.401, 0.01), 2)
 T0_SD_GRID = np.round(np.arange(0.00, 0.241, 0.03), 2)
@@ -309,10 +309,10 @@ def write_summary(
 
 
 def main() -> None:
-    results = OUTPUT / "results"
-    figures = OUTPUT / "figures_publication"
-    summaries = OUTPUT / "summaries"
-    configs = OUTPUT / "configs"
+    results = OUTPUT / "data"
+    figures = OUTPUT / "figures"
+    summaries = OUTPUT / "notes"
+    configs = OUTPUT / "config"
     for directory in [results, figures, summaries, configs]:
         directory.mkdir(parents=True, exist_ok=True)
     data = pd.read_csv(INPUT, low_memory=False)

@@ -376,8 +376,8 @@ def fmt(row: pd.Series, key: str) -> str:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--cache_path", default="artifacts/results/diagnostics/layerwise_evidence_cache/layerwise_evidence.npz")
-    parser.add_argument("--output_root", default="artifacts/results/diagnostics")
+    parser.add_argument("--cache_path", default="artifacts/results/model/diagnostics/layerwise_evidence_cache/layerwise_evidence.npz")
+    parser.add_argument("--output_root", default="artifacts/results/model/diagnostics")
     parser.add_argument("--max_trials", type=int, default=500)
     parser.add_argument("--dt_ms", type=int, default=10)
     parser.add_argument("--time_steps", type=int, default=160)
@@ -742,7 +742,7 @@ This is still a fixed diagnostic grid, not a trained subject-level model.
 ## Files read
 
 - `{args.cache_path}`
-- `artifacts/results/diagnostics/layerwise_gate_parameter_scan/top_configs.csv`
+- `artifacts/results/model/diagnostics/layerwise_gate_parameter_scan/top_configs.csv`
 
 ## Command run
 
@@ -858,7 +858,7 @@ A natural DMC-like layer-wise mechanism is supported only if incongruent errors 
 ## Files read
 
 - `{args.cache_path}`
-- `artifacts/results/diagnostics/layerwise_gate_parameter_scan/top_configs.csv`
+- `artifacts/results/model/diagnostics/layerwise_gate_parameter_scan/top_configs.csv`
 
 ## Command run
 
@@ -943,7 +943,7 @@ AR(1) supports the subjective-evidence trajectory explanation only if it changes
 ## Files read
 
 - `{args.cache_path}`
-- `artifacts/results/diagnostics/layerwise_gate_parameter_scan/top_configs.csv`
+- `artifacts/results/model/diagnostics/layerwise_gate_parameter_scan/top_configs.csv`
 
 ## Command run
 

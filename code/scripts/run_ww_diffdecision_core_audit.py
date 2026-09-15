@@ -36,7 +36,7 @@ from project_paths import PROJECT_ROOT  # noqa: E402
 from vgg_wongwang_lim import WongWangMultiClassDecision  # noqa: E402
 
 
-OUT = PROJECT_ROOT / "artifacts/results/ww_diffdecision_core_audit_20260802"
+OUT = PROJECT_ROOT / "artifacts/results/model/r5/audits/ww_core"
 
 
 @dataclass(frozen=True)

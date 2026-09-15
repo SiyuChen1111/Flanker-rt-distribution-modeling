@@ -22,7 +22,7 @@ The machine-readable definition is `configs/canonical_baseline_manifest.json`. F
 
 | Level | Role | Included model families and results | Allowed use |
 |---|---|---|---|
-| A | Archive / exploratory | Published-VAM reproduction; DMC/Var-WW; M3/time-gap; dual-route, uncertainty, response-level, schedule-search, and other diagnostics under `artifacts/results/diagnostics/`, `organized/`, `repro_legacy_interim/`, and non-promoted result folders | Provenance, hypothesis generation, or explicit comparison only |
+| A | Archive / exploratory | Published-VAM reproduction; DMC/Var-WW; M3/time-gap; dual-route, uncertainty, response-level, schedule-search, and other diagnostics under `artifacts/results/model/diagnostics/`, `organized/`, `repro_legacy_interim/`, and non-promoted result folders | Provenance, hypothesis generation, or explicit comparison only |
 | B | Historical frozen baseline | `M0_fast_error_baseline`; implementation lineage in `run_representative_extreme_age_subset_fitting.py`; retained result `best_model_R5_combined_best`; reconstruction/audits in `run_r5_supervisor_followup.py` and `run_frozen_m0_h1_h6_and_trajectory_audit.py` | Reproduction and audit only; never a parent baseline |
 | C | Canonical baseline | `C0v2_causal_commitment_baseline`; causal identity result `c0v2_causal_commitment_baseline_20260813_v2`; canonical readout wrapper; all-age result as a supporting extension | Sole parent for new model branches and canonical reference evaluation |
 
@@ -32,15 +32,15 @@ The all-age package has the stable result name `C0_all_age_diagnostic_extension`
 
 The isolated `M0_SC_reference` audit applies the current choice rule to the frozen historical M0 trajectories without changing any RT, parameter, trial, or trajectory. It changes 26.53% of all choices, entirely among incongruent trials, and raises the incongruent error rate from 34.4% to 83.7%. It leaves the zero congruent-error failure unchanged and materially worsens H2-H4 distances. D0 is therefore classified as **C: important signatures materially worsen**.
 
-This means the historical M0 trajectories were behaviorally dependent on post-decision recovery. It does not invalidate the current rule; it shows that changing the rule without rebuilding upstream timing is not a viable model. D0 remains an isolation audit under `artifacts/results/d0_choice_rule_harmonization_audit_20260813/`. Future M1 work must branch from fixed C0, not from `M0_SC_reference`.
+This means the historical M0 trajectories were behaviorally dependent on post-decision recovery. It does not invalidate the current rule; it shows that changing the rule without rebuilding upstream timing is not a viable model. D0 remains an isolation audit under `artifacts/results/model/readout/choice_rule/d0/`. Future M1 work must branch from fixed C0, not from `M0_SC_reference`.
 
 ### Superseded C0 audit result
 
-The historical audit under `artifacts/results/c0_canonical_h1_h6_audit_20260813/` is invalidated for canonical evidence because C0 later failed the strict identity gate. It remains provenance only; its behavioral scorecard must not be revived.
+The historical audit under `artifacts/results/archive/baselines/c0_h1_h6/` is invalidated for canonical evidence because C0 later failed the strict identity gate. It remains provenance only; its behavioral scorecard must not be revived.
 
 ### C0v2 causal identity result
 
-The result under `artifacts/results/c0v2_causal_commitment_baseline_20260813_v2/` replays the same 10,000 fixed core trials without tuning. All trials pass event consistency, post-commitment mutation invariance, prefix sufficiency, and sustained-window validity. Choices are preserved exactly and core RTs move by one 10 ms step. The seven-age descriptive extension preserves all choices and accuracies; its existing 0.27 decision-time scale converts the raw 10 ms correction to 2.7 ms for the 34,999 crossed trials. The single no-crossing trial remains censored. Congruent errors remain zero. This is a semantic correction, not Model M1.
+The result under `artifacts/results/current/c0v2/baseline/` replays the same 10,000 fixed core trials without tuning. All trials pass event consistency, post-commitment mutation invariance, prefix sufficiency, and sustained-window validity. Choices are preserved exactly and core RTs move by one 10 ms step. The seven-age descriptive extension preserves all choices and accuracies; its existing 0.27 decision-time scale converts the raw 10 ms correction to 2.7 ms for the 34,999 crossed trials. The single no-crossing trial remains censored. Congruent errors remain zero. This is a semantic correction, not Model M1.
 
 The C0 congruent diagnosis is CASE A: no incorrect channel leads before commitment. Among incongruent trials, 96.9% begin with an incorrect leader and 93.8% of those are corrected before commitment. Every wrong commitment later shows internal target recovery, but this is explicitly post-commitment and never changes behavior. The audit recommends low-amplitude sensory/evidence variability as the first M1 candidate, with H3 and incongruent accuracy as strict preservation guardrails; it does not implement M1.
 
@@ -74,7 +74,7 @@ The recorded choice is the winner of that completed window. With zero-based inde
 
 - Canonical readout API: `code/scripts/canonical_choice_rt.py::apply_canonical_readout`.
 - Accumulator: `code/scripts/vgg_wongwang_lim.py::WongWangMultiClassDecision`.
-- Fixed result package: `artifacts/results/r5_choice_coupled_schedule_optimization_20260803/`.
+- Fixed result package: `artifacts/results/model/r5/schedule/`.
 - Fixed manifest: `configs/canonical_baseline_manifest.json`.
 - All-age result-extension manifest: `configs/c0_all_age_diagnostic_extension.json`.
 - Read-only evaluation: `python code/scripts/reproduce_presentation_model.py --group all --analysis-only`.
@@ -83,11 +83,11 @@ The recorded choice is the winner of that completed window. With zero-based inde
 
 ### C0 result figures
 
-- Two-group mechanism-defining CAF/delta result: `artifacts/results/r5_caf_delta_curves_20260803/current_model_caf_and_delta_overview.png`.
-- Two-group RT distribution: `artifacts/results/r5_rt_distribution_kde_20260803/observed_vs_model_rt_kde.png`.
-- Seven-group CAF: `artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/figures_publication/all_age_caf_updated_model.png`.
-- Seven-group RT distributions: `artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/figures_publication/all_age_rt_distribution_updated_model.png`.
-- Seven-group timing-calibration boundary: `artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/figures_publication/condition_rt_alignment_before_after.png`.
+- Two-group mechanism-defining CAF/delta result: `artifacts/results/model/r5/evaluation/caf/current_model_caf_and_delta_overview.png`.
+- Two-group RT distribution: `artifacts/results/model/r5/evaluation/rt/observed_vs_model_rt_kde.png`.
+- Seven-group CAF: `artifacts/results/current/all_age/model/figures/all_age_caf_updated_model.png`.
+- Seven-group RT distributions: `artifacts/results/current/all_age/model/figures/all_age_rt_distribution_updated_model.png`.
+- Seven-group timing-calibration boundary: `artifacts/results/current/all_age/model/figures/condition_rt_alignment_before_after.png`.
 
 `run_r5_choice_coupled_schedule_optimization.py` records how the fixed C0 schedule was selected. It now uses the canonical wrapper, but it remains an optimization/provenance script and is not the entry point for later M1 work.
 
@@ -134,7 +134,7 @@ Focused tests verify:
 2. `configs/canonical_baseline_manifest.json` for the exact fixed C0 identity.
 3. This document for lineage and restrictions.
 4. `docs/PRESENTATION_MODEL_MANIFEST.md` for detailed evidence and figure provenance.
-5. `artifacts/results/ARTIFACT_DOCS_INDEX.md` before interpreting older generated reports.
+5. `artifacts/results/archive/legacy/artifact_docs_index.md` before interpreting older generated reports.
 
 Historical and exploratory files were indexed rather than moved or deleted. This preserves reproducibility while making the active path explicit.
 

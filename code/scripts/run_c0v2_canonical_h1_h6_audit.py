@@ -38,10 +38,10 @@ from run_c0v2_causal_commitment_audit import identity_gate  # noqa: E402
 from run_representative_extreme_age_subset_fitting import load_trial_cache  # noqa: E402
 
 MANIFEST = ROOT / "configs/canonical_baseline_manifest.json"
-C0V2_RESULT = ROOT / "artifacts/results/c0v2_causal_commitment_baseline_20260813_v2"
+C0V2_RESULT = ROOT / "artifacts/results/current/c0v2/baseline"
 CORE_SAVED = C0V2_RESULT / "c0v2_core_trial_level_predictions.csv"
 ALL_AGE_SAVED = C0V2_RESULT / "c0v2_all_age_trial_level_predictions.csv"
-DEFAULT_OUTPUT = ROOT / "artifacts/results/c0v2_canonical_h1_h6_audit_20260814_v3"
+DEFAULT_OUTPUT = ROOT / "artifacts/results/current/c0v2/audits/h1_h6"
 AGE_ORDER = ["20-29", "30-39", "40-49", "50-59", "60-69", "70-79", "80-89"]
 MODEL_ID = "C0v2_causal_commitment_baseline"
 

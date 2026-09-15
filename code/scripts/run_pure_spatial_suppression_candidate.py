@@ -15,7 +15,7 @@ from run_r5_choice_coupled_schedule_optimization import compressed_schedule
 from run_candidate_SD1_persistent_target_recovery import readout,dynamics,caf_table
 from analyze_layerwise_evidence_ww import make_ww
 
-OUT2=ROOT/'artifacts/results/candidate_SA3_strong_spatial_suppression_20260910'
+OUT2=ROOT/'artifacts/results/model/attention/spatial/sa3'
 
 def main():
     import argparse
@@ -34,10 +34,10 @@ def main():
     for group,item in inputs.items():
       base=item['base'].iloc[:max(1,args.limit//2)].reset_index(drop=True); schedule=compressed_schedule(item['cfg']['schedule']['compression'],item['cfg']['schedule']['late_shift_seconds'],item['cfg']['schedule']['width_scale']).to_numpy(np.float32)
       for start in range(0,len(base),64):
-        b=base.iloc[start:start+64].reset_index(drop=True);mapping=pd.read_csv(ROOT/'artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000/manifests/representative_subset_trial_to_stimulus_mapping.csv').iloc[start:start+64] if group=='young_20_29' else None
+        b=base.iloc[start:start+64].reset_index(drop=True);mapping=pd.read_csv(ROOT/'artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000/manifests/representative_subset_trial_to_stimulus_mapping.csv').iloc[start:start+64] if group=='young_20_29' else None
         # core inputs are stored separately by age-group order; reconstruct locations from original trial metadata.
-        cache=np.load(ROOT/'artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000/evidence_cache/representative_subset_layerwise_evidence.npz',allow_pickle=True)
-        meta_rows=pd.read_csv(ROOT/'artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000/evidence_cache/representative_subset_layerwise_evidence_metadata.csv')
+        cache=np.load(ROOT/'artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000/evidence_cache/representative_subset_layerwise_evidence.npz',allow_pickle=True)
+        meta_rows=pd.read_csv(ROOT/'artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000/evidence_cache/representative_subset_layerwise_evidence_metadata.csv')
         keys=b.subset_stimulus_id.to_numpy();mr=meta_rows.set_index('subset_stimulus_id').loc[keys].reset_index()
         images=torch.stack([renderer.render_tensor(pd.Series(dict(xpos=r.xpos,ypos=r.ypos,stimulus_layout=r.layout,target_label=r.target_label,flanker_label=r.flanker_label))) for _,r in mr.iterrows()]).to('mps')
         centers=torch.tensor(mr[['xpos','ypos']].to_numpy(),device='mps',dtype=torch.float32);prefix=model.encode_prefix(images)

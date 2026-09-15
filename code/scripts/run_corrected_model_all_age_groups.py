@@ -23,7 +23,7 @@ from run_r5_choice_coupled_schedule_optimization import (
     run_candidate,
 )
 
-OUT_DEFAULT = PROJECT_ROOT / "artifacts/results/all_age_groups_20260806"
+OUT_DEFAULT = PROJECT_ROOT / "artifacts/results/current/all_age"
 MIDDLE_GROUPS = ["30-39", "40-49", "50-59", "60-69", "70-79"]
 EVIDENCE_KEYS = [f"evidence_{layer}" for layer in LAYER_ORDER]
 
@@ -112,7 +112,7 @@ def main() -> None:
     bad = sorted(set(groups).difference(MIDDLE_GROUPS))
     if bad:
         raise ValueError(f"Unsupported groups: {bad}")
-    result_dir = root / "results" / "corrected_model_by_age"
+    result_dir = root / "data" / "corrected_model_by_age"
     result_dir.mkdir(parents=True, exist_ok=True)
     scales = reference_scales()
     grid = candidate_grid()

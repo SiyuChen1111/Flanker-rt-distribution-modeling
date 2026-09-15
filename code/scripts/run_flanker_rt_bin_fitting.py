@@ -18,7 +18,7 @@ from project_paths import PROJECT_ROOT
 
 ANALYSIS_ROOT = (
     PROJECT_ROOT
-    / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+    / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
 )
 DEFAULT_OUTPUT_ROOT = ANALYSIS_ROOT / "flanker_rt_4bin_fitting"
 GROUP_ORDER = ("young_20_29", "older_80_89")

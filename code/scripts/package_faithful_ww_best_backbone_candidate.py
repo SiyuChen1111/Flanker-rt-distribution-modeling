@@ -21,7 +21,7 @@ import run_faithful_ww_hvenet_core_fit as wwbase
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-BASE = PROJECT_ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+BASE = PROJECT_ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
 SRC = BASE / "faithful_ww_hvenet_core_fit_stage2_stage3_completion"
 OUT = BASE / "faithful_ww_best_backbone_candidate"
 MODEL_ID = "S1_MAP1_4_cg1.00_dg0.50_mean_abs_clip2_off0.05_eg1.25_n0.010_th0.95"

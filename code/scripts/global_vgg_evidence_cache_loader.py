@@ -10,7 +10,7 @@ import pandas as pd
 
 
 DEFAULT_CACHE_DIR = Path(
-    "artifacts/results/diagnostics/natural_layer_to_time_var_ww/global_vgg_evidence_cache"
+    "artifacts/results/model/diagnostics/natural_layer_to_time_var_ww/global_vgg_evidence_cache"
 )
 LAYER_KEYS = {
     "conv3": "evidence_conv3",

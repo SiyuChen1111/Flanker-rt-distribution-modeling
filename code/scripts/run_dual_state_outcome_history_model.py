@@ -47,25 +47,25 @@ from run_evidence_mechanism_screen import (
 from run_persistent_choice_trace_comparison import load as load_frozen_c0v2
 
 
-OUT = ROOT / "artifacts/results/dual_state_outcome_history_20260914_v1"
+OUT = ROOT / "artifacts/results/serial/outcome_history"
 HUMAN_HISTORY = (
     ROOT
-    / "artifacts/results/history_evaluation_reassessment_20260911"
+    / "artifacts/results/serial/history_analysis/main"
     / "human_recomputed/participant_history_contrasts.csv"
 )
 FROZEN_INPUTS = (
     ROOT
-    / "artifacts/results/evidence_mechanism_screen_20260911_final_v3"
+    / "artifacts/results/serial/history_analysis/evidence_screen"
     / "frozen_inputs.npz"
 )
 FROZEN_TRIALS = (
     ROOT
-    / "artifacts/results/history_evaluation_reassessment_20260911"
+    / "artifacts/results/serial/history_analysis/main"
     / "models/C0v2/evaluated_trials.csv.gz"
 )
 CANONICAL_MASK = (
     ROOT
-    / "artifacts/results/history_evaluation_reassessment_20260911"
+    / "artifacts/results/serial/history_analysis/main"
     / "matched_canonical_mask.csv"
 )
 

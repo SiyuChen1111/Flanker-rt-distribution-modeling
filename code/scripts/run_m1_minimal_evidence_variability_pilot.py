@@ -59,12 +59,12 @@ from run_representative_extreme_age_subset_fitting import (  # noqa: E402
 )
 
 MANIFEST_PATH = ROOT / "configs/canonical_baseline_manifest.json"
-C0V2_CORE = ROOT / "artifacts/results/c0v2_causal_commitment_baseline_20260813_v2/c0v2_core_trial_level_predictions.csv"
-ALL_AGE_ROOT = ROOT / "artifacts/results/all_age_groups_20260806"
-ALL_AGE_C0V2 = ROOT / "artifacts/results/c0v2_causal_commitment_baseline_20260813_v2/c0v2_all_age_trial_level_predictions.csv"
+C0V2_CORE = ROOT / "artifacts/results/current/c0v2/baseline/data/c0v2_core_trial_level_predictions.csv"
+ALL_AGE_ROOT = ROOT / "artifacts/results/current/all_age"
+ALL_AGE_C0V2 = ROOT / "artifacts/results/current/c0v2/baseline/data/c0v2_all_age_trial_level_predictions.csv"
 ALL_AGE_PARAMS = ALL_AGE_ROOT / "results/all_age_group_parameters.csv"
-ALL_AGE_TIMING = ALL_AGE_ROOT / "all_age_model_update_20260807/results/updated_model_parameters_by_age.csv"
-DEFAULT_OUTPUT = ROOT / "artifacts/results/m1_evidence_variability_pilot_20260814"
+ALL_AGE_TIMING = ALL_AGE_ROOT / "model/data/updated_model_parameters_by_age.csv"
+DEFAULT_OUTPUT = ROOT / "artifacts/results/model/evidence/variability/m1"
 SIGMAS = (0.0, 0.005, 0.010, 0.020, 0.040)
 SEEDS = (2026081401, 2026081402, 2026081403, 2026081404, 2026081405)
 GROUPS = ("young_20_29", "older_80_89")

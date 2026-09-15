@@ -14,7 +14,7 @@ import pandas as pd
 from run_participant_latency_calibration import ROOT, P, calibrate, predict, scores
 
 DIRECTIONS = {'L':0,'R':1,'U':2,'D':3}
-DEFAULT = ROOT/'artifacts/results/hla1_hierarchical_session_validation_20260910_v1'
+DEFAULT = ROOT/'artifacts/results/model/rt/latency/hierarchical'
 
 
 def attach_raw_order(saved, root):

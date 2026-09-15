@@ -46,7 +46,7 @@ from build_full_age_group_vgg_evidence_cache import (  # noqa: E402
 from project_paths import PROJECT_ROOT  # noqa: E402
 
 
-BASE_DIR = PROJECT_ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+BASE_DIR = PROJECT_ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
 DEFAULT_OUTPUT_ROOT = BASE_DIR / "dual_source_conflict_test"
 MANIFEST_PATH = BASE_DIR / "manifests/representative_subset_unique_stimuli.csv"
 EXISTING_CACHE_PATH = BASE_DIR / "evidence_cache/representative_subset_layerwise_evidence.npz"

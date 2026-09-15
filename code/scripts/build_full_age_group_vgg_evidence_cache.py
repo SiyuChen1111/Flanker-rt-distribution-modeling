@@ -29,10 +29,10 @@ from project_paths import PROJECT_ROOT  # noqa: E402
 from train_age_groups_efficient import DIRECTION_MAP, StimulusDataset, to_jsonable  # noqa: E402
 
 
-OUT_DIR = PROJECT_ROOT / "artifacts/results/diagnostics/natural_layer_to_time_var_ww/full_age_group_vgg_evidence_cache"
+OUT_DIR = PROJECT_ROOT / "artifacts/results/model/diagnostics/natural_layer_to_time_var_ww/full_age_group_vgg_evidence_cache"
 HUMAN_META = PROJECT_ROOT / "data/vam_data/metadata.csv"
 HUMAN_GLOB = "data/vam_data/user*df.csv"
-OLD_CACHE = PROJECT_ROOT / "artifacts/results/diagnostics/layerwise_evidence_cache/layerwise_evidence.npz"
+OLD_CACHE = PROJECT_ROOT / "artifacts/results/model/diagnostics/layerwise_evidence_cache/layerwise_evidence.npz"
 GRAPHICS_DIR = PROJECT_ROOT / "code/vam"
 DECADE_GROUPS = ["20-29", "30-39", "40-49", "50-59", "60-69", "70-79", "80-89"]
 SEED = 20260529

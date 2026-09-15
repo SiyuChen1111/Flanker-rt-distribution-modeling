@@ -7,7 +7,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
-AGE_LOOKUP = ROOT / "artifacts/results/all_age_groups_20260806/manifests/all_age_group_trial_manifest.csv"
+AGE_LOOKUP = ROOT / "artifacts/results/current/all_age/config/manifests/all_age_group_trial_manifest.csv"
 
 
 def main() -> None:

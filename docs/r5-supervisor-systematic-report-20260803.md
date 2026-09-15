@@ -78,12 +78,12 @@
 
 ## 结果入口
 
-- 系统诊断：`artifacts/results/r5_supervisor_followup/`
-- WW / DiffDecision 核心：`artifacts/results/ww_diffdecision_core_audit_20260802/`
-- 真实 VGG dynamics：`artifacts/results/r5_real_vgg_target_flanker_audit_20260803/`
-- choice 规则对照：`artifacts/results/r5_choice_rule_alignment_audit_20260803/`
-- 修正规则后的有限重拟合：`artifacts/results/r5_choice_coupled_refit_20260803/`
-- 当前时程优化：`artifacts/results/r5_choice_coupled_schedule_optimization_20260803/`
-- RT KDE：`artifacts/results/r5_rt_distribution_kde_20260803/`
-- CAF 与 delta：`artifacts/results/r5_caf_delta_curves_20260803/`
+- 系统诊断：`artifacts/results/model/r5/audits/supervisor_followup/`
+- WW / DiffDecision 核心：`artifacts/results/model/r5/audits/ww_core/`
+- 真实 VGG dynamics：`artifacts/results/model/r5/evidence/`
+- choice 规则对照：`artifacts/results/model/r5/readout/choice_audit/`
+- 修正规则后的有限重拟合：`artifacts/results/model/r5/readout/refit/`
+- 当前时程优化：`artifacts/results/model/r5/schedule/`
+- RT KDE：`artifacts/results/model/r5/evaluation/rt/`
+- CAF 与 delta：`artifacts/results/model/r5/evaluation/caf/`
 - 汇报表格 PDF：`output/pdf/current_improved_r5_model_summary_tables.pdf`

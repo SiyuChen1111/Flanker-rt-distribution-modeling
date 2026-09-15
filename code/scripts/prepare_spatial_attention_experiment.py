@@ -20,10 +20,10 @@ from analyze_layerwise_feature_probe import CentroidProbe, LayerwiseFeatureTap
 from run_candidate_B_directional_initial_state import reference_scales
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "artifacts/results/candidate_SA1_spatial_persistent_attention_20260909"
-CORE = ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
-PILOT = ROOT / "artifacts/results/candidate_B_directional_initial_state_20260816/candidate_B_diagnostic_subset.csv"
-PILOT_EVIDENCE = ROOT / "artifacts/results/candidate_C_L0_locus_screen_20260816/candidate_C_L0_regenerated_evidence_cache.npz"
+OUT = ROOT / "artifacts/results/serial/spatial_attention"
+CORE = ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
+PILOT = ROOT / "artifacts/results/serial/archive/early_candidates/directional_state/candidate_B_diagnostic_subset.csv"
+PILOT_EVIDENCE = ROOT / "artifacts/results/serial/archive/early_candidates/locus_screen/candidate_C_L0_regenerated_evidence_cache.npz"
 
 
 def sha(path):
@@ -61,7 +61,7 @@ def declare(out):
         ROOT/"code/scripts/vgg_wongwang_lim.py", ROOT/"code/scripts/canonical_choice_rt.py",
         ROOT/"code/scripts/analyze_layerwise_feature_probe.py",
         ROOT/"code/scripts/build_full_age_group_vgg_evidence_cache.py",
-        ROOT/"artifacts/results/all_age_groups_20260806/results/all_age_group_parameters.csv"]
+        ROOT/"artifacts/results/current/all_age/data/all_age_group_parameters.csv"]
     immutable += [ROOT/f"code/vam/{name}" for name in ["bkgrnd.png","bird0.png","bird1.png","bird2.png","bird3.png"]]
     dump(out/"frozen_inputs.json",{str(p.relative_to(ROOT)):sha(p) for p in immutable})
     protocol=dict(candidate="SA1",status="predeclared before candidate behavior",

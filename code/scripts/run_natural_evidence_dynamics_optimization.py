@@ -31,7 +31,7 @@ from run_representative_extreme_age_subset_fitting import apply_group_t0, load_t
 from run_congruent_ww_dynamics_diagnostic import parse_group_params  # noqa: E402
 from analyze_layerwise_evidence_ww import run_ww  # noqa: E402
 
-BASE_DIR = PROJECT_ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+BASE_DIR = PROJECT_ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
 READOUT_DIR = BASE_DIR / "readout_choice_uncertainty_mechanism_comparison"
 OUT_DIR = BASE_DIR / "natural_evidence_dynamics_optimization"
 DT = 0.01

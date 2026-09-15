@@ -38,7 +38,7 @@ from run_flanker_rt_bin_fitting import (
 
 BASE = (
     PROJECT_ROOT
-    / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+    / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
 )
 DUAL_DIR = BASE / "flanker_rt_4bin_fitting/dual_track_4bin_20260716_final"
 GATE_TRIALS = BASE / "wr2_evidence_gate_and_execution_validation/metrics/execution_trial_level_best.csv"

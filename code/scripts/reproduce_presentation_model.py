@@ -15,8 +15,8 @@ import pandas as pd
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parents[1]
 CONFIG = PROJECT_ROOT / "configs/presentation_model.json"
-ROOT = PROJECT_ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
-CORRECTED = PROJECT_ROOT / "artifacts/results/r5_choice_coupled_schedule_optimization_20260803"
+ROOT = PROJECT_ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
+CORRECTED = PROJECT_ROOT / "artifacts/results/model/r5/schedule"
 
 
 def parse_args() -> argparse.Namespace:

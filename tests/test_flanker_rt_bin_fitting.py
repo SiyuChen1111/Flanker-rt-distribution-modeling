@@ -175,7 +175,7 @@ def test_repository_baseline_reproduces_known_edges_and_failure_pattern() -> Non
     spec = CandidateSpec(
         "R5_baseline",
         SCRIPT_DIR.parents[1]
-        / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+        / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
         / "fitting/representative_trial_level_predictions.csv",
         "model_name",
         "seed",

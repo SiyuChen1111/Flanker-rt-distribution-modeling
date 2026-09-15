@@ -17,7 +17,7 @@ from canonical_choice_rt import apply_canonical_readout
 from optimize_natural_layer_to_time_rt_shape import ReadoutConfig
 from plot_model_evaluation_standard import prepare, make_all_figures, BLUE, ORANGE
 
-OUT=ROOT/'artifacts/results/two_channel_relative_evidence_diagnostic_20260913_v1'
+OUT=ROOT/'artifacts/results/serial/relative_evidence'
 AGES=('20-29','30-39','40-49','50-59','60-69','70-79','80-89')
 SEED=20260913
 

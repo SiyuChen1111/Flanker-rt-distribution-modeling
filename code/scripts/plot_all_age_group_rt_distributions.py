@@ -22,10 +22,10 @@ import matplotlib.pyplot as plt
 from project_paths import PROJECT_ROOT
 
 
-ROOT = PROJECT_ROOT / "artifacts/results/all_age_groups_20260806"
+ROOT = PROJECT_ROOT / "artifacts/results/current/all_age"
 INPUT = ROOT / "results/all_age_group_trial_level_predictions.csv"
-FIGURE_DIR = ROOT / "figures_publication"
-RESULT_DIR = ROOT / "results"
+FIGURE_DIR = ROOT / "figures"
+RESULT_DIR = ROOT / "data"
 AGE_GROUPS = ["20-29", "30-39", "40-49", "50-59", "60-69", "70-79", "80-89"]
 CONDITIONS = [(0, "Congruent", "#0072B2"), (1, "Incongruent", "#E69F00")]
 SOURCES = [("human_rt", "Human", "-"), ("pred_rt", "Model", (0, (4, 2)))]

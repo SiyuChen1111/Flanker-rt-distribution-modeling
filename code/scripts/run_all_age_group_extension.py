@@ -23,10 +23,10 @@ import matplotlib.pyplot as plt
 from project_paths import PROJECT_ROOT
 
 
-ROOT = PROJECT_ROOT / "artifacts/results/all_age_groups_20260806"
+ROOT = PROJECT_ROOT / "artifacts/results/current/all_age"
 EXTREME_PREDICTIONS = (
     PROJECT_ROOT
-    / "artifacts/results/r5_choice_coupled_schedule_optimization_20260803/selected_trial_level_predictions.csv"
+    / "artifacts/results/model/r5/schedule/selected_trial_level_predictions.csv"
 )
 MIDDLE_PREDICTIONS = ROOT / "results/corrected_model_by_age/selected_trial_level_predictions.csv"
 AGE_GROUPS = ["20-29", "30-39", "40-49", "50-59", "60-69", "70-79", "80-89"]

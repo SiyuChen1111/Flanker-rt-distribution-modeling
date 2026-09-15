@@ -24,7 +24,7 @@ Run from project root:
   python code/scripts/train_variational_ww_smoke.py \
     --age_group 20-29 \
     --data_root data/age_groups_matched \
-    --output_root artifacts/results/rt_model_variational_ww_synthesis/smoke \
+    --output_root artifacts/results/model/alternatives/variational_ww/smoke \
     --epochs_stage1 5 --epochs_ww 15 \
     --smoke_eval --smoke_max_trials 256 \
     --device cpu

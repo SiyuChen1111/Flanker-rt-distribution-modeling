@@ -33,7 +33,7 @@ from run_natural_layer_to_time_var_ww_diagnostic import build_mu_schedule  # noq
 from run_representative_extreme_age_subset_fitting import apply_group_t0, load_trial_cache  # noqa: E402
 
 
-BASE_DIR = PROJECT_ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+BASE_DIR = PROJECT_ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
 SOURCE_RUN = BASE_DIR / "dual_source_conflict_test/20260719_full_v1"
 SPLIT_PATH = BASE_DIR / "flanker_rt_4bin_fitting/dual_track_4bin_20260716_final/split_manifest.csv"
 PARAM_PATH = BASE_DIR / "best_model_R5_combined_best/results/best_model_parameter_estimates.csv"

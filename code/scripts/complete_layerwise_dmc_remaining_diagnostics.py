@@ -187,7 +187,7 @@ def update_final_report(report_path: Path) -> None:
 
 Additional diagnostics were added at:
 
-`artifacts/results/diagnostics/layerwise_remaining_diagnostics/`
+`artifacts/results/model/diagnostics/layerwise_remaining_diagnostics/`
 
 This completes the previously unfinished items:
 
@@ -204,9 +204,9 @@ Current interpretation remains unchanged: layer-wise CNN evidence can provide a 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--cache_path", default="artifacts/results/diagnostics/layerwise_evidence_cache/layerwise_evidence.npz")
-    parser.add_argument("--best_gate_json", default="artifacts/results/diagnostics/layer_time_gate_ww/layer_time_gate_best_config.json")
-    parser.add_argument("--output_dir", default="artifacts/results/diagnostics/layerwise_remaining_diagnostics")
+    parser.add_argument("--cache_path", default="artifacts/results/model/diagnostics/layerwise_evidence_cache/layerwise_evidence.npz")
+    parser.add_argument("--best_gate_json", default="artifacts/results/model/diagnostics/layer_time_gate_ww/layer_time_gate_best_config.json")
+    parser.add_argument("--output_dir", default="artifacts/results/model/diagnostics/layerwise_remaining_diagnostics")
     parser.add_argument("--max_trials", type=int, default=500)
     parser.add_argument("--dt_ms", type=int, default=10)
     parser.add_argument("--time_steps", type=int, default=160)
@@ -362,7 +362,7 @@ def main() -> None:
         f"--max_trials {args.max_trials} --time_steps {args.time_steps}"
     )
     write_memo(output_dir / "remaining_diagnostics_memo.md", summaries, command)
-    update_final_report(resolve_path("artifacts/results/diagnostics/layerwise_dmc_replacement_report.md"))
+    update_final_report(resolve_path("artifacts/results/model/diagnostics/layerwise_dmc_replacement_report.md"))
 
 
 if __name__ == "__main__":

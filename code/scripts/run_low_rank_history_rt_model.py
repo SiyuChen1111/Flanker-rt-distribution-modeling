@@ -30,11 +30,11 @@ from run_candidate_B_directional_initial_state import make_inputs  # noqa: E402
 from run_candidate_SD1_persistence import boundaries  # noqa: E402
 from nondecision_tail import sample_delay  # noqa: E402
 
-SOURCE_DIR = ROOT / "artifacts/results/candidate_SD1_persistent_target_recovery"
-PILOT = ROOT / "artifacts/results/candidate_B_directional_initial_state_20260816/candidate_B_diagnostic_subset.csv"
-CACHE = ROOT / "artifacts/results/candidate_C_L0_locus_screen_20260816/candidate_C_L0_regenerated_evidence_cache.npz"
-PARAMS = ROOT / "artifacts/results/all_age_groups_20260806/results/all_age_group_parameters.csv"
-OUT_DEFAULT = ROOT / "artifacts/results/low_rank_history_rt_model_20260911_v1"
+SOURCE_DIR = ROOT / "artifacts/results/serial/recovery"
+PILOT = ROOT / "artifacts/results/serial/archive/early_candidates/directional_state/candidate_B_diagnostic_subset.csv"
+CACHE = ROOT / "artifacts/results/serial/archive/early_candidates/locus_screen/candidate_C_L0_regenerated_evidence_cache.npz"
+PARAMS = ROOT / "artifacts/results/current/all_age/data/all_age_group_parameters.csv"
+OUT_DEFAULT = ROOT / "artifacts/results/serial/archive/low_rank/v1"
 RHO_GRID = (0.0, 0.60, 0.75, 0.90)
 AMP_GRID = (0.0, 0.05, 0.10)
 SEEDS = (2026091101, 2026091102, 2026091103)

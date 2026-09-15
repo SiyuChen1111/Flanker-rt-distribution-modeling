@@ -15,7 +15,7 @@
 
 ## Provenance fingerprint
 
-The exact presentation mechanism figure is `artifacts/results/r5_real_vgg_target_flanker_audit_20260803/05_natural_emergence_evidence_chain.pdf`. Its plotting script is `code/scripts/run_real_vgg_target_flanker_dynamics_audit.py`.
+The exact presentation mechanism figure is `artifacts/results/model/r5/evidence/05_natural_emergence_evidence_chain.pdf`. Its plotting script is `code/scripts/run_real_vgg_target_flanker_dynamics_audit.py`.
 
 The traced chain is:
 
@@ -30,8 +30,8 @@ This uniquely identifies the two-group natural layer-to-time R5 diagnostic, rath
 - Evidence shape: one four-direction vector for each layer and stimulus.
 - Target/flanker measure: evidence in the target channel minus evidence in the flanker channel.
 - Normalization: `per_layer_gap_scale`.
-- Cached input: `artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000/evidence_cache/representative_subset_layerwise_evidence.npz`.
-- Trial/stimulus mapping: `artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000/manifests/`.
+- Cached input: `artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000/evidence_cache/representative_subset_layerwise_evidence.npz`.
+- Trial/stimulus mapping: `artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000/manifests/`.
 
 ## Layer-to-time mapping
 
@@ -61,12 +61,12 @@ All fixed parameters are in `configs/presentation_model.json`; the original sour
 
 ## Results retained
 
-- Original young/older R5 package: `artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000/best_model_R5_combined_best/`.
-- Corrected-equivalent young/older package: `artifacts/results/r5_choice_coupled_schedule_optimization_20260803/`.
+- Original young/older R5 package: `artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000/best_model_R5_combined_best/`.
+- Corrected-equivalent young/older package: `artifacts/results/model/r5/schedule/`.
 - Young and older trial predictions: `selected_trial_level_predictions.csv` in that corrected package.
-- CAF and delta figures: `artifacts/results/r5_caf_delta_curves_20260803/`.
-- RT distribution: `artifacts/results/r5_rt_distribution_kde_20260803/`.
-- VGG target/flanker and Wong-Wang dynamics: `artifacts/results/r5_real_vgg_target_flanker_audit_20260803/`.
+- CAF and delta figures: `artifacts/results/model/r5/evaluation/caf/`.
+- RT distribution: `artifacts/results/model/r5/evaluation/rt/`.
+- VGG target/flanker and Wong-Wang dynamics: `artifacts/results/model/r5/evidence/`.
 
 ## Plotting and tests
 

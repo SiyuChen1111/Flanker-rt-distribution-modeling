@@ -391,8 +391,8 @@ The current state supports a strong computational psychiatry / cognitive modelin
 | 80-89 data | `data/age_groups/80-89/` | Available, needs matching |
 | VGG pretrained weights | `artifacts/checkpoints/test/stage1/` | Available |
 | Variational head checkpoints | `artifacts/checkpoints/age_groups_matched/20-29/` | Available |
-| DMC+Var→WW checkpoints | `artifacts/results/rt_model_dmc_var_ww/` | 3 smoke configs |
-| Var→WW scan results | `artifacts/results/rt_model_variational_ww_synthesis/` | 9 configs |
+| DMC+Var→WW checkpoints | `artifacts/results/model/alternatives/dmc_var_ww/` | 3 smoke configs |
+| Var→WW scan results | `artifacts/results/model/alternatives/variational_ww/` | 9 configs |
 
 ## Appendix B: Key Files Reference
 
@@ -404,5 +404,5 @@ The current state supports a strong computational psychiatry / cognitive modelin
 | `code/scripts/train_age_groups_efficient.py` | Legacy static-logit training |
 | `docs/architecture/best_model_architecture_and_results.md` | Detailed architecture doc |
 | `docs/history/logs.md` | Complete experiment log (Phases 0–18) |
-| `artifacts/results/rt_model_dmc_var_ww/` | DMC+Var→WW results |
-| `artifacts/results/rt_model_variational_ww_synthesis/` | Var→WW results |
+| `artifacts/results/model/alternatives/dmc_var_ww/` | DMC+Var→WW results |
+| `artifacts/results/model/alternatives/variational_ww/` | Var→WW results |

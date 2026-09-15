@@ -916,8 +916,8 @@ Natural layer-to-time logits/evidence can produce DMC-like internal dynamics in 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--cache_path", default="artifacts/results/diagnostics/layerwise_evidence_cache/layerwise_evidence.npz")
-    parser.add_argument("--output_dir", default="artifacts/results/diagnostics/natural_layer_to_time_var_ww")
+    parser.add_argument("--cache_path", default="artifacts/results/model/diagnostics/layerwise_evidence_cache/layerwise_evidence.npz")
+    parser.add_argument("--output_dir", default="artifacts/results/model/diagnostics/natural_layer_to_time_var_ww")
     parser.add_argument("--max_trials", type=int, default=500)
     parser.add_argument("--time_steps", type=int, default=160)
     parser.add_argument("--dt_ms", type=int, default=10)
@@ -1046,7 +1046,7 @@ def main() -> None:
         )
         rt_shape_rows.append(metric_summary(bdf["condition_name"].iloc[0], bdf, variant_type="baseline"))
 
-    refined_path = resolve_path("artifacts/results/diagnostics/refined_layerwise_vs_dmc_same_subset/refined_vs_dmc_trial_level.csv")
+    refined_path = resolve_path("artifacts/results/model/diagnostics/refined_layerwise_vs_dmc_same_subset/refined_vs_dmc_trial_level.csv")
     if refined_path.exists():
         refined_all = pd.read_csv(refined_path)
         refined = refined_all[refined_all["condition"].eq("refined_best_layerwise_gate")].copy()

@@ -29,8 +29,8 @@ from run_c0_canonical_h1_h6_audit import (  # noqa: E402
 )
 from run_representative_extreme_age_subset_fitting import load_trial_cache  # noqa: E402
 
-OUT = ROOT / "artifacts/results/c0v2_causal_commitment_baseline_20260813_v2"
-ALL_AGE_OLD = ROOT / "artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/results/updated_model_trial_level_predictions.csv"
+OUT = ROOT / "artifacts/results/current/c0v2/baseline"
+ALL_AGE_OLD = ROOT / "artifacts/results/current/all_age/model/data/updated_model_trial_level_predictions.csv"
 AGE_ORDER = ["20-29", "30-39", "40-49", "50-59", "60-69", "70-79", "80-89"]
 
 

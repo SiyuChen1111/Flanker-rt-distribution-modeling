@@ -60,7 +60,7 @@ RUNNER_CONTRACT_PATH = (
 METRIC_CONTRACT_PATH = (
     RESULTS_ROOT / "per_subject_age_comparison_plan" / "00_protocol" / "stage1_metric_gate_contract.md"
 )
-REUSE_PANEL_ROOT = RESULTS_ROOT / "repro_legacy_interim" / "true_single_subject_feasibility_rt_response_only"
+REUSE_PANEL_ROOT = RESULTS_ROOT / "archive/legacy/reproduction" / "true_single_subject_feasibility_rt_response_only"
 ALLOWED_ARMS = (
     "t0_only_baseline",
     "phase18_core",
@@ -68,7 +68,7 @@ ALLOWED_ARMS = (
     "phase18_plus_stage1_uncertainty_gain",
 )
 
-PHASE18_REPLAY_REFERENCE_ROOT = RESULTS_ROOT / "rt_model_dmc_var_ww"
+PHASE18_REPLAY_REFERENCE_ROOT = RESULTS_ROOT / "model/alternatives/dmc_var_ww"
 PHASE18_REPLAY_PROFILES: Dict[str, Dict[str, Any]] = {
     "a3_s4": {
         "reference_dir_name": "smoke_a3_s4",

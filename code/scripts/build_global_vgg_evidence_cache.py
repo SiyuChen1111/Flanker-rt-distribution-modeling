@@ -20,7 +20,7 @@ from project_paths import PROJECT_ROOT  # noqa: E402
 from train_age_groups_efficient import DIRECTION_MAP  # noqa: E402
 
 
-OUT_DIR = PROJECT_ROOT / "artifacts/results/diagnostics/natural_layer_to_time_var_ww/global_vgg_evidence_cache"
+OUT_DIR = PROJECT_ROOT / "artifacts/results/model/diagnostics/natural_layer_to_time_var_ww/global_vgg_evidence_cache"
 HUMAN_META = PROJECT_ROOT / "data/vam_data/metadata.csv"
 HUMAN_GLOB = "data/vam_data/user*df.csv"
 REQUIRED_EVIDENCE_KEYS = ["evidence_conv3", "evidence_conv4", "evidence_conv5", "evidence_pooled", "evidence_final"]
@@ -297,7 +297,7 @@ The global unique stimulus count should be close to the previously estimated 2,2
 
 
 def migration_audit(out_dir: Path, manifest: pd.DataFrame) -> pd.DataFrame:
-    old_base = PROJECT_ROOT / "artifacts/results/diagnostics/natural_layer_to_time_var_ww/full_age_group_vgg_evidence_cache/full_runs_by_age"
+    old_base = PROJECT_ROOT / "artifacts/results/model/diagnostics/natural_layer_to_time_var_ww/full_age_group_vgg_evidence_cache/full_runs_by_age"
     rows = []
     for path in sorted(old_base.glob("*/shards/unique_layerwise_features_shard_*.npz")):
         age_group = path.parents[1].name
@@ -704,7 +704,7 @@ def write_loader_docs(out_dir: Path, coverage_summary: pd.DataFrame, by_age: pd.
         "Use `code/scripts/global_vgg_evidence_cache_loader.py`.\n\n"
         "```python\n"
         "from global_vgg_evidence_cache_loader import load_global_cache\n"
-        "cache = load_global_cache('artifacts/results/diagnostics/natural_layer_to_time_var_ww/global_vgg_evidence_cache')\n"
+        "cache = load_global_cache('artifacts/results/model/diagnostics/natural_layer_to_time_var_ww/global_vgg_evidence_cache')\n"
         "trials = cache.filter_trials_by_age_group('20-29')\n"
         "for evidence_chunk in cache.iter_evidence_for_trials(trials):\n"
         "    ...\n"

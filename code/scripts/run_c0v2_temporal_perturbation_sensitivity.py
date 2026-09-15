@@ -37,9 +37,9 @@ from run_human_signature_audit import ordered_bins  # noqa: E402
 from run_m1_minimal_evidence_variability_pilot import GROUPS, core_inputs  # noqa: E402
 
 MANIFEST_PATH = ROOT / "configs/canonical_baseline_manifest.json"
-C0V2_CORE = ROOT / "artifacts/results/c0v2_causal_commitment_baseline_20260813_v2/c0v2_core_trial_level_predictions.csv"
-M1_SCORE = ROOT / "artifacts/results/m1_evidence_variability_pilot_20260814/m1_h1_h6_scorecard.csv"
-DEFAULT_OUTPUT = ROOT / "artifacts/results/c0v2_temporal_perturbation_sensitivity_20260814_v2"
+C0V2_CORE = ROOT / "artifacts/results/current/c0v2/baseline/data/c0v2_core_trial_level_predictions.csv"
+M1_SCORE = ROOT / "artifacts/results/model/evidence/variability/m1/m1_h1_h6_scorecard.csv"
+DEFAULT_OUTPUT = ROOT / "artifacts/results/current/c0v2/audits/temporal"
 
 DT_S = 0.01
 AMPLITUDES = (0.0, 0.04, 0.16, 0.48, 0.75, 1.0, 1.25, 1.5, 1.75, 2.0)

@@ -25,7 +25,7 @@ Run from project root:
   source .venv/bin/activate
   python code/scripts/train_dmc_var_ww_smoke.py \
     --age_group 20-29 --data_root data/age_groups_matched \
-    --output_root artifacts/results/rt_model_dmc_var_ww/smoke \
+    --output_root artifacts/results/model/alternatives/dmc_var_ww/smoke \
     --epochs_stage1 5 --epochs_ww 15 --smoke_eval --smoke_max_trials 1024 \
     --auto_strength 0.3 --selection_strength 0.4 --noise_ampa 0.08 --threshold 0.22 \
     --t0_seconds 0.25 --device cpu

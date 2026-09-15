@@ -22,7 +22,7 @@ from canonical_choice_rt import apply_canonical_readout
 from optimize_natural_layer_to_time_rt_shape import ReadoutConfig
 from plot_model_evaluation_standard import prepare, make_all_figures, interval, BLUE, ORANGE
 
-OUT = ROOT / 'artifacts/results/choice_history_gain_inhibition_comparison_20260912_v1'
+OUT = ROOT / 'artifacts/results/serial/gain_inhibition'
 RHO_GRID = (0.0, 0.60, 0.75, 0.90)
 LEVELS = (0.0, 0.02, 0.04, 0.06, 0.08)
 AGES = ('20-29','30-39','40-49','50-59','60-69','70-79','80-89')

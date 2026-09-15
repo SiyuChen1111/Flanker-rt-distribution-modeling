@@ -19,9 +19,9 @@ from run_low_rank_history_rt_model import run_segment, metrics, lag_metrics
 from run_candidate_SD1_persistence import boundaries
 from nondecision_tail import sample_delay
 
-MANIFEST = ROOT / "artifacts/results/continuous_rank1_holdout_20260911_v2/continuous_session_manifest.csv"
-CACHE_PATH = ROOT / "artifacts/results/continuous_rank1_holdout_20260911_v2/evidence_cache_rebuilt/full_age_group_layerwise_evidence.npz"
-PARAMS = ROOT / "artifacts/results/all_age_groups_20260806/results/all_age_group_parameters.csv"
+MANIFEST = ROOT / "artifacts/results/serial/archive/continuous_rank1/v02/continuous_session_manifest.csv"
+CACHE_PATH = ROOT / "artifacts/results/serial/archive/continuous_rank1/v02/evidence_cache_rebuilt/full_age_group_layerwise_evidence.npz"
+PARAMS = ROOT / "artifacts/results/current/all_age/data/all_age_group_parameters.csv"
 GROUPS = ["20-29", "30-39", "40-49", "50-59", "60-69", "70-79", "80-89"]
 DEFAULT = ROOT / "artifacts/results/continuous_rank1_holdout_20260911_final"
 RHO = 0.75

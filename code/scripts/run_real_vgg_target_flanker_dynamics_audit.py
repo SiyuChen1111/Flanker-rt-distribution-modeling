@@ -42,9 +42,9 @@ from run_natural_layer_to_time_var_ww_diagnostic import normalize_layers  # noqa
 from run_r5_supervisor_followup import reconstruct_r5  # noqa: E402
 
 
-ROOT = PROJECT_ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+ROOT = PROJECT_ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
 R5_RESULTS = ROOT / "best_model_R5_combined_best/results"
-DEFAULT_OUT = PROJECT_ROOT / "artifacts/results/r5_real_vgg_target_flanker_audit_20260803"
+DEFAULT_OUT = PROJECT_ROOT / "artifacts/results/model/r5/evidence"
 LAYERS = ["conv3", "conv4", "conv5", "pooled", "final"]
 EVIDENCE_KEYS = {layer: f"evidence_{layer}" for layer in LAYERS}
 DT_MS = 10

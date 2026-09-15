@@ -24,9 +24,9 @@ from run_representative_extreme_age_subset_fitting import (  # noqa: E402
 )
 from optimize_natural_layer_to_time_rt_shape import ReadoutConfig  # noqa: E402
 
-M0_ROOT = PROJECT_ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+M0_ROOT = PROJECT_ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
 M0_RESULTS = M0_ROOT / "best_model_R5_combined_best/results"
-DEFAULT_OUTPUT = PROJECT_ROOT / "artifacts/results/m0_frozen_audit_v1_20260812"
+DEFAULT_OUTPUT = PROJECT_ROOT / "artifacts/results/archive/baselines/m0"
 SEED = 20260530
 DT_MS = 10
 TIME_STEPS = 80
@@ -235,7 +235,7 @@ def main() -> None:
     frame, trajectory, qa = replay_m0(args.device)
     results = matched_behavior_tables(frame, human)
     traj_trial, traj_summary = trajectory_diagnostics(frame, trajectory)
-    targets = pd.read_csv(PROJECT_ROOT / "artifacts/results/human_signature_audit_v1_20260812/human_signature_summary.csv")
+    targets = pd.read_csv(PROJECT_ROOT / "artifacts/results/human/signatures/human_signature_summary.csv")
     scorecard = make_scorecard(results, targets, frame)
     scorecard.to_csv(out / "human_vam_m0_scorecard.csv", index=False)
     traj_trial.to_csv(out / "m0_trajectory_trial_level.csv", index=False)

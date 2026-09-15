@@ -14,10 +14,10 @@ import pandas as pd
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_INPUT = (
     PROJECT_ROOT
-    / "artifacts/results/r5_choice_coupled_schedule_optimization_20260803"
+    / "artifacts/results/model/r5/schedule"
     / "selected_trial_level_predictions.csv"
 )
-DEFAULT_OUTPUT_DIR = PROJECT_ROOT / "artifacts/results/r5_rt_distribution_kde_20260803"
+DEFAULT_OUTPUT_DIR = PROJECT_ROOT / "artifacts/results/model/r5/evaluation/rt"
 
 GROUPS = [("young_20_29", "Young adults (20–29)"), ("older_80_89", "Older adults (80–89)")]
 CONDITIONS = [(0, "Congruent", "#0072B2"), (1, "Incongruent", "#E69F00")]

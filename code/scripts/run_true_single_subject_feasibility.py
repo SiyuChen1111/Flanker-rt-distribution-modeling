@@ -13,7 +13,7 @@ Modes:
   - full: audit-baseline -> build-panel -> fit (both age groups)
 
 Outputs are written under a dedicated results tree (default:
-artifacts/results/repro_legacy_interim/true_single_subject_feasibility_rt_response_only).
+artifacts/results/archive/legacy/reproduction/true_single_subject_feasibility_rt_response_only).
 """
 
 from __future__ import annotations
@@ -42,7 +42,7 @@ from train_age_groups_efficient import (
 
 
 AGE_GROUPS: Tuple[str, str] = ("20-29", "80-89")
-DEFAULT_OUTPUT_ROOT = RESULTS_ROOT / "repro_legacy_interim" / "true_single_subject_feasibility_rt_response_only"
+DEFAULT_OUTPUT_ROOT = RESULTS_ROOT / "archive/legacy/reproduction" / "true_single_subject_feasibility_rt_response_only"
 
 
 def parse_args() -> argparse.Namespace:

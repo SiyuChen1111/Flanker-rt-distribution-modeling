@@ -13,8 +13,8 @@ import numpy as np
 import pandas as pd
 from project_paths import PROJECT_ROOT as ROOT
 
-P = ROOT/'artifacts/results/c0v2_causal_commitment_baseline_20260813_v2/c0v2_all_age_trial_level_predictions.csv'
-OUT = ROOT/'artifacts/results/hla1_participant_latency_20260910_v1'
+P = ROOT/'artifacts/results/current/c0v2/baseline/data/c0v2_all_age_trial_level_predictions.csv'
+OUT = ROOT/'artifacts/results/model/rt/latency/main'
 AGES = ['20-29','30-39','40-49','50-59','60-69','70-79','80-89']
 
 

@@ -8,8 +8,8 @@ import torch
 from run_evidence_mechanism_screen import (ROOT,AGES,SIGMAS,SEEDS,LAMBDAS,SAVED,PARAMS,TIMING,parameters,reference_scales,verify_parent,digest,dump,recovery_features,participant_metrics,gate_candidate,simulate,centered_noise,signed_reachability)
 from plot_model_evaluation_standard import make_all_figures,prepare,interval
 from run_human_condition_specific_error_transitions import clean_participant
-SOURCE=ROOT/'artifacts/results/evidence_mechanism_screen_20260911_final_v3'
-OUT=ROOT/'artifacts/results/history_evaluation_reassessment_20260911'
+SOURCE=ROOT/'artifacts/results/serial/history_analysis/evidence_screen'
+OUT=ROOT/'artifacts/results/serial/history_analysis/main'
 
 
 def canonical_keys(frame,out):

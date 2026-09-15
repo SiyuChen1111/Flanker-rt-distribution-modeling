@@ -1,6 +1,6 @@
 from pathlib import Path
 import pandas as pd, matplotlib.pyplot as plt
-p=Path('artifacts/results/candidate_M3_all_age_validation_20260910/summary.csv'); out=Path('artifacts/results/candidate_M3_exgaussian_nondecision_20260910')
+p=Path('artifacts/results/model/rt/nondecision/m3/runs/all_age/summary.csv'); out=Path('artifacts/results/model/rt/nondecision/m3/main')
 d=pd.read_csv(p); ages=list(d.age_group.unique()); colors={'C0v2':'#8b9198','M3':'#c46a2b'}
 fig,axs=plt.subplots(1,3,figsize=(14,4.5))
 for prof in ['C0v2','M3']:

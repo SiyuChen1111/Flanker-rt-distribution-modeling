@@ -467,18 +467,18 @@ Requires further experiment:
 
 See the memo files in:
 
-- `artifacts/results/diagnostics/layerwise_feature_probe/`
-- `artifacts/results/diagnostics/layerwise_evidence_ww_single_layer/`
-- `artifacts/results/diagnostics/layer_time_gate_ww/`
-- `artifacts/results/diagnostics/layer_time_gate_trajectory/`
+- `artifacts/results/model/diagnostics/layerwise_feature_probe/`
+- `artifacts/results/model/diagnostics/layerwise_evidence_ww_single_layer/`
+- `artifacts/results/model/diagnostics/layer_time_gate_ww/`
+- `artifacts/results/model/diagnostics/layer_time_gate_trajectory/`
 """
     path.write_text(report, encoding="utf-8")
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--cache_path", default="artifacts/results/diagnostics/layerwise_evidence_cache/layerwise_evidence.npz")
-    parser.add_argument("--output_root", default="artifacts/results/diagnostics")
+    parser.add_argument("--cache_path", default="artifacts/results/model/diagnostics/layerwise_evidence_cache/layerwise_evidence.npz")
+    parser.add_argument("--output_root", default="artifacts/results/model/diagnostics")
     parser.add_argument("--max_trials", type=int, default=500)
     parser.add_argument("--dt_ms", type=int, default=10)
     parser.add_argument("--time_steps", type=int, default=160)

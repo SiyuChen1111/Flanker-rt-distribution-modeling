@@ -21,7 +21,7 @@ from scipy.stats import gaussian_kde
 from project_paths import PROJECT_ROOT
 
 
-BASE = PROJECT_ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+BASE = PROJECT_ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
 WR2 = BASE / "wr2_uncertainty_schedule_fine_search"
 METRICS = WR2 / "metrics"
 DEFAULT_OUT = BASE / "wr2_mentor_report_figures_20260719_v2"

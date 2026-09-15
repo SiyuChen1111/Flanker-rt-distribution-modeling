@@ -21,7 +21,7 @@ if str(SCRIPT_DIR) not in sys.path:
 import run_frozen_m0_h1_h6_and_trajectory_audit as m0audit  # noqa: E402
 
 
-DEFAULT_OUTPUT = PROJECT_ROOT / "artifacts/results/d0_choice_rule_harmonization_audit_20260813"
+DEFAULT_OUTPUT = PROJECT_ROOT / "artifacts/results/model/readout/choice_rule/d0"
 SEED = 20260530
 DT_SECONDS = 0.01
 MODEL_NAMES = {"human": "Human matched subset", "m0": "M0_legacy", "d0": "M0_SC_reference"}
@@ -355,7 +355,7 @@ def main() -> None:
         "changed_factor": "choice rule only: trajectory_max_choice -> winner_at_readout",
         "unchanged": ["VGG evidence", "layer-to-time mapping", "Wong-Wang parameters", "evidence gain", "threshold", "starting state", "nondecision-time draws", "seed", "trial subset", "trajectory", "decision time", "predicted RT"],
         "seed": SEED,
-        "source_result": "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000/best_model_R5_combined_best",
+        "source_result": "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000/best_model_R5_combined_best",
     }
     (output / "config.json").write_text(json.dumps(config, indent=2) + "\n", encoding="utf-8")
 

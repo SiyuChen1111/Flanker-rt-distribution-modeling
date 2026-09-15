@@ -24,7 +24,7 @@ from build_global_vgg_evidence_cache import (  # noqa: E402
 from project_paths import PROJECT_ROOT  # noqa: E402
 
 ANALYSIS_NAME = "representative_extreme_age_subset_5000"
-OUT_DIR = PROJECT_ROOT / "artifacts/results/diagnostics/natural_layer_to_time_var_ww" / ANALYSIS_NAME
+OUT_DIR = PROJECT_ROOT / "artifacts/results/model/diagnostics/natural_layer_to_time_var_ww" / ANALYSIS_NAME
 
 
 def parse_args() -> argparse.Namespace:

@@ -7,7 +7,7 @@ from run_candidate_SD1_persistent_target_recovery import readout
 from competitive_recovery_ww import mixed_evidence
 from analyze_layerwise_evidence_ww import make_ww
 from run_natural_layer_to_time_var_ww_diagnostic import build_mu_schedule
-AGES=['30-39','40-49','50-59','60-69']; CACHE=ROOT/'artifacts/results/all_age_groups_20260806/evidence_cache'; PARAMS=ROOT/'artifacts/results/all_age_groups_20260806/results/all_age_group_parameters.csv'; OUT=ROOT/'artifacts/results/candidate_CR1_all_age_holdout_20260910'
+AGES=['30-39','40-49','50-59','60-69']; CACHE=ROOT/'artifacts/results/current/all_age/evidence_cache'; PARAMS=ROOT/'artifacts/results/current/all_age/data/all_age_group_parameters.csv'; OUT=ROOT/'artifacts/results/model/evidence/cr1/runs/all_age'
 def main():
  OUT.mkdir(exist_ok=False); pms=pd.read_csv(PARAMS).set_index('age_group'); rows=[]
  for age in AGES:

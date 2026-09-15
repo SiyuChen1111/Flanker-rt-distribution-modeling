@@ -440,13 +440,13 @@ def write_probe_memo(
 - `code/scripts/analyze_dynamic_selection_single_subject.py`
 - `code/scripts/analyze_hidden_feature_flanker_probe.py`
 - `code/scripts/analyze_no_dmc_logit_evidence_audit.py`
-- `artifacts/results/diagnostics/hidden_feature_flanker_probe_full/hidden_feature_flanker_probe_full.md`
-- `artifacts/results/diagnostics/hidden_feature_flanker_probe_full/hidden_feature_probe_summary_full.csv`
-- `artifacts/results/diagnostics/hidden_feature_flanker_probe_full/hidden_feature_probe_trial_level_full.csv`
-- `artifacts/results/diagnostics/hidden_feature_flanker_probe_full/metadata.json`
-- `artifacts/results/diagnostics/dmc_replacement_and_noise_next_steps_report.md`
-- `artifacts/results/diagnostics/stage1_auxiliary_loss_implementation_plan.md`
-- `artifacts/results/diagnostics/ar1_evidence_noise_ablation_proposal.md`
+- `artifacts/results/model/diagnostics/hidden_feature_flanker_probe_full/hidden_feature_flanker_probe_full.md`
+- `artifacts/results/model/diagnostics/hidden_feature_flanker_probe_full/hidden_feature_probe_summary_full.csv`
+- `artifacts/results/model/diagnostics/hidden_feature_flanker_probe_full/hidden_feature_probe_trial_level_full.csv`
+- `artifacts/results/model/diagnostics/hidden_feature_flanker_probe_full/metadata.json`
+- `artifacts/results/model/diagnostics/dmc_replacement_and_noise_next_steps_report.md`
+- `artifacts/results/model/diagnostics/stage1_auxiliary_loss_implementation_plan.md`
+- `artifacts/results/model/diagnostics/ar1_evidence_noise_ablation_proposal.md`
 - Jaffe et al. PDF paths were located under `docs/papers/` and `code/vam/`; this smoke run used the local project summaries rather than parsing the PDF.
 
 ## Commands run
@@ -621,7 +621,7 @@ def save_evidence_cache(
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser()
     parser.add_argument("--data_root", default="data/age_groups_matched")
-    parser.add_argument("--output_root", default="artifacts/results/diagnostics")
+    parser.add_argument("--output_root", default="artifacts/results/model/diagnostics")
     parser.add_argument("--age_groups", default="20-29")
     parser.add_argument("--max_train_per_age", type=int, default=3000)
     parser.add_argument("--max_test_per_age", type=int, default=1500)

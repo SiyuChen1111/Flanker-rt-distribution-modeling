@@ -27,7 +27,7 @@ from optimize_natural_layer_to_time_rt_shape import ReadoutConfig
 from run_c0v2_temporal_perturbation_sensitivity import prepare_inputs, load_manifest
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "artifacts/results/candidate_SD1_persistent_target_recovery"
+OUT = ROOT / "artifacts/results/serial/recovery"
 AMPLITUDES = (0.05, 0.10, 0.20, 0.30)
 QS = (0.0, 0.5, 1.0)
 RHOS = (0.0, 0.50, 0.75, 0.90)
@@ -49,7 +49,7 @@ def digest(path):
 
 
 def frozen_hashes():
-    base = ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+    base = ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
     paths = [ROOT / "configs/canonical_baseline_manifest.json",
              base / "evidence_cache/representative_subset_layerwise_evidence.npz",
              base / "manifests/representative_subset_trial_to_stimulus_mapping.csv"]

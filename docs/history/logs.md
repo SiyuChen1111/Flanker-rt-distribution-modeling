@@ -654,8 +654,8 @@ Why it matters:
 
 Sources:
 - `code/scripts/train_variational_ww_smoke.py` (new bridge script)
-- `artifacts/results/rt_model_variational_ww_synthesis/smoke_v2/metrics_smoke.json`
-- `artifacts/results/rt_model_variational_ww_synthesis/smoke_v2/run_complete.json`
+- `artifacts/results/model/alternatives/variational_ww/smoke_v2/metrics_smoke.json`
+- `artifacts/results/model/alternatives/variational_ww/smoke_v2/run_complete.json`
 
 What happened:
 - A new bridge script was created that feeds time-varying variational evidence sequences directly into Wong-Wang multi-class dynamics, bypassing the SPEA accumulator entirely.
@@ -788,8 +788,8 @@ Main conclusion:
 Sources:
 - `code/scripts/run_var_ww_param_scan.py` (new scan driver)
 - `code/scripts/train_variational_ww_smoke.py` (extended with `--j_offdiag_scale`, `--j_ext`)
-- `artifacts/results/rt_model_variational_ww_synthesis/scan_batch1/scan_summary.json`
-- `artifacts/results/rt_model_variational_ww_synthesis/scan_batch1/n*/metrics_smoke.json` (9 configs)
+- `artifacts/results/model/alternatives/variational_ww/scan_batch1/scan_summary.json`
+- `artifacts/results/model/alternatives/variational_ww/scan_batch1/n*/metrics_smoke.json` (9 configs)
 
 What happened:
 - The Var→WW model was extended to support `j_offdiag_scale` (lateral inhibition scaling) and `j_ext` (external input gain) as calibratable parameters.
@@ -867,9 +867,9 @@ Main conclusion:
 
 Sources:
 - `code/scripts/train_dmc_var_ww_smoke.py` (new bridge script)
-- `artifacts/results/rt_model_dmc_var_ww/smoke_a3_s4/`
-- `artifacts/results/rt_model_dmc_var_ww/smoke_a3_s4_delayed/`
-- `artifacts/results/rt_model_dmc_var_ww/smoke_a5_s3/`
+- `artifacts/results/model/alternatives/dmc_var_ww/smoke_a3_s4/`
+- `artifacts/results/model/alternatives/dmc_var_ww/smoke_a3_s4_delayed/`
+- `artifacts/results/model/alternatives/dmc_var_ww/smoke_a5_s3/`
 - `code/scripts/train_age_groups_efficient.py` (fixed: `StimulusDataset.__getitem__` now returns `flanker_label`)
 
 What happened:

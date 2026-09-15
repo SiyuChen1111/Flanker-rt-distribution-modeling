@@ -2,7 +2,7 @@
 from pathlib import Path
 import json,numpy as np,pandas as pd
 from project_paths import PROJECT_ROOT as ROOT
-SAVED=ROOT/'artifacts/results/c0v2_causal_commitment_baseline_20260813_v2/c0v2_all_age_trial_level_predictions.csv';OUT=ROOT/'artifacts/results/candidate_M3b_exgaussian_nondecision_20260910';AGES=['30-39','40-49','50-59','60-69']
+SAVED=ROOT/'artifacts/results/current/c0v2/baseline/data/c0v2_all_age_trial_level_predictions.csv';OUT=ROOT/'artifacts/results/model/rt/nondecision/m3b/main';AGES=['30-39','40-49','50-59','60-69']
 def main():
  OUT.mkdir(exist_ok=False);f=pd.read_csv(SAVED,low_memory=False); rows=[]
  for age in AGES:

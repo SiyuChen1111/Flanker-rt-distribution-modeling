@@ -31,21 +31,21 @@ python code/scripts/plot_all_age_group_rt_distributions.py
 
 The first script writes its outputs to:
 
-`artifacts/results/r5_supervisor_followup/`
+`artifacts/results/model/r5/audits/supervisor_followup/`
 
 The additional scripts write new bundles rather than overwriting the original follow-up:
 
-- `artifacts/results/ww_diffdecision_core_audit_20260802/`
-- `artifacts/results/r5_supervisor_round2_20260802/`
-- `artifacts/results/r5_real_vgg_target_flanker_audit_20260803/`
-- `artifacts/results/r5_choice_rule_alignment_audit_20260803/`
-- `artifacts/results/r5_choice_coupled_refit_20260803/`
-- `artifacts/results/r5_choice_coupled_schedule_optimization_20260803/`
-- `artifacts/results/r5_rt_distribution_kde_20260803/`
-- `artifacts/results/r5_caf_delta_curves_20260803/`
-- `artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/`
+- `artifacts/results/model/r5/audits/ww_core/`
+- `artifacts/results/model/r5/audits/supervisor_round2/`
+- `artifacts/results/model/r5/evidence/`
+- `artifacts/results/model/r5/readout/choice_audit/`
+- `artifacts/results/model/r5/readout/refit/`
+- `artifacts/results/model/r5/schedule/`
+- `artifacts/results/model/r5/evaluation/rt/`
+- `artifacts/results/model/r5/evaluation/caf/`
+- `artifacts/results/current/all_age/model/`
 
-For the broader generated-results tree, use `artifacts/results/ARTIFACT_DOCS_INDEX.md` and `artifacts/results/artifact_docs_inventory.csv` before treating any older artifact Markdown as current evidence.
+For the broader generated-results tree, use `artifacts/results/catalog/README.md` and `artifacts/results/catalog/docs.csv` before treating any older artifact Markdown as current evidence.
 
 ## Primary outputs
 
@@ -70,21 +70,21 @@ For the broader generated-results tree, use `artifacts/results/ARTIFACT_DOCS_IND
 
 | File | Purpose |
 |---|---|
-| `artifacts/results/r5_supervisor_round2_20260802/01_CAF_explicit_quantile_RT_ticks.pdf` | Human and model CAF panels with their own actual median-RT ticks |
-| `artifacts/results/r5_supervisor_round2_20260802/02_CRF_explicit_quantile_RT_ticks.pdf` | Human and model CRF panels with their own actual median-RT ticks |
-| `artifacts/results/r5_supervisor_round2_20260802/03_time_scaling_preserves_shape.pdf` | Demonstrates shape-preserving multiplicative RT rescaling |
-| `artifacts/results/r5_supervisor_round2_20260802/04_improved_model_speed_accuracy.pdf` | Compares static and target-recovery synthetic evidence schedules |
-| `artifacts/results/r5_supervisor_round2_20260802/summary.md` | Interpretation and limits of the second-round checks |
-| `artifacts/results/ww_diffdecision_core_audit_20260802/summary.md` | Isolated two-/four-choice core audit and no-crossing correction |
-| `artifacts/results/r5_real_vgg_target_flanker_audit_20260803/summary.md` | Separates real VGG layer evidence, scheduled WW input, state recovery, and RT/choice readout |
-| `artifacts/results/r5_choice_rule_alignment_audit_20260803/summary.md` | Quantifies disagreement between whole-trajectory choice and the winner at the RT readout step |
-| `artifacts/results/r5_choice_coupled_refit_20260803/summary.md` | Shows what happens when the corrected rule is imposed before retiming the evidence schedule |
-| `artifacts/results/r5_choice_coupled_schedule_optimization_20260803/summary.md` | Earlier two-group exploratory choice-coupled timing result |
-| `artifacts/results/r5_rt_distribution_kde_20260803/observed_vs_model_rt_kde.pdf` | Human/model RT densities by congruency and age group |
-| `artifacts/results/r5_caf_delta_curves_20260803/current_model_delta_rt_human_vs_model.pdf` | Correct-trial congruency RT cost across participant-level RT bins |
-| `artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/figures_publication/all_age_caf_updated_model.pdf` | Seven-group CAF small multiples from updated trial-level predictions |
-| `artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/figures_publication/all_age_rt_distribution_updated_model.pdf` | Seven-group human/model RT distributions |
-| `artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/results/updated_model_parameters_by_age.csv` | Age-specific timing and fit diagnostics for the all-age update |
+| `artifacts/results/model/r5/audits/supervisor_round2/01_CAF_explicit_quantile_RT_ticks.pdf` | Human and model CAF panels with their own actual median-RT ticks |
+| `artifacts/results/model/r5/audits/supervisor_round2/02_CRF_explicit_quantile_RT_ticks.pdf` | Human and model CRF panels with their own actual median-RT ticks |
+| `artifacts/results/model/r5/audits/supervisor_round2/03_time_scaling_preserves_shape.pdf` | Demonstrates shape-preserving multiplicative RT rescaling |
+| `artifacts/results/model/r5/audits/supervisor_round2/04_improved_model_speed_accuracy.pdf` | Compares static and target-recovery synthetic evidence schedules |
+| `artifacts/results/model/r5/audits/supervisor_round2/summary.md` | Interpretation and limits of the second-round checks |
+| `artifacts/results/model/r5/audits/ww_core/summary.md` | Isolated two-/four-choice core audit and no-crossing correction |
+| `artifacts/results/model/r5/evidence/summary.md` | Separates real VGG layer evidence, scheduled WW input, state recovery, and RT/choice readout |
+| `artifacts/results/model/r5/readout/choice_audit/summary.md` | Quantifies disagreement between whole-trajectory choice and the winner at the RT readout step |
+| `artifacts/results/model/r5/readout/refit/summary.md` | Shows what happens when the corrected rule is imposed before retiming the evidence schedule |
+| `artifacts/results/model/r5/schedule/summary.md` | Earlier two-group exploratory choice-coupled timing result |
+| `artifacts/results/model/r5/evaluation/rt/observed_vs_model_rt_kde.pdf` | Human/model RT densities by congruency and age group |
+| `artifacts/results/model/r5/evaluation/caf/current_model_delta_rt_human_vs_model.pdf` | Correct-trial congruency RT cost across participant-level RT bins |
+| `artifacts/results/current/all_age/model/figures/all_age_caf_updated_model.pdf` | Seven-group CAF small multiples from updated trial-level predictions |
+| `artifacts/results/current/all_age/model/figures/all_age_rt_distribution_updated_model.pdf` | Seven-group human/model RT distributions |
+| `artifacts/results/current/all_age/model/data/updated_model_parameters_by_age.csv` | Age-specific timing and fit diagnostics for the all-age update |
 
 ## Verified checks
 

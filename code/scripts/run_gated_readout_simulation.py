@@ -32,7 +32,7 @@ from run_representative_extreme_age_subset_fitting import (  # noqa: E402
     subset_cache,
 )
 
-BASE_DIR = PROJECT_ROOT / "artifacts/results/natural_layer_to_time_var_ww/representative_extreme_age_subset_5000"
+BASE_DIR = PROJECT_ROOT / "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000"
 OUT_DIR = BASE_DIR / "readout_choice_uncertainty_mechanism_comparison"
 GROUPS = ["young_20_29", "older_80_89"]
 GROUP_LABEL = {"young_20_29": "Young 20-29", "older_80_89": "Older 80-89"}

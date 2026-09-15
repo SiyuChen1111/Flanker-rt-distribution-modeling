@@ -24,10 +24,10 @@ from validate_c0_all_age_diagnostic_extension import validate
 ROOT = Path(__file__).resolve().parents[2]
 AGES = ['20-29','30-39','40-49','50-59','60-69','70-79','80-89']
 LAYERS = ['conv3','conv4','conv5','pooled','final']
-PARAMS = ROOT/'artifacts/results/all_age_groups_20260806/results/all_age_group_parameters.csv'
-TIMING = ROOT/'artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/results/updated_model_parameters_by_age.csv'
-SAVED = ROOT/'artifacts/results/c0v2_causal_commitment_baseline_20260813_v2/c0v2_all_age_trial_level_predictions.csv'
-CONT = ROOT/'artifacts/results/continuous_rank1_holdout_final2'
+PARAMS = ROOT/'artifacts/results/current/all_age/data/all_age_group_parameters.csv'
+TIMING = ROOT/'artifacts/results/current/all_age/model/data/updated_model_parameters_by_age.csv'
+SAVED = ROOT/'artifacts/results/current/c0v2/baseline/data/c0v2_all_age_trial_level_predictions.csv'
+CONT = ROOT/'artifacts/results/serial/low_rank/holdout'
 SIGMAS = [0,.005,.01,.02,.04]
 SEEDS = [2026091101,2026091102,2026091103,2026091104,2026091105]
 LAMBDAS = [0,.025,.05,.10]
@@ -161,7 +161,7 @@ def verify_parent(out,p,scales):
     extreme=load_trial_cache(BASE); allframes=[]; max_rt=0.; max_raw=0.
     for age in AGES:
         rows=saved[saved.age_group.eq(age)].copy().reset_index(drop=True)
-        cache=extreme if age in ['20-29','80-89'] else load_group_cache(ROOT/'artifacts/results/all_age_groups_20260806',age)
+        cache=extreme if age in ['20-29','80-89'] else load_group_cache(ROOT/'artifacts/results/current/all_age',age)
         x=inputs_for(rows,cache,p,scales)
         actual,_=simulate(rows,x,p,t0_draws(rows,p),mechanisms=False)
         c=actual.crossed.to_numpy(bool)
