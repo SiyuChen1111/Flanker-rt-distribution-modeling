@@ -1,0 +1,8 @@
+{
+  "completed": true,
+  "parent_replay": true,
+  "n_candidates": 9,
+  "locked_before_validation": true,
+  "source_unchanged": true,
+  "interpretation": "diagnostic; candidate selection is discovery-only"
+}

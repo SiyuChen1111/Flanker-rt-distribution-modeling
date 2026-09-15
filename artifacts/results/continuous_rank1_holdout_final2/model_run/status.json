@@ -1,0 +1,31 @@
+{
+  "n_trials": 33661,
+  "n_participants": 75,
+  "n_eval_trials": 16881,
+  "n_train_trials": 16780,
+  "no_shared_sessions": true,
+  "ordered_eval": {
+    "n": 16881,
+    "crossing_rate": 1.0,
+    "error_rate": 0.02280670576387655,
+    "incongruent_error_rate": 0.04553518628030751,
+    "correct_rt_s": 0.7796787357398536,
+    "error_minus_correct_ms": -70.7735171355105
+  },
+  "shuffled_eval": {
+    "n": 16881,
+    "crossing_rate": 1.0,
+    "error_rate": 0.022688229370297967,
+    "incongruent_error_rate": 0.04529863985807215,
+    "correct_rt_s": 0.7796505472447971,
+    "error_minus_correct_ms": -70.95415225085289
+  },
+  "ordered_minus_shuffled_lag": {
+    "1": -0.00023999965913719997,
+    "2": -0.0002621922702113,
+    "3": -0.00022358491070010016,
+    "4": 0.0026860899615464002,
+    "5": -0.00021170736402340018
+  },
+  "promotion": false
+}

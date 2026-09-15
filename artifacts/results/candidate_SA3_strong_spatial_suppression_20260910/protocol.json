@@ -1,0 +1,19 @@
+{
+  "candidate": "SA3",
+  "parent": "C0v2",
+  "strength": 0.3,
+  "widths_px": [
+    160.0,
+    32.0
+  ],
+  "controls": [
+    "neutral",
+    "fast_suppress",
+    "slow_suppress",
+    "fixed_suppress",
+    "shifted_suppress",
+    "global_matched_suppress"
+  ],
+  "invariant": "target peak at one; all other spatial locations attenuated; no amplification",
+  "scope": "exact 10,000 representative core trials; no parameter expansion"
+}

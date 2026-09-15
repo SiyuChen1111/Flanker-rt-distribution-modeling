@@ -1,0 +1,16 @@
+{
+  "completed": false,
+  "stopped_by_user_time_limit": true,
+  "phase": "slow_state_rho_screen",
+  "parent_replay_completed": true,
+  "mixture_screen_completed": true,
+  "mixture_configurations_completed": 130,
+  "mixture_configurations_total": 130,
+  "rho_configurations_completed": 39,
+  "rho_configurations_total": 40,
+  "awareness_stage_started": false,
+  "validation_stage_started": false,
+  "larger_cache_expansion_started": false,
+  "interim_observation": "All completed slow-state configurations were not evaluable under the preregistered requirement that post-error risk be positive in both current congruent and current incongruent trials.",
+  "interpretation": "Interrupted diagnostic output only; do not use for model selection."
+}

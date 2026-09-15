@@ -1,0 +1,16 @@
+{
+  "completed": true,
+  "models": 24,
+  "model_figure_files": 504,
+  "independent_table_checks": "independent_table_checks.csv",
+  "script_sha256": {
+    "reassess_history_evaluation.py": "023efc0bb8f5ecdb20b5da0faf88ee57c8188545435134109b22546ae4a15c4c",
+    "reassess_human_history_sources.py": "d323513c31e4dcdc27444ae75b877f8f47a10e3a03ddeece4a9c08f9cf70cfeb",
+    "plot_model_evaluation_standard.py": "b00b9a66aac38f4ab178b983b8e6a074686b8ab6fd3266783cddb3972ea03063",
+    "run_evidence_mechanism_screen.py": "1072ad9ebaf93a5bffc24e1d1d291c7b10ea50b36b5364c4da086c4dc353a5b2",
+    "finalize_history_reassessment.py": "29c5a10078e2c0d423accf3f7f6f30b38b955cde12466f0df5853a62d6ef1a95"
+  },
+  "baseline_status": "reference, not an improvement candidate",
+  "tests": "16 passed; see tests/test_history_evaluation_reassessment.py and baseline checks",
+  "human_statistics": "human_recomputed; fixed 2000 participant bootstraps, seed 20260911"
+}

@@ -1,0 +1,34 @@
+{
+  "0.0": {
+    "rho": 0.0,
+    "beta": 0.08,
+    "lambda_inhibition": 0.0,
+    "loss": 0.0377120576863124,
+    "guard_failed": 0,
+    "guards_pass": true
+  },
+  "0.6": {
+    "rho": 0.6,
+    "beta": 0.08,
+    "lambda_inhibition": 0.0,
+    "loss": 0.0385798425487452,
+    "guard_failed": 0,
+    "guards_pass": true
+  },
+  "0.75": {
+    "rho": 0.75,
+    "beta": 0.08,
+    "lambda_inhibition": 0.0,
+    "loss": 0.0387638575298239,
+    "guard_failed": 0,
+    "guards_pass": true
+  },
+  "0.9": {
+    "rho": 0.9,
+    "beta": 0.02,
+    "lambda_inhibition": 0.08,
+    "loss": 0.0389906302148222,
+    "guard_failed": 0,
+    "guards_pass": true
+  }
+}

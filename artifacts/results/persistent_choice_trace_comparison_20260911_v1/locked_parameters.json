@@ -1,0 +1,22 @@
+{
+  "0.0": {
+    "rho": 0.0,
+    "beta": 0.08,
+    "status": "locked"
+  },
+  "0.6": {
+    "rho": 0.6,
+    "beta": 0.08,
+    "status": "locked"
+  },
+  "0.75": {
+    "rho": 0.75,
+    "beta": 0.08,
+    "status": "locked"
+  },
+  "0.9": {
+    "rho": 0.9,
+    "beta": 0.08,
+    "status": "locked"
+  }
+}

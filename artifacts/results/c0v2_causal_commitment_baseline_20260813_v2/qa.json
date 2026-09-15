@@ -1,0 +1,55 @@
+{
+  "model_id": "C0v2_causal_commitment_baseline",
+  "n_trials": 10000,
+  "zero_based_indexing": true,
+  "event_consistency_all_trials": true,
+  "choice_is_winner_at_commitment_all_trials": true,
+  "decision_time_equals_commitment_step_times_dt_all_trials": true,
+  "postcommitment_mutation_invariant_all_trials": true,
+  "postcommitment_mutation_agreement_rate": 1.0,
+  "prefix_sufficiency_all_trials": true,
+  "prefix_sufficiency_agreement_rate": 1.0,
+  "sustained_window_valid_all_trials": true,
+  "whole_trajectory_choice_used": false,
+  "parameters_refit": false,
+  "optimization_run": false,
+  "passed": true,
+  "core_preservation": {
+    "n_trials": 10000,
+    "choice_preservation_rate": 1.0,
+    "choices_changed_rate": 0.0,
+    "commitment_steps_changed_rate": 1.0,
+    "mean_pred_rt_shift_s": 0.010000004647403969,
+    "pred_rt_shift_distribution_s": {
+      "0.00999999": 28,
+      "0.01": 6950,
+      "0.01000001": 1908,
+      "0.01000002": 1035,
+      "0.01000003": 37,
+      "0.01000004": 42
+    },
+    "accuracy_preserved_exactly": true,
+    "congruent_error_rate_old": 0.0,
+    "congruent_error_rate_c0v2": 0.0,
+    "h3_caf_accuracy_exact_match": true,
+    "h3_caf_max_abs_accuracy_change": 0.0,
+    "rt_wasserstein_shift_s": 0.01000000464740397
+  },
+  "all_age_preservation": {
+    "n_trials": 35000,
+    "choice_preservation_rate": 1.0,
+    "choices_changed_rate": 0.0,
+    "commitment_steps_changed_rate": 0.9999714285714286,
+    "mean_pred_rt_shift_s": 0.002700000000000023,
+    "pred_rt_shift_distribution_s": {
+      "0.0027": 34999
+    },
+    "accuracy_preserved_exactly": true,
+    "congruent_error_rate_old": 0.0,
+    "congruent_error_rate_c0v2": 0.0,
+    "h3_caf_accuracy_exact_match": true,
+    "h3_caf_max_abs_accuracy_change": 0.0,
+    "rt_wasserstein_shift_s": 0.0027000000000000227
+  },
+  "final_decision": "PASS \u2014 CAUSAL CANONICAL BASELINE ESTABLISHED"
+}

@@ -1,0 +1,15 @@
+{
+  "completed": true,
+  "n": 33307,
+  "n_discovery": 16586,
+  "n_validation": 16721,
+  "participants": 75,
+  "parent_replay": true,
+  "source_unchanged": true,
+  "locked_before_validation": true,
+  "retained": [
+    "A_choice",
+    "B_choice"
+  ],
+  "no_new_errors_required": true
+}

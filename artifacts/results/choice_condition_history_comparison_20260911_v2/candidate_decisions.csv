@@ -1,0 +1,13 @@
+candidate,split,status,route
+A_choice,discovery,passed,A
+A_choice,validation,passed,A
+A_condition,discovery,failed,A
+A_condition,validation,failed,A
+A_joint,discovery,failed,A
+A_joint,validation,failed,A
+B_choice,discovery,passed,B
+B_choice,validation,passed,B
+B_condition,discovery,failed,B
+B_condition,validation,failed,B
+B_joint,discovery,failed,B
+B_joint,validation,failed,B

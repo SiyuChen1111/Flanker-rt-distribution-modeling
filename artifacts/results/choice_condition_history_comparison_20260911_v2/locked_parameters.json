@@ -1,0 +1,69 @@
+{
+  "A_choice": {
+    "route": "A",
+    "family": "choice",
+    "status": "fitted",
+    "paired_counts": {
+      "choice": 75
+    },
+    "b_seconds": [
+      -0.024142408649322645,
+      0.0
+    ],
+    "at_boundary": false
+  },
+  "A_condition": {
+    "route": "A",
+    "family": "condition",
+    "status": "fitted",
+    "paired_counts": {
+      "condition": 75
+    },
+    "b_seconds": [
+      0.0,
+      -0.0019437842995180241
+    ],
+    "at_boundary": false
+  },
+  "A_joint": {
+    "route": "A",
+    "family": "joint",
+    "status": "fitted",
+    "paired_counts": {
+      "choice": 75,
+      "condition": 75
+    },
+    "b_seconds": [
+      -0.023639090000568273,
+      -0.001972961421545713
+    ],
+    "at_boundary": false
+  },
+  "B_choice": {
+    "route": "B",
+    "family": "choice",
+    "status": "locked",
+    "ac": 0.1,
+    "ak": 0.0,
+    "grid_id": 12,
+    "discovery_loss": 0.0023952424107872516
+  },
+  "B_condition": {
+    "route": "B",
+    "family": "condition",
+    "status": "locked",
+    "ac": 0.0,
+    "ak": 0.1,
+    "grid_id": 8,
+    "discovery_loss": 0.0030068318353818147
+  },
+  "B_joint": {
+    "route": "B",
+    "family": "joint",
+    "status": "locked",
+    "ac": 0.1,
+    "ak": 0.0,
+    "grid_id": 12,
+    "discovery_loss": 0.0027392604325761163
+  }
+}

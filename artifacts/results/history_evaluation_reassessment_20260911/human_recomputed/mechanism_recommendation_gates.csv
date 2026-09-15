@@ -1,0 +1,7 @@
+family,metric,discovery_validation_agree,validation_effect_nonzero,majority_participants,joint_predictive_gain_supported,C0v2_gap_supported,meets_association_gates,independent_coefficient_identified
+choice,choice_error_benefit,True,False,True,False,False,False,True
+choice,choice_rt_benefit_s,True,True,True,True,True,True,True
+condition,condition_error_adaptation,True,False,True,False,False,False,True
+condition,condition_rt_adaptation_s,True,True,True,True,True,True,True
+outcome,outcome_error_delta,True,True,True,True,True,True,True
+outcome,outcome_rt_delta_s,True,True,True,True,True,True,True

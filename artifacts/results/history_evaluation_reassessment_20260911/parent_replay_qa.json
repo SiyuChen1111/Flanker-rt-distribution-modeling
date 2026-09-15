@@ -1,0 +1,13 @@
+{
+  "result_id": "C0_all_age_diagnostic_extension",
+  "parent_model": "C0v2_causal_commitment_baseline",
+  "n_trials": 35000,
+  "n_age_groups": 7,
+  "choice_readout_consistency": 1.0,
+  "crossing_rate": 0.9999714285714286,
+  "n_censored": 1,
+  "shared_decision_time_scale": 0.27,
+  "passed": true,
+  "max_rt_difference_s": 1.0800000449506797e-08,
+  "max_raw_time_difference_s": 4.000000008996807e-08
+}

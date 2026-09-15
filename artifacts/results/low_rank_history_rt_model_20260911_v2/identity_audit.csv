@@ -1,0 +1,8 @@
+age_group,n,choice_identity,commitment_identity,crossing_identity
+20-29,512,True,True,True
+30-39,512,True,True,True
+40-49,512,True,True,True
+50-59,512,True,True,True
+60-69,512,True,True,True
+70-79,256,True,True,True
+80-89,256,True,True,True

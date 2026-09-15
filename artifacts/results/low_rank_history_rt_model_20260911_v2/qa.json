@@ -1,0 +1,11 @@
+{
+  "source_unchanged": true,
+  "n_trials": 3072,
+  "n_participants": 12,
+  "n_segments": 128,
+  "c0v2_choice_source": "frozen chronological replay",
+  "history_uses_human_outcomes": false,
+  "no_physical_iti_claim": true,
+  "censoring": "no-crossing rows retain NaN RT and are excluded from RT summaries",
+  "ww_and_readout_files_modified": false
+}

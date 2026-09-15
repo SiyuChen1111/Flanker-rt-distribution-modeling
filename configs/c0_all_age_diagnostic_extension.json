@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "result_id": "C0_all_age_diagnostic_extension",
+  "parent_model": "C0v2_causal_commitment_baseline",
+  "status": "C0v2 CAUSAL CANONICAL RESULT EXTENSION; NOT A SEPARATE PARENT MODEL",
+  "purpose": "report C0 behavior across all seven manifest-defined age groups",
+  "age_groups": ["20-29", "30-39", "40-49", "50-59", "60-69", "70-79", "80-89"],
+  "trials_per_group": 5000,
+  "seed": 20260530,
+  "decision_semantics": {
+    "choice_rule": "winner_at_commitment_completion",
+    "readout_rule": "sustained_crossing",
+    "commitment_step_rule": "window_start_step_plus_sustained_k_minus_1",
+    "choice_and_crossing_unchanged_by_timing_calibration": true,
+    "no_crossing_policy": "censored; pred_rt must be missing"
+  },
+  "timing_calibration": {
+    "shared_decision_time_scale": 0.27,
+    "age_specific_nondecision_time": true,
+    "selected_on_same_representative_trials": true,
+    "held_out_validation": false,
+    "unchanged": ["VGG evidence", "Wong-Wang trajectory", "choice", "crossing", "timing calibration parameters"]
+  },
+  "implementation": {
+    "generation_provenance": [
+      "code/scripts/run_corrected_model_all_age_groups.py",
+      "code/scripts/run_all_age_group_extension.py",
+      "code/scripts/run_all_age_time_scale_refinement.py"
+    ],
+    "canonical_validation_entry_point": "code/scripts/validate_c0_all_age_diagnostic_extension.py",
+    "test": "tests/test_c0_all_age_diagnostic_extension.py",
+    "causal_commitment_audit": "code/scripts/run_c0v2_causal_commitment_audit.py"
+  },
+  "outputs": {
+    "root": "artifacts/results/c0v2_causal_commitment_baseline_20260813_v2",
+    "trial_predictions": "artifacts/results/c0v2_causal_commitment_baseline_20260813_v2/c0v2_all_age_trial_level_predictions.csv",
+    "qa": "artifacts/results/c0v2_causal_commitment_baseline_20260813_v2/qa.json",
+    "caf_figure": "artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/figures_publication/all_age_caf_updated_model.png",
+    "rt_distribution_figure": "artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/figures_publication/all_age_rt_distribution_updated_model.png",
+    "timing_boundary_figure": "artifacts/results/all_age_groups_20260806/all_age_model_update_20260807/figures_publication/condition_rt_alignment_before_after.png"
+  },
+  "interpretation_boundary": "This extension belongs to the C0 result system but does not redefine C0 or provide held-out evidence for an age mechanism."
+}

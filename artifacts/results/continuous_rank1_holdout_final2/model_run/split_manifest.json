@@ -1,0 +1,20 @@
+{
+  "n_trials": 33661,
+  "n_participants": 75,
+  "age_groups": [
+    "20-29",
+    "30-39",
+    "40-49",
+    "50-59",
+    "60-69",
+    "70-79",
+    "80-89"
+  ],
+  "rho": 0.75,
+  "amplitude": 0.05,
+  "split": "earlier half of distinct nth_play sessions trains; later half evaluates",
+  "history_inputs_human": false,
+  "cache_source": "all_age_groups_20260806 full layerwise evidence; 25,000 trials",
+  "state_reset": "participant/session/nonconsecutive trial",
+  "files_unchanged": true
+}
