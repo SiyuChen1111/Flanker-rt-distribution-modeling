@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the thesis and the repository."
+title: "HVENet: Dynamic Computation of Visual Conflict Suppression"
+authors:
+  - name: "陈思羽"
+    affiliation: "Undergraduate thesis project"
+version: "1.0.0"
+date-released: 2026-12-18
+license: MIT
+type: software
+abstract: >-
+  Research code and reported results for the HVENet model described in the
+  undergraduate thesis 视觉冲突抑制的动态计算机制.

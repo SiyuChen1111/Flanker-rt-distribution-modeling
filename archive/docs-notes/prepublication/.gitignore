@@ -1,0 +1,101 @@
+# macOS
+.DS_Store
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch
+*.pth
+
+# IDE
+.vscode/
+.idea/
+.trae/
+.sisyphus/
+
+# Environment
+.env
+.venv
+env/
+venv/
+anaconda_projects/
+
+# Cache
+.cache/
+.matplotlib-cache/
+
+# Skills directory
+skills/
+
+# Local PhD application prep
+phd-application-plan/
+
+# Runtime / local logs
+logs/
+logs/runtime_archive/
+*.pid
+*.log
+*.tmp
+*.bak
+
+# Legacy notebooks and local notebook state
+notebooks/legacy_root/
+
+# Model assets and bulky artifacts
+archive/model_assets/
+data/vam_data/processed_cache/
+
+# Optional: keep canonical artifacts tracked only when intentional
+# Remove these ignores if you want Git to track generated experiment outputs.
+# artifacts/results/
+# artifacts/checkpoints/
+
+# Local compatibility symlinks and generated workspace mirrors
+/Kar
+/scripts
+/results
+/checkpoints_age_groups
+/checkpoints_age_groups_matched
+/checkpoints_test
+/data_age_groups
+/data_age_groups_matched
+/vam
+/vam_data
+
+# Local generated datasets / scratch notes
+/data/
+/draft.md
+artifacts/archive_legacy_not_for_public/
+artifacts/**/_archive_not_for_public/
+
+# Generated research outputs (keep markdown conclusions intentionally tracked)
+archive/checkpoints_experiments/
+archive/response_label_refit_backup/
+archive/stage2_deprecated_2026-03-31/
+artifacts/checkpoints/
+artifacts/results/**/*.npz
+artifacts/results/**/*.json
+artifacts/results/**/*.csv
+artifacts/results/**/*.png
+artifacts/results/**/*snapshot.txt
+
+# Local repository-cleanup archives and audit scratch
+Flanker-rt-distribution-modeling_local_archive_*/
+repository_cleanup_dependency_audit.md
+
+# Non-canonical searches and temporary reproductions
+artifacts/results/model/alternatives/presentation/runs/full_rerun_*/
+artifacts/results/model/alternatives/presentation/runs/reproduction/
+artifacts/results/**/tmp_*/
+artifacts/results/**/search_*/

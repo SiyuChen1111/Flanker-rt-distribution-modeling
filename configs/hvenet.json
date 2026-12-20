@@ -1,0 +1,36 @@
+{
+  "public_model_name": "HVENet",
+  "thesis_title": "视觉冲突抑制的动态计算机制",
+  "implementation_lineage": {
+    "decision_evidence_backbone": "C0v2",
+    "output_lapse_layer": "M1-C",
+    "relationship": "HVENet is the thesis-facing name for the frozen C0v2 backbone with the M1-C congruent-only output-lapse layer."
+  },
+  "output_lapse": {
+    "probability": 0.019,
+    "applies_after_internal_commitment": true,
+    "conditions": ["congruent", "crossed"],
+    "incongruent_lapse_probability": 0.0,
+    "response_mapping": "frozen human congruent output-confusion matrix"
+  },
+  "simulation": {
+    "seeds": [2026091701, 2026091702, 2026091703, 2026091704, 2026091705, 2026091706, 2026091707, 2026091708, 2026091709, 2026091710],
+    "age_groups": ["20-29", "30-39", "40-49", "50-59", "60-69", "70-79", "80-89"],
+    "representative_trials_per_age_group": 5000,
+    "decision_time_scale": 0.27,
+    "participant_count": 75,
+    "censored_trials": {
+      "age_group": "70-79",
+      "count": 1,
+      "rule": "exclude non-crossing sentinel from model reaction-time summaries"
+    }
+  },
+  "reported_error_rates_percent": {
+    "human_congruent": 1.879,
+    "hvenet_congruent": 1.857,
+    "human_incongruent": 7.629,
+    "hvenet_incongruent": 6.886
+  },
+  "validation_scope": "Conditional on frozen visual representations and historical model selection. Not external or end-to-end independent validation.",
+  "result_assets": "artifacts/results/hvenet"
+}

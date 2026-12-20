@@ -1,117 +1,40 @@
-# VGG16 - Wong-Wang Flanker Model
+# HVENet
 
-This repository contains the implementation and evaluation of the VGG16 -> time-varying visual evidence -> multiclass Wong-Wang model used for the current Flanker-task analysis.
+**HVENet** is the name used in 陈思羽’s undergraduate thesis, *视觉冲突抑制的动态计算机制*. The thesis model is the project’s C0v2 decision/evidence backbone with the M1-C congruent-only output-lapse layer. The public-facing name follows the thesis, while the code keeps historical names where they identify the implementation lineage.
 
-## Research question
+This repository contains the model code, configuration, thesis figures, and result tables. Participant-level source data, large feature caches, and model checkpoints remain local and are described in `data/README.md`.
 
-The model tests whether a visual network can supply an early flanker advantage followed by later target recovery, and whether a recurrent four-choice accumulator can turn that changing evidence into both choices and reaction times.
+## Thesis results
 
-The retained presentation analysis covers two representative groups:
+The model adds a congruent-only output lapse with probability λ = 0.019 after the internal decision is committed. Its incongruent decisions and reaction times remain those of the frozen C0v2 backbone. The analysis uses ten fixed simulation seeds and seven age groups. One non-crossing trial in ages 70–79 is treated as censored and excluded from model reaction-time summaries.
 
-- young adults: `20-29`, 5,000 trials;
-- older adults: `80-89`, 5,000 trials.
+The thesis reports human and HVENet error rates of 1.879% and 1.857% for congruent trials, and 7.629% and 6.886% for incongruent trials. Interpret these results alongside the model’s unresolved age-specific and reaction-time patterns. The held-out component checks evaluate components conditional on historically frozen visual representations and model choices.
 
-The current diagnostic extension additionally covers all seven age groups:
+Figures and tables are in [`artifacts/results/hvenet/`](artifacts/results/hvenet/). Table A7 and A8 are transcribed from thesis v7 because no independently verifiable source result tables were found. Figure 1 and Appendix Figure A1 are thesis-provided images. Figures 2 and 3 include aggregate source tables. Figure 4 includes the published VAM comparison and is attributed in the result manifest.
 
-- `20-29`, `30-39`, `40-49`, `50-59`, `60-69`, `70-79`, and `80-89`;
-- 75 participants in total;
-- 5,000 deterministic representative trials per age group, 35,000 trials in total.
+## Reproduce
 
-Both the two-group presentation analysis and the seven-group extension are diagnostic representative subsets, not held-out full-cohort fits.
-
-## Model
-
-1. VGG16 supplies four-direction evidence at `conv3`, `conv4`, `conv5`, `pooled`, and `final`.
-2. `per_layer_gap_scale` normalizes the layerwise evidence.
-3. `natural_smooth_5stage` maps the five layers to an 80-step evidence sequence.
-4. A four-choice recurrent Wong-Wang accumulator integrates the sequence.
-5. The presentation R5 result derives RT from the first sustained crossing. Its historical choice rule used the maximum over the complete trajectory.
-6. The retained corrected-equivalent result chooses the winner at the same sustained-crossing readout step and compresses the existing schedule so late target evidence can affect the decision.
-7. The all-age update keeps VGG evidence, Wong-Wang dynamics, choice, readout, and crossing fixed; it uses a shared decision-time scale of `0.27` and age-specific non-decision time.
-
-The exact fingerprint, parameters, inputs, outputs, and correction boundary are recorded in [docs/PRESENTATION_MODEL_MANIFEST.md](docs/PRESENTATION_MODEL_MANIFEST.md).
-
-## Quick start
-
-Install the Python dependencies:
+To export the packaged figures, tables, and their source manifest into a new directory:
 
 ```bash
-python -m pip install -r config/requirements.txt
+python code/hvenet/00_reproduce.py --mode figures --output-dir data/local_runs/hvenet-figure-export
 ```
 
-Run the fast integrity and model smoke checks:
+To rerun the model and supplementary validation from the frozen caches and local inputs described in [`data/README.md`](data/README.md):
 
 ```bash
-python code/scripts/reproduce_presentation_model.py --group all --smoke-test
+python code/hvenet/00_reproduce.py --mode full --output-dir data/local_runs/hvenet-full-reproduction
 ```
 
-Validate the retained young and older presentation tables without rerunning the full model:
+The full run follows the numbered stages in `code/hvenet/`: baseline validation, HVENet simulation, component validation, and result verification.
 
-```bash
-python code/scripts/reproduce_presentation_model.py --group all --analysis-only
-```
+The full run uses the archived 35,000-row C0v2 parent prediction table, participant records, and precomputed evidence caches. Rebuilding those caches requires the original images and a VGG checkpoint. Those large inputs remain local. See [`docs/REPRODUCING_RESULTS.md`](docs/REPRODUCING_RESULTS.md) for the expected paths and scope.
 
-Regenerate the current CAF, RT-distribution, and mechanism figures into a new directory:
+## Contents
 
-```bash
-python code/scripts/reproduce_presentation_model.py --plot-only --output-dir artifacts/results/presentation_model_reproduction
-```
+- `code/hvenet/` contains the five numbered reproduction entry points. Their supporting model and analysis modules are grouped in `code/hvenet/support/`.
+- `configs/hvenet.json` records the paper model and reported settings.
+- `artifacts/results/hvenet/` contains thesis figures and summary tables.
+- `archive/` contains earlier audits and cache-building scripts outside the frozen-input reproduction path, plus historical results. Local data, checkpoints, and caches are excluded.
 
-The full two-group schedule search remains available through:
-
-```bash
-python code/scripts/run_r5_choice_coupled_schedule_optimization.py --output-dir <new-output-directory>
-```
-
-Run or validate the seven-group diagnostic extension:
-
-```bash
-python code/scripts/run_all_age_group_extension.py
-python code/scripts/run_all_age_time_scale_refinement.py
-pytest tests/test_all_age_group_extension.py tests/test_all_age_time_scale_refinement.py
-```
-
-## Seven-group diagnostic results
-
-The timing update reduces the mean absolute congruent/incongruent RT error from 95.6 ms to 3.2 ms. One 70-79 trial did not cross the decision criterion and is censored rather than treated as an observed RT.
-
-| Age group | Participants | Human / model accuracy | Human / model mean RT | `t0_mean` |
-|---|---:|---:|---:|---:|
-| 20-29 | 12 | 0.949 / 0.961 | 0.603 / 0.595 s | 0.556 s |
-| 30-39 | 7 | 0.946 / 0.955 | 0.646 / 0.645 s | 0.603 s |
-| 40-49 | 4 | 0.947 / 0.964 | 0.629 / 0.624 s | 0.581 s |
-| 50-59 | 11 | 0.965 / 0.978 | 0.664 / 0.662 s | 0.616 s |
-| 60-69 | 21 | 0.950 / 0.963 | 0.717 / 0.715 s | 0.664 s |
-| 70-79 | 16 | 0.944 / 0.966 | 0.785 / 0.784 s | 0.727 s |
-| 80-89 | 4 | 0.976 / 0.979 | 0.941 / 0.940 s | 0.882 s |
-
-The mean RT alignment is strong, but the result is still in-sample. Model RT distributions remain narrower than human distributions, and the model makes no congruent errors in any age group.
-
-## Repository map
-
-- `configs/presentation_model.json`: selected model fingerprint and fixed parameters.
-- `code/scripts/`: retained evidence, accumulator, readout, evaluation, and plotting pipeline.
-- `artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000/`: canonical two-group inputs and original R5 package.
-- `artifacts/results/model/r5/schedule/`: corrected-equivalent trial predictions and selected schedule.
-- `artifacts/results/model/r5/evaluation/caf/`: CAF and delta-curve outputs.
-- `artifacts/results/model/r5/evaluation/rt/`: RT-distribution outputs.
-- `artifacts/results/model/r5/evidence/`: layer, temporal-evidence, and Wong-Wang mechanism outputs.
-- `artifacts/results/current/all_age/`: seven-group audit, manifests, evidence caches, and base predictions.
-- `artifacts/results/current/all_age/model/`: current seven-group timing update, fit tables, CAF, and RT-distribution figures.
-- `docs/`: model manifest, framework, limitations, reproduction, and cleanup record.
-- `tests/`: focused tests for the retained model and plotting inputs.
-
-## Key figures
-
-- Presentation mechanism chain: `artifacts/results/model/r5/evidence/05_natural_emergence_evidence_chain.pdf`
-- Corrected-equivalent CAF: `artifacts/results/model/r5/evaluation/caf/current_model_caf_human_vs_model.pdf`
-- Corrected-equivalent RT distribution: `artifacts/results/model/r5/evaluation/rt/observed_vs_model_rt_kde.pdf`
-- Seven-group CAF: `artifacts/results/current/all_age/model/figures/all_age_caf_updated_model.pdf`
-- Seven-group RT distributions: `artifacts/results/current/all_age/model/figures/all_age_rt_distribution_updated_model.pdf`
-- Original R5 CAF: `artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000/best_model_R5_combined_best/figures/representative_caf_human_vs_model.pdf`
-
-## Limitations
-
-The retained results are in-sample diagnostics on representative subsets. Timing parameters were selected on the same trials used for evaluation, human RT tails remain broader than model tails, and participant coverage is uneven: the 40-49 and 80-89 groups each contain only four participants. The model produces no congruent errors in any age group, so overall accuracy is slightly inflated and congruent-error behavior is not explained. The evidence and accumulator pass focused consistency checks, but the model should not be described as a final validated account of human conflict control or causal aging.
-
-See [docs/REPRODUCING_RESULTS.md](docs/REPRODUCING_RESULTS.md) and [docs/current_results_and_limitations.md](docs/current_results_and_limitations.md) for the exact checks and interpretation boundary.
+The code is released under the MIT License. Archived third-party material may have separate terms. See [`LICENSE`](LICENSE).

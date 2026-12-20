@@ -1,67 +1,98 @@
-# macOS
+# Operating system and editor files
 .DS_Store
+.matplotlib-cache/
 *.swp
-
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-.ipynb_checkpoints/
-.pytest_cache/
-.mypy_cache/
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# PyTorch
-*.pth
-
-# IDE
 .vscode/
 .idea/
 .trae/
 .sisyphus/
 
-# Environment
-.env
-.venv
-env/
+# Python environments, bytecode, and test caches
+.venv/
 venv/
-anaconda_projects/
+env/
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
 
-# Cache
-.cache/
-.matplotlib-cache/
-
-# Skills directory
-skills/
-
-# Local PhD application prep
-phd-application-plan/
-
-# Runtime / local logs
-logs/
-logs/runtime_archive/
-*.pid
+# Secrets, local logs, and temporary files
+.env
 *.log
+*.pid
 *.tmp
 *.bak
+logs/
 
-# Legacy notebooks and local notebook state
-notebooks/legacy_root/
+# Local datasets and generated runs. Keep the source instructions visible.
+/data/*
+!/data/README.md
+/data/vam_data/
+/data/age_groups/
+/data/age_groups_matched/
+/data/local_inputs/
+/data/local_runs/
 
-# Model assets and bulky artifacts
-archive/model_assets/
-data/vam_data/processed_cache/
+# Private or bulky archived material
+/archive/local-only/
+/archive/model_assets/
+/archive/code/examples/data/
+/archive/code/examples/artifacts/
+/archive/code/examples/outputs/
+/archive/**/__pycache__/
+/archive/**/*.pyc
+/archive/**/*.nbc
+/archive/**/*.nbi
+/archive/**/*.npz
+/archive/**/*.npy
+/archive/**/*.pth
+/archive/**/*.pkl
+/archive/**/*.parquet
+/archive/**/*trial_level*.csv
+/archive/**/*trial_level*.csv.gz
+/archive/**/*predictions*.csv
+/archive/**/*predictions*.csv.gz
+/archive/**/panel_splits.csv
+/archive/results/catalog/files.csv
+/archive/results/catalog/paths.csv
+/archive/results/**/cache/
+/archive/results/**/*evidence_cache*/
+/archive/results/**/shards/
+/archive/results/**/*trial*.csv
+/archive/results/**/*trial*.csv.gz
+/archive/results/**/*predictions*.csv
+/archive/results/**/*predictions*.csv.gz
+/archive/results/**/*evaluated_trials.csv.gz
+/archive/results/**/trials.csv.gz
+/archive/results/**/*history.csv
+/archive/results/**/*history.csv.gz
+/archive/results/**/*trial_metrics.csv
+/archive/results/**/*.tiff
+/archive/results/**/*.tif
 
-# Optional: keep canonical artifacts tracked only when intentional
-# Remove these ignores if you want Git to track generated experiment outputs.
-# artifacts/results/
-# artifacts/checkpoints/
+# Model checkpoints, feature caches, and generated data
+/artifacts/checkpoints/
+/artifacts/archive_legacy_not_for_public/
+/artifacts/**/_archive_not_for_public/
+*.pth
+*.pt
+*.ckpt
+*.fontfix-backup
+*.npz
+*.npy
+*.parquet
 
-# Local compatibility symlinks and generated workspace mirrors
+# Keep the compact thesis result bundle; ignore local experiment outputs
+/artifacts/results/**
+!/artifacts/
+!/artifacts/results/
+!/artifacts/results/hvenet/
+!/artifacts/results/hvenet/**
+
+# Local compatibility links and mirrors
 /Kar
 /scripts
 /results
@@ -73,29 +104,8 @@ data/vam_data/processed_cache/
 /vam
 /vam_data
 
-# Local generated datasets / scratch notes
-/data/
-/draft.md
-artifacts/archive_legacy_not_for_public/
-artifacts/**/_archive_not_for_public/
-
-# Generated research outputs (keep markdown conclusions intentionally tracked)
-archive/checkpoints_experiments/
-archive/response_label_refit_backup/
-archive/stage2_deprecated_2026-03-31/
-artifacts/checkpoints/
-artifacts/results/**/*.npz
-artifacts/results/**/*.json
-artifacts/results/**/*.csv
-artifacts/results/**/*.png
-artifacts/results/**/*snapshot.txt
-
-# Local repository-cleanup archives and audit scratch
-Flanker-rt-distribution-modeling_local_archive_*/
-repository_cleanup_dependency_audit.md
-
-# Non-canonical searches and temporary reproductions
-artifacts/results/model/alternatives/presentation/runs/full_rerun_*/
-artifacts/results/model/alternatives/presentation/runs/reproduction/
-artifacts/results/**/tmp_*/
-artifacts/results/**/search_*/
+# Local research materials
+/skills/
+/anaconda_projects/
+/pkcs11.txt
+/phd-application-plan/

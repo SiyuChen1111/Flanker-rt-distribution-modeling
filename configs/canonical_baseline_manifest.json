@@ -7,7 +7,7 @@
     "model_id": "M0_fast_error_baseline",
     "status": "frozen_audit_only",
     "choice_rule": "trajectory_max_choice",
-    "result_dir": "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000/best_model_R5_combined_best"
+    "result_dir": "archive/results/model/r5/pipeline/representative_extreme_age_subset_5000/best_model_R5_combined_best"
   },
   "superseded_canonical_candidate": {
     "model_id": "C0_canonical_choice_rt_baseline",
@@ -16,35 +16,41 @@
     "provenance_preserved": true
   },
   "canonical_result": {
-    "result_dir": "artifacts/results/model/r5/schedule",
-    "trial_predictions": "artifacts/results/model/r5/schedule/selected_trial_level_predictions.csv",
-    "qa": "artifacts/results/model/r5/schedule/qa.json",
+    "result_dir": "archive/results/model/r5/schedule",
+    "trial_predictions": "archive/results/model/r5/schedule/selected_trial_level_predictions.csv",
+    "qa": "archive/results/model/r5/schedule/qa.json",
     "scope": "two representative age groups, 5000 selected trials per group, in-sample diagnostic"
   },
   "canonical_extensions": {
     "C0_all_age_diagnostic_extension": {
       "status": "CANONICAL C0 RESULT EXTENSION; NOT A SEPARATE PARENT MODEL",
-      "manifest": "configs/c0_all_age_diagnostic_extension.json",
-      "result_dir": "artifacts/results/current/all_age/model",
+      "manifest": "archive/configs/c0_all_age_diagnostic_extension.json",
+      "result_dir": "archive/results/current/all_age/model",
       "scope": "seven age groups, 5000 representative trials per group, same-data diagnostic timing calibration",
       "inherits_decision_semantics_from": "C0_canonical_choice_rt_baseline",
       "future_model_branch_point": false
     }
   },
   "implementation": {
-    "canonical_readout": "code/scripts/canonical_choice_rt.py::apply_canonical_readout",
-    "accumulator": "code/scripts/vgg_wongwang_lim.py::WongWangMultiClassDecision",
-    "readout_core": "code/scripts/optimize_natural_layer_to_time_rt_shape.py::apply_readout",
-    "fixed_result_provenance": "code/scripts/run_r5_choice_coupled_schedule_optimization.py",
-    "evaluation_entry_point": "code/scripts/reproduce_presentation_model.py --group all --analysis-only",
-    "future_model_branch_point": "code/scripts/canonical_choice_rt.py::apply_canonical_readout",
-    "identity_audit": "code/scripts/run_c0v2_causal_commitment_audit.py"
+    "canonical_readout": "code/hvenet/support/canonical_readout.py::apply_canonical_readout",
+    "accumulator": "code/hvenet/support/wong_wang_vgg.py::WongWangMultiClassDecision",
+    "readout_core": "code/hvenet/support/reaction_time_shape.py::apply_readout",
+    "fixed_result_provenance": "code/hvenet/support/schedule_optimization.py",
+    "evaluation_entry_point": "code/hvenet/00_reproduce.py --mode full",
+    "future_model_branch_point": "code/hvenet/support/canonical_readout.py::apply_canonical_readout",
+    "identity_audit": "archive/code/hvenet/historical_audits/run_c0v2_causal_commitment_audit.py"
   },
   "visual_evidence": {
     "frontend": "VGG16",
-    "vgg_layers": ["conv3", "conv4", "conv5", "pooled", "final"],
+    "vgg_layers": [
+      "conv3",
+      "conv4",
+      "conv5",
+      "pooled",
+      "final"
+    ],
     "normalization": "per_layer_gap_scale",
-    "evidence_cache": "artifacts/results/model/r5/pipeline/representative_extreme_age_subset_5000/evidence_cache/representative_subset_layerwise_evidence.npz"
+    "evidence_cache": "archive/results/model/r5/pipeline/representative_extreme_age_subset_5000/evidence_cache/representative_subset_layerwise_evidence.npz"
   },
   "time_grid": {
     "steps": 80,
@@ -71,7 +77,11 @@
       "sustained_k": 2,
       "margin": 0.0,
       "min_decision_time_seconds": 0.0,
-      "schedule": {"compression": 0.275, "late_shift_seconds": 0.04, "width_scale": 0.8},
+      "schedule": {
+        "compression": 0.275,
+        "late_shift_seconds": 0.04,
+        "width_scale": 0.8
+      },
       "nondecision_time_mean_seconds": 0.4466653890834066,
       "nondecision_time_sd_seconds": 0.12
     },
@@ -81,7 +91,11 @@
       "sustained_k": 2,
       "margin": 0.02,
       "min_decision_time_seconds": 0.0,
-      "schedule": {"compression": 0.475, "late_shift_seconds": -0.04, "width_scale": 0.8},
+      "schedule": {
+        "compression": 0.475,
+        "late_shift_seconds": -0.04,
+        "width_scale": 0.8
+      },
       "nondecision_time_mean_seconds": 0.6701965076658208,
       "nondecision_time_sd_seconds": 0.18
     }

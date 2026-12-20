@@ -1,0 +1,34 @@
+flowchart TD
+  V00["V00 Original VAM<br/>CNN -> LBA/ELBO"]
+  V01["V01 Static VGG -> WW<br/>recurrent competition"]
+  V02["V02 Variational evidence -> WW<br/>stochastic sequence"]
+  V03["V03 DMC + Var -> WW<br/>early flanker capture"]
+  V04["V04 Premature readout<br/>time/gap/urgency stopping"]
+  V05["V05 Natural layer-to-time evidence<br/>conv3-5 mapped to time"]
+  V06["V06 Readout-choice uncertainty<br/>time + gap"]
+  V07["V07 WR2 schedule search<br/>uncertainty weighting"]
+  V08["V08 G2 evidence-gap gate<br/>target-free stopping"]
+  V09["V09 Execution variation<br/>lognormal/t0 tail"]
+  V10["V10 R0 fixed current<br/>representative ablation anchor"]
+  V11["V11 R1 group t0_mean<br/>RT location"]
+  V12["V12 R2 group t0_mean+t0_sd<br/>RT spread"]
+  V13["V13 R3 group WW/readout<br/>decision parameters"]
+  V14["V14 R4 variational noise<br/>evidence variability"]
+  V15["V15 R5 combined best<br/>t0 variability + WW/readout"]
+
+  V00 -->|"need recurrent decision dynamics"| V01
+  V01 -->|"need trial variability and evidence uncertainty"| V02
+  V02 -->|"symmetric noise cannot make robust fast errors"| V03
+  V03 -->|"commitment timing may be too late/stable"| V04
+  V04 -->|"static evidence obscures early-vs-late visual information"| V05
+  V05 -->|"deterministic readout has no natural congruent errors"| V06
+  V06 -->|"tune uncertainty schedule under constraints"| V07
+  V07 -->|"test target-free evidence-gap stopping"| V08
+  V08 -->|"test whether RT tail is post-decision execution"| V09
+  V05 -->|"representative-subset benchmark anchor"| V10
+  V10 -->|"fix RT location"| V11
+  V11 -->|"fix RT spread"| V12
+  V11 -->|"test decision/readout parameters"| V13
+  V11 -->|"test evidence noise alone"| V14
+  V12 -->|"combine best timing contribution"| V15
+  V13 -->|"combine best decision contribution"| V15
